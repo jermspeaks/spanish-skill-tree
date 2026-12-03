@@ -259,4 +259,14 @@ export const vocab: Vocab[] = [
 
   // tu-commands
   { term: "abrir", translation: "to open", partOfSpeech: "verb", exampleSentence: "Abre la caja, por favor.", tags: ["verbs"] },
+
+  // present-uses
+  { term: "el mes", translation: "the month", partOfSpeech: "noun", exampleSentence: "Estudio español desde hace tres meses.", tags: ["time"] },
+  { term: "desde", translation: "since / from", partOfSpeech: "preposition", exampleSentence: "Vivo en California desde 1998.", tags: ["time", "core"] },
+  { term: "desde hace", translation: "for (up to now)", partOfSpeech: "phrase", exampleSentence: "Estudio español desde hace tres meses.", tags: ["time"] },
+
+  // subjunctive
+  { term: "esperar", translation: "to hope / to wait", partOfSpeech: "verb", exampleSentence: "Espero que trabajes mañana.", tags: ["verbs", "power"] },
+  { term: "tener ganas de", translation: "to feel like", partOfSpeech: "phrase", exampleSentence: "Tengo ganas de comer sopa.", tags: ["verbs", "emotions"] },
+  { term: "venir", translation: "to come", partOfSpeech: "verb", exampleSentence: "¿Vienes a casa hoy?", tags: ["verbs", "power"] },
 ];

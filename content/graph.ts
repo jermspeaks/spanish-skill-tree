@@ -274,6 +274,34 @@ export const concepts = [
     kind: "conjugation",
     sortKey: 277,
   },
+  {
+    id: "present-uses",
+    title: "The Present Does More Than Now",
+    summary: "Scheduled futures, offers and favors — and desde/desde hace for time still running.",
+    kind: "grammar",
+    sortKey: 278,
+  },
+  {
+    id: "subjunctive-regular",
+    title: "Present Subjunctive: the other mood",
+    summary: "Swap the vowel — -ar takes e, -er/-ir take a. The forms you already used in negative commands.",
+    kind: "conjugation",
+    sortKey: 279,
+  },
+  {
+    id: "subjunctive-irregular",
+    title: "Subjunctive Irregulars: boot + -go",
+    summary: "Boot stems carry over, -go/-zco verbs keep their sound, and the fully irregular five.",
+    kind: "conjugation",
+    sortKey: 280,
+  },
+  {
+    id: "subjunctive-wishes",
+    title: "Wishes & Feelings: when que changes everything",
+    summary: "Same person → infinitive; different people → que + subjunctive. The trigger lists.",
+    kind: "conjugation",
+    sortKey: 281,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -325,4 +353,9 @@ export const edges: Edge[] = [
   { from: "regular-present", to: "future-simple" },
   { from: "future-simple", to: "conditional-simple" },
   { from: "regular-present", to: "tu-commands" },
+  // Present uses + the subjunctive opening chain
+  { from: "hay-impersonal", to: "present-uses" },
+  { from: "regular-present", to: "subjunctive-regular" },
+  { from: "subjunctive-regular", to: "subjunctive-irregular" },
+  { from: "subjunctive-irregular", to: "subjunctive-wishes" },
 ];

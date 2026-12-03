@@ -350,4 +350,29 @@ export const sentences: Sentence[] = [
   { text: "Levántate a las siete.", translation: "Get up at seven.", requiresVocab: ["levantarse", "siete"], requiresConcepts: ["tu-commands", "reflexive-verbs"] },
   { text: "No comas sopa hoy.", translation: "Don't eat soup today.", requiresVocab: ["comer", "la sopa", "hoy", "no"], requiresConcepts: ["tu-commands"] },
   { text: "Estudia español cada día.", translation: "Study Spanish every day.", requiresVocab: ["estudiar"], requiresConcepts: ["tu-commands"] },
+
+  // present-uses
+  { text: "Mañana voy al médico.", translation: "Tomorrow I'm going to the doctor.", requiresVocab: ["mañana", "ir", "el médico"], requiresConcepts: ["present-uses"] },
+  { text: "Vivo en California desde 1998.", translation: "I've lived in California since 1998.", requiresVocab: ["vivir", "desde"], requiresConcepts: ["present-uses"] },
+  { text: "Estudio español desde hace tres meses.", translation: "I've been studying Spanish for three months.", requiresVocab: ["estudiar", "desde hace", "tres", "el mes"], requiresConcepts: ["present-uses"] },
+  { text: "¿Me abres la puerta, por favor?", translation: "Will you open the door for me, please?", requiresVocab: ["abrir", "por favor"], requiresConcepts: ["present-uses"] },
+  { text: "El autobús sale a las ocho.", translation: "The bus leaves at eight.", requiresVocab: ["el autobús", "salir", "ocho"], requiresConcepts: ["present-uses"] },
+
+  // subjunctive-regular
+  { text: "Espero que trabajes mañana.", translation: "I hope you work tomorrow.", requiresVocab: ["esperar", "trabajar", "mañana"], requiresConcepts: ["subjunctive-regular"] },
+  { text: "Quiero que vivas en California.", translation: "I want you to live in California.", requiresVocab: ["querer", "vivir"], requiresConcepts: ["subjunctive-regular"] },
+  { text: "Puede que esté en casa.", translation: "He may be at home.", requiresVocab: ["estar", "en casa"], requiresConcepts: ["subjunctive-regular"] },
+  { text: "No me gusta que mi hermana coma mucho.", translation: "I don't like it that my sister eats a lot.", requiresVocab: ["gustar", "la hermana", "comer"], requiresConcepts: ["subjunctive-regular", "gustar-verbs"] },
+
+  // subjunctive-irregular
+  { text: "Quiero que vengas a casa.", translation: "I want you to come home.", requiresVocab: ["querer", "venir", "en casa"], requiresConcepts: ["subjunctive-irregular"] },
+  { text: "Espero que tengas un buen trabajo.", translation: "I hope you have a good job.", requiresVocab: ["esperar", "tener", "el trabajo"], requiresConcepts: ["subjunctive-irregular"] },
+  { text: "Puede que haga frío mañana.", translation: "It may be cold tomorrow.", requiresVocab: ["hacer", "frío", "mañana"], requiresConcepts: ["subjunctive-irregular"] },
+  { text: "Espero que mi madre salga a las cinco.", translation: "I hope my mother leaves at five.", requiresVocab: ["esperar", "la madre", "salir", "cinco"], requiresConcepts: ["subjunctive-irregular"] },
+
+  // subjunctive-wishes
+  { text: "Quiero que me escribas.", translation: "I want you to write to me.", requiresVocab: ["querer", "escribir"], requiresConcepts: ["subjunctive-wishes"] },
+  { text: "Me gusta que mi familia esté aquí.", translation: "I like it that my family is here.", requiresVocab: ["gustar", "la familia", "estar", "aquí"], requiresConcepts: ["subjunctive-wishes", "gustar-verbs"] },
+  { text: "Tengo ganas de comer sopa.", translation: "I feel like eating soup.", requiresVocab: ["tener", "comer", "la sopa"], requiresConcepts: ["subjunctive-wishes"] },
+  { text: "Espero que hagas la comida.", translation: "I hope you make the food.", requiresVocab: ["esperar", "hacer", "la comida"], requiresConcepts: ["subjunctive-wishes"] },
 ];

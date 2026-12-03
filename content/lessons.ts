@@ -1359,4 +1359,133 @@ Negative tú commands use the **subjunctive**: *no hables, no comas, no abras*. 
     ],
     introducesVocab: ["abrir"],
   },
+
+  "present-uses": {
+    body: `# The Present Does More Than Now
+
+## You already know: habits and facts
+
+But Spanish present also covers:
+
+- **Agreed near future** — plans already on the calendar: *Mañana voy al médico.* / *El autobús sale a las ocho.*
+- **Instructions:** *Primero abres la caja y luego comes.* — *primero... luego* = first... then.
+- **Offers and favors:** *¿Te abro la puerta?* — Shall I open the door? / *¿Me abres la ventana, por favor?*
+
+## Time that started in the past and still runs
+
+English says "have lived"; Spanish stays in the present:
+
+- *Vivo en California **desde** 1998.* — I've lived in California since 1998.
+- *Estudio español **desde hace** tres meses.* — I've been studying Spanish for three months.
+
+**desde** + a point in time (since); **desde hace** + a duration (for, up to now). Both take the plain present — this is one of the top English→Spanish traps, so plant it hard.`,
+    examples: [
+      { es: "Mañana voy al médico.", en: "Tomorrow I'm going to the doctor." },
+      { es: "Vivo en California desde 1998.", en: "I've lived in California since 1998." },
+      { es: "Estudio español desde hace tres meses.", en: "I've been studying Spanish for three months." },
+    ],
+    introducesVocab: ["el mes", "desde", "desde hace"],
+  },
+
+  "subjunctive-regular": {
+    body: `# Present Subjunctive: the other mood
+
+## Formation: swap the vowel
+
+**-ar verbs take e-endings; -er/-ir verbs take a-endings** — the opposite of the indicative:
+
+| person | -ar (trabajar) | -er (comer) / -ir (vivir) |
+|---|---|---|
+| yo | trabaj**e** | com**a** / viv**a** |
+| tú | trabaj**es** | com**as** / viv**as** |
+| él/ella/usted | trabaj**e** | com**a** / viv**a** |
+| nosotros | trabaj**emos** | com**amos** / viv**amos** |
+| vosotros | trabaj**éis** | com**áis** / viv**áis** |
+| ellos/ustedes | trabaj**en** | com**an** / viv**an** |
+
+Sound familiar? These are exactly the forms you used in **negative commands** (*no comas*, *no abras*) — that lesson was the subjunctive in disguise.
+
+## Small irregulars that just add accents
+
+estar → esté, esté, estemos... · dar → dé, des... · ser → sea, seamos... · ver → vea, veamos...
+
+## What it's for
+
+Not facts — **wishes, hopes, doubt, emotion** attached to another clause. You can't use it alone: *Espero que trabajes mañana* — the *espero que* pulls it in. The trigger verbs arrive in the next two nodes.`,
+    examples: [
+      { es: "Espero que trabajes mañana.", en: "I hope you work tomorrow." },
+      { es: "Quiero que vivas en California.", en: "I want you to live in California." },
+      { es: "Puede que esté en casa.", en: "He may be at home." },
+    ],
+    introducesVocab: ["esperar"],
+  },
+
+  "subjunctive-irregular": {
+    body: `# Subjunctive Irregulars: keep the boot, keep the -go
+
+## Boot verbs keep their stem change everywhere
+
+Same stems as the present indicative, then the subjunctive endings:
+
+| verb | yo | nosotros (escapes the boot) |
+|---|---|---|
+| querer | quier**a** | quer**amos** |
+| poder | pued**a** | pod**amos** |
+| pedir | pid**a** | pid**amos** |
+| dormir | duerm**a** | d**u**rm**amos** (special) |
+
+## The -go/-zco verbs keep their sound
+
+If yo says *tengo, hago, salgo, vengo, digo, pongo, conozco* — the subjunctive keeps it: **tenga, haga, salga, venga, diga, ponga, conozca** (all forms).
+
+## The fully irregular five — memorize whole
+
+| ser | ir | saber | haber | estar |
+|---|---|---|---|---|
+| sea, seamos | vaya, vayamos | sepa, sepamos | haya (invariable) | esté, estemos |
+
+*Haber*'s **haya** is the one you'll meet constantly in compound tenses.`,
+    examples: [
+      { es: "Quiero que vengas a casa.", en: "I want you to come home." },
+      { es: "Espero que tengas un buen trabajo.", en: "I hope you have a good job." },
+      { es: "Puede que haga frío mañana.", en: "It may be cold tomorrow." },
+    ],
+    introducesVocab: [],
+  },
+
+  "subjunctive-wishes": {
+    body: `# Wishes & Feelings: when que changes everything
+
+## The person rule
+
+**Same person** doing both things → infinitive, no que:
+
+- *Tengo ganas de comer sopa.* — I feel like eating soup (me eating).
+- *Quiero vivir en California.*
+
+**Different people** → que + subjunctive:
+
+- *Quiero que me escribas.* — I want YOU to write to me.
+- *Espero que hagas la comida.* — I hope YOU make dinner.
+
+This one rule is most of the subjunctive for the first year.
+
+## The trigger lists
+
+**Wishes:** querer, desear, esperar, preferir, *tener ganas de*, me gustaría...
+
+**Feelings (same structure):** me gusta que..., me encanta que..., me molesta que...
+
+- *Me gusta que mi familia esté aquí.* — same person? (*me gusta comer*). Different? (*me gusta que mi familia esté aquí*).
+
+## What's next
+
+Doubt, denial, and impersonal opinions (*no creo que...*, *es posible que...*) follow the same pattern — they arrive in the later subjunctive nodes, and the imperfect subjunctive handles the past.`,
+    examples: [
+      { es: "Quiero que me escribas.", en: "I want you to write to me." },
+      { es: "Me gusta que mi familia esté aquí.", en: "I like it that my family is here." },
+      { es: "Tengo ganas de comer sopa.", en: "I feel like eating soup." },
+    ],
+    introducesVocab: ["tener ganas de"],
+  },
 };
