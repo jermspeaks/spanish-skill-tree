@@ -100,6 +100,7 @@ export default function App() {
   if (route.name === "review") {
     return (
       <main className="app">
+        <Nav route={route} dueCount={dueCount} />
         <ReviewScreen />
       </main>
     );
@@ -108,6 +109,7 @@ export default function App() {
   if (route.name === "reading") {
     return (
       <main className="app">
+        <Nav route={route} dueCount={dueCount} />
         <ReadingSession />
       </main>
     );
@@ -116,6 +118,7 @@ export default function App() {
   if (route.name === "writing") {
     return (
       <main className="app">
+        <Nav route={route} dueCount={dueCount} />
         <WritingSession />
       </main>
     );
@@ -124,6 +127,7 @@ export default function App() {
   if (route.name === "stats") {
     return (
       <main className="app">
+        <Nav route={route} dueCount={dueCount} />
         <StatsPage />
       </main>
     );
@@ -132,6 +136,7 @@ export default function App() {
   if (route.name === "dictionary") {
     return (
       <main className="app">
+        <Nav route={route} dueCount={dueCount} />
         <DictionaryPage />
       </main>
     );
@@ -143,6 +148,7 @@ export default function App() {
 
   return (
     <main className="app app--map">
+      <Nav route={route} dueCount={dueCount} />
       <header className="topbar">
         <h1>Spanish Star Path</h1>
         <span className="subtitle">master a node to unlock the next</span>
