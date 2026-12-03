@@ -185,4 +185,30 @@ export const vocab: Vocab[] = [
   { term: "el médico", translation: "the doctor", partOfSpeech: "noun", exampleSentence: "El médico está aquí.", tags: ["people"] },
   { term: "el árbol", translation: "the tree", partOfSpeech: "noun", exampleSentence: "El árbol es grande.", tags: ["nature"] },
   { term: "el inglés", translation: "English (language)", partOfSpeech: "noun", exampleSentence: "Mi hermana estudia inglés.", tags: ["languages"] },
+
+  // article-absence-contrast
+  { term: "el abogado", translation: "the lawyer", partOfSpeech: "noun", exampleSentence: "El abogado trabaja en la ciudad.", tags: ["people", "work"] },
+  { term: "la novela", translation: "the novel", partOfSpeech: "noun", exampleSentence: "Leo una novela en la noche.", tags: ["school"] },
+  { term: "el sello", translation: "the stamp", partOfSpeech: "noun", exampleSentence: "El sello está en la caja.", tags: ["home"] },
+
+  // comparative-adjectives
+  { term: "que", translation: "than / that", partOfSpeech: "connector", exampleSentence: "El gato es más pequeño que el perro.", tags: ["comparison", "core"] },
+  { term: "como", translation: "as / like", partOfSpeech: "preposition", exampleSentence: "Trabajo como abogado.", tags: ["comparison", "core"] },
+  { term: "tan", translation: "as / so", partOfSpeech: "adverb", exampleSentence: "Mi hermano es tan alto como yo.", tags: ["comparison", "core"] },
+  { term: "el oso", translation: "the bear", partOfSpeech: "noun", exampleSentence: "El oso es más grande que el perro.", tags: ["animals"] },
+  { term: "la jirafa", translation: "the giraffe", partOfSpeech: "noun", exampleSentence: "La jirafa es más alta que el oso.", tags: ["animals"] },
+  { term: "mejor", translation: "better", partOfSpeech: "adjective", exampleSentence: "Este café es mejor.", tags: ["comparison", "descriptions"] },
+  { term: "peor", translation: "worse", partOfSpeech: "adjective", exampleSentence: "La sopa de hoy es peor.", tags: ["comparison", "descriptions"] },
+  { term: "mayor", translation: "older / bigger", partOfSpeech: "adjective", exampleSentence: "Mi hermana es mayor que yo.", tags: ["comparison", "people"] },
+  { term: "menor", translation: "younger / smaller", partOfSpeech: "adjective", exampleSentence: "Mi hermano es menor que mi hermana.", tags: ["comparison", "people"] },
+
+  // superlative-adjectives
+  { term: "el mundo", translation: "the world", partOfSpeech: "noun", exampleSentence: "El español es importante en el mundo.", tags: ["places"] },
+
+  // possessives
+  { term: "mi", translation: "my", partOfSpeech: "determiner", exampleSentence: "Mi casa es pequeña.", tags: ["possessives", "core"] },
+  { term: "tu", translation: "your", partOfSpeech: "determiner", exampleSentence: "¿Dónde está tu coche?", tags: ["possessives", "core"] },
+  { term: "su", translation: "his / her / their / your (formal)", partOfSpeech: "determiner", exampleSentence: "Su escuela está en la ciudad.", tags: ["possessives", "core"] },
+  { term: "nuestro", translation: "our", partOfSpeech: "determiner", exampleSentence: "Nuestro coche es azul.", tags: ["possessives"] },
+  { term: "mío", translation: "mine", partOfSpeech: "pronoun", exampleSentence: "El coche es mío.", tags: ["possessives"] },
 ];

@@ -233,4 +233,32 @@ export const sentences: Sentence[] = [
   { text: "El inglés es importante para el trabajo.", translation: "English is important for work.", requiresVocab: ["el inglés", "importante", "el trabajo"], requiresConcepts: ["capitalization"] },
   { text: "Mi hermana estudia inglés y yo estudio español.", translation: "My sister studies English and I study Spanish.", requiresVocab: ["la hermana", "estudiar", "el inglés"], requiresConcepts: ["capitalization"] },
   { text: "El verano es caliente en California.", translation: "The summer is hot in California.", requiresVocab: ["el verano", "caliente"], requiresConcepts: ["capitalization"] },
+
+  // article-absence-contrast
+  { text: "Soy estudiante y mi hermana es abogada.", translation: "I'm a student and my sister is a lawyer.", requiresVocab: ["el estudiante", "la hermana", "el abogado"], requiresConcepts: ["article-absence-contrast"] },
+  { text: "No tengo coche, voy en autobús.", translation: "I don't have a car, I go by bus.", requiresVocab: ["tener", "el coche", "ir", "el autobús"], requiresConcepts: ["article-absence-contrast"] },
+  { text: "Mi padre escribe novelas.", translation: "My father writes novels.", requiresVocab: ["el padre", "escribir", "la novela"], requiresConcepts: ["article-absence-contrast"] },
+  { text: "Es una abogada muy amable.", translation: "She's a very kind lawyer.", requiresVocab: ["el abogado", "amable"], requiresConcepts: ["article-absence-contrast"] },
+  { text: "¿Hay pan en la mesa?", translation: "Is there bread on the table?", requiresVocab: ["hay", "el pan", "la mesa"], requiresConcepts: ["article-absence-contrast", "hay-impersonal"] },
+  { text: "Mi madre trabaja como abogada en la ciudad.", translation: "My mother works as a lawyer in the city.", requiresVocab: ["la madre", "trabajar", "como", "el abogado", "la ciudad"], requiresConcepts: ["article-absence-contrast"] },
+
+  // comparative-adjectives
+  { text: "Una jirafa es más alta que un oso.", translation: "A giraffe is taller than a bear.", requiresVocab: ["la jirafa", "alto", "que", "el oso"], requiresConcepts: ["comparative-adjectives"] },
+  { text: "El gato es más pequeño que el perro.", translation: "The cat is smaller than the dog.", requiresVocab: ["el gato", "pequeño", "que", "el perro"], requiresConcepts: ["comparative-adjectives"] },
+  { text: "Mi hermana es mayor que yo.", translation: "My sister is older than me.", requiresVocab: ["la hermana", "mayor", "que", "yo"], requiresConcepts: ["comparative-adjectives"] },
+  { text: "Mi hermano es menor que mi hermana.", translation: "My brother is younger than my sister.", requiresVocab: ["el hermano", "menor", "que", "la hermana"], requiresConcepts: ["comparative-adjectives"] },
+  { text: "Soy tan alto como mi hermano.", translation: "I'm as tall as my brother.", requiresVocab: ["tan", "como", "alto", "el hermano"], requiresConcepts: ["comparative-adjectives"] },
+  { text: "El café de mi madre es mejor que el de mi padre.", translation: "My mother's coffee is better than my father's.", requiresVocab: ["el café", "la madre", "mejor", "que", "el padre"], requiresConcepts: ["comparative-adjectives"] },
+
+  // superlative-adjectives
+  { text: "La escuela es la más grande de la ciudad.", translation: "The school is the biggest in the city.", requiresVocab: ["la escuela", "grande", "el mundo"], requiresConcepts: ["superlative-adjectives"] },
+  { text: "Soy el menor de mi familia.", translation: "I'm the youngest in my family.", requiresVocab: ["menor", "la familia"], requiresConcepts: ["superlative-adjectives"] },
+  { text: "Mi trabajo es el mejor del mundo.", translation: "My job is the best in the world.", requiresVocab: ["el trabajo", "mejor", "el mundo"], requiresConcepts: ["superlative-adjectives"] },
+  { text: "El español es importante en el mundo.", translation: "Spanish is important in the world.", requiresVocab: ["el mundo", "importante"], requiresConcepts: ["superlative-adjectives"] },
+
+  // possessives
+  { text: "Mi casa es pequeña y tu casa es grande.", translation: "My house is small and your house is big.", requiresVocab: ["mi", "tu", "la casa", "pequeño", "grande"], requiresConcepts: ["possessives"] },
+  { text: "Nuestro coche es azul y su coche es negro.", translation: "Our car is blue and his car is black.", requiresVocab: ["nuestro", "su", "el coche", "azul", "negro"], requiresConcepts: ["possessives"] },
+  { text: "El libro es mío y el lápiz es tuyo.", translation: "The book is mine and the pencil is yours.", requiresVocab: ["mío", "el libro", "el lápiz"], requiresConcepts: ["possessives"] },
+  { text: "Mi hermana estudia en su escuela.", translation: "My sister studies at her school.", requiresVocab: ["mi", "la hermana", "estudiar", "su", "la escuela"], requiresConcepts: ["possessives"] },
 ];

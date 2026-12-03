@@ -155,6 +155,34 @@ export const concepts = [
     kind: "grammar",
     sortKey: 210,
   },
+  {
+    id: "article-absence-contrast",
+    title: "When the Article Disappears",
+    summary: "Roles after ser and category objects drop un/una — and exactly when it comes back.",
+    kind: "grammar",
+    sortKey: 85,
+  },
+  {
+    id: "comparative-adjectives",
+    title: "Comparatives: más, menos, tan",
+    summary: "More/less than with agreement, the four irregulars (mayor, menor, mejor, peor), and as…as.",
+    kind: "grammar",
+    sortKey: 95,
+  },
+  {
+    id: "superlative-adjectives",
+    title: "Superlatives: the most in the group",
+    summary: "el/la + más/menos + adjective + de — comparing against a whole group.",
+    kind: "grammar",
+    sortKey: 96,
+  },
+  {
+    id: "possessives",
+    title: "Possessives: mi, tu, su... and mío",
+    summary: "Short forms agree with the thing owned, the su trap, and long forms after ser.",
+    kind: "grammar",
+    sortKey: 97,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -182,4 +210,9 @@ export const edges: Edge[] = [
   // Orthography
   { from: "pronunciation-stress", to: "accent-rules" },
   { from: "accent-rules", to: "capitalization" },
+  // A2 tranche: article absence + comparison chain
+  { from: "indefinite-article", to: "article-absence-contrast" },
+  { from: "adjectives-agreement", to: "comparative-adjectives" },
+  { from: "comparative-adjectives", to: "superlative-adjectives" },
+  { from: "superlative-adjectives", to: "possessives" },
 ];

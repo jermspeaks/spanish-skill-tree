@@ -34,6 +34,7 @@ export const vocabSchema = z.object({
     "noun",
     "verb",
     "adjective",
+    "determiner",
     "adverb",
     "phrase",
     "preposition",

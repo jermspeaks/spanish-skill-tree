@@ -723,4 +723,159 @@ When a proper name carries an article, capitalize it too: *La Paz, El Escorial, 
     ],
     introducesVocab: [],
   },
+
+  "article-absence-contrast": {
+    body: `# When the Article Disappears
+
+Spanish drops **un/una** in two big situations where English keeps "a". Knowing when it comes back is the skill.
+
+## 1. After ser with a role, no article
+
+Profession, religion, nationality, ideology — the role is a category, not one concrete person:
+
+- *Soy estudiante.* — I'm a student.
+- *Mi hermana es abogada.* — My sister is a lawyer.
+- *Es francesa.* — She's French.
+
+**But the article returns when:**
+
+- a qualifying adjective joins the noun: *Es una abogada muy amable.* (a very kind lawyer)
+- you're identifying *which one*: *¿Quién es Almodóvar? —Es un director de cine.*
+
+## 2. With the object as a category, not an instance
+
+When the direct object is "the kind of thing", not a specific one:
+
+- *No tengo coche.* — I don't have a car.
+- *¿Tienes teléfono?* — Do you have a phone (at all)?
+- *Mi padre escribe novelas.* — My father writes novels (as a genre).
+- *¿Hay pan?* — Is there bread?
+
+**The article returns when it's about quantity or description:**
+
+- *Ha publicado una novela.* — She has published ONE novel.
+- *Tengo una hermana.* — I have one (a) sister.
+- *Tengo unos sellos muy raros.* — some very rare stamps.
+
+## The habit to build
+
+Ask yourself: **category or instance?** *Soy abogada* (what I am) vs *Es una abogada muy amable* (which one, described). English says "a" in both; Spanish only says it for instances.`,
+    examples: [
+      { es: "Soy estudiante y mi hermana es abogada.", en: "I'm a student and my sister is a lawyer." },
+      { es: "No tengo coche, voy en autobús.", en: "I don't have a car, I go by bus." },
+      { es: "Es una abogada muy amable.", en: "She's a very kind lawyer." },
+    ],
+    introducesVocab: ["el abogado", "la novela", "el sello"],
+  },
+
+  "comparative-adjectives": {
+    body: `# Comparatives: más, menos, tan
+
+## More / less than
+
+**más / menos + adjective + que** — and the adjective agrees with what it describes:
+
+- *Una jirafa es más alta que un oso.* — A giraffe is taller than a bear.
+- *Clara es menos trabajadora que Raúl.* — Clara works less than Raúl.
+- *Mis libros son más caros.* — My books are more expensive.
+
+## The four irregulars (from viejo/bueno/malo)
+
+| more | less |
+|---|---|
+| **mayor** (older) | **menor** (younger) |
+| **mejor** (better) | **peor** (worse) |
+
+- *Eva es mayor que Javi.* — Eva is older than Javi.
+- *El café de mi madre es mejor que el de mi padre.* — My mother's coffee is better than my father's.
+- No **más** with these: *mejor*, never *más bueno* (colloquial at best).
+
+## As ... as
+
+**tan + adjective + como** (or *igual de + adjective*):
+
+- *Soy tan alto como mi hermano.* — I'm as tall as my brother.
+- *Su casa es igual de pequeña.* — Her house is just as small.
+
+## Leaving out the second half
+
+Like English, you can stop at the adjective: *Este piso es pequeño; yo quiero uno más grande.*`,
+    examples: [
+      { es: "Una jirafa es más alta que un oso.", en: "A giraffe is taller than a bear." },
+      { es: "Mi café es mejor que el de mi hermana.", en: "My coffee is better than my sister's." },
+      { es: "Soy tan alto como mi hermano.", en: "I'm as tall as my brother." },
+    ],
+    introducesVocab: ["que", "como", "tan", "el oso", "la jirafa", "mejor", "peor", "mayor", "menor"],
+  },
+
+  "superlative-adjectives": {
+    body: `# Superlatives: the most in the group
+
+## The formula
+
+**el/la/los/las (+ noun) + más/menos + adjective + de** — compare one thing against a whole group:
+
+- *La escuela es la más grande de la ciudad.* — The school is the biggest in the city.
+- *Hugo es el menos hablador de mis amigos.* — Hugo is the least talkative of my friends.
+- *Soy el menor de mi familia.* — I'm the youngest in my family.
+
+The article agrees with the noun it points at: *mi trabajo es el mejor*, *mis primas son las mayores*.
+
+## The same four irregulars
+
+| more | less |
+|---|---|
+| el/la **mayor** | el/la **menor** |
+| el/la **mejor** | el/la **peor** |
+
+- *Estas naranjas son las mejores de España.* — these oranges are the best in Spain.
+
+## de — not que
+
+The group takes **de**: *el más alto **de** la clase*. Save **que** for the two-way comparison from the last node. You can also drop the group entirely: *Este televisor es el más caro.*`,
+    examples: [
+      { es: "La escuela es la más grande de la ciudad.", en: "The school is the biggest in the city." },
+      { es: "Soy el menor de mi familia.", en: "I'm the youngest in my family." },
+      { es: "Mi trabajo es el mejor del mundo.", en: "My job is the best in the world." },
+    ],
+    introducesVocab: ["el mundo"],
+  },
+
+  "possessives": {
+    body: `# Possessives: mi, tu, su... and mío
+
+## Short forms — before the noun
+
+They agree with the **thing possessed**, not the owner:
+
+| owner | singular thing | plural thing |
+|---|---|---|
+| yo | **mi** casa | **mis** casas |
+| tú | **tu** coche | **tus** coches |
+| él/ella/usted | **su** escuela | **sus** libros |
+| nosotros | **nuestro** coche / **nuestra** casa | **nuestros/nuestras** |
+| vosotros | vuestro/vuestra | vuestros/vuestras |
+| ellos/ustedes | **su** familia | **sus** hijos |
+
+## The su trap
+
+**su/sus** = his, her, its, their, *and* your (usted/ustedes). Context — usually the person just mentioned — tells you who owns it.
+
+## Long forms — after ser
+
+**mío, tuyo, suyo, nuestro...** answer "whose is it?":
+
+- *¿Es tuyo este diccionario?* — Is this dictionary yours?
+- *El coche es mío y el lápiz es tuyo.*
+
+## Body parts break the pattern
+
+With body parts and personal items Spanish uses **el/la**, not mi/tu: *Me duele la cabeza* (my head hurts — literally "the head hurts me"). Plant it now; the dolor construction arrives later.`,
+    examples: [
+      { es: "Mi casa es pequeña y tu casa es grande.", en: "My house is small and your house is big." },
+      { es: "Nuestro coche es azul y su coche es negro.", en: "Our car is blue and his car is black." },
+      { es: "El libro es mío y el lápiz es tuyo.", en: "The book is mine and the pencil is yours." },
+    ],
+    introducesVocab: ["mi", "tu", "su", "nuestro", "mío"],
+  },
 };
