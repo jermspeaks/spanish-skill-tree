@@ -3,6 +3,7 @@ import { requireAccess, type AppEnv } from "./middleware/access";
 import { graphRoutes } from "./routes/graph";
 import { lessonRoutes } from "./routes/lesson";
 import { vocabRoutes } from "./routes/vocab";
+import { checkpointRoutes } from "./routes/checkpoint";
 
 const app = new Hono<AppEnv>();
 
@@ -11,6 +12,7 @@ app.use("/api/*", requireAccess);
 app.route("/", graphRoutes);
 app.route("/", lessonRoutes);
 app.route("/", vocabRoutes);
+app.route("/", checkpointRoutes);
 
 app.get("/api/health", (c) => {
   return c.json({ ok: true, service: "spanish-star-path", ts: Date.now() });

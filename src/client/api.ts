@@ -27,4 +27,24 @@ export const api = {
   }) => request<{ id: number }>("POST", "/api/vocabulary", body),
   grade: (vocabId: number, grade: 1 | 2 | 3 | 4) =>
     request<{ card: unknown }>("POST", `/api/vocabulary/${vocabId}/review`, { grade }),
+  checkpoint: (conceptId: string) =>
+    request<CheckpointPayload>("GET", `/api/concept/${conceptId}/checkpoint`),
+  submitCheckpoint: (
+    conceptId: string,
+    answers: { itemId: string; text: string }[],
+  ) =>
+    request<CheckpointResult>("POST", `/api/concept/${conceptId}/checkpoint`, { answers }),
+};
+
+type CheckpointPayload = {
+  conceptId: string;
+  title: string;
+  items: { id: string; kind: string; prompt: string; example: string | null }[];
+};
+
+export type CheckpointResult = {
+  score: number;
+  mastered: boolean;
+  results: { itemId: string; kind: string; expected: string; got: string; score: number }[];
+  unlocked: { id: string; title: string }[];
 };

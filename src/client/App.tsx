@@ -25,11 +25,15 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    api
-      .graph()
-      .then(setGraph)
-      .catch((e) => setError((e as Error).message));
-  }, []);
+    // Refetch when returning to the map (a checkpoint may have mastered
+    // a node); also on first load.
+    if (route.name === "map") {
+      api
+        .graph()
+        .then(setGraph)
+        .catch((e) => setError((e as Error).message));
+    }
+  }, [route]);
 
   // Due count for the reviews badge; refresh when route changes (a session
   // may have drained the queue).

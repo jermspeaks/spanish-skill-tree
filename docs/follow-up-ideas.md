@@ -50,3 +50,8 @@ Proficiency tier proposal: *new → learned (review state) → used (produced co
 - Voice/speaking exercises (builder) — out until explicitly wanted.
 - Multi-user/shared accounts — Access makes this a config change anyway.
 - Native mobile apps — PWA should be enough.
+
+## Human ideas
+
+- MCP for agents to continue to make new exercises
+- after successful lessons for the day with exercises, spawn an agent for review for creating the next day's review content.

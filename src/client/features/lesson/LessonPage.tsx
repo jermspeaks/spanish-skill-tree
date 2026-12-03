@@ -1,5 +1,6 @@
 import { marked } from "marked";
 import type { LessonPayload } from "../../../shared/graph";
+import { Checkpoint } from "./Checkpoint";
 
 const KIND_LABEL: Record<string, string> = {
   grammar: "grammar",
@@ -62,6 +63,13 @@ export function LessonPage({ lesson }: { lesson: LessonPayload }) {
             </tbody>
           </table>
         </section>
+      )}
+
+      {lesson.status !== "mastered" && (
+        <Checkpoint conceptId={lesson.id} />
+      )}
+      {lesson.status === "mastered" && (
+        <p className="mastered-note">★ Mastered — this node is gold on the star path.</p>
       )}
     </article>
   );

@@ -129,6 +129,155 @@
   color: #9aa2b5;
 }
 
+/* ---- checkpoint ---- */
+.checkpoint {
+  margin-top: 2rem;
+  border: 1px solid #2c3547;
+  border-radius: 12px;
+  padding: 1.25rem;
+  background: #10141d;
+}
+
+.checkpoint h2 {
+  margin-top: 0;
+  color: #ffd75e;
+  font-size: 1rem;
+}
+
+.checkpoint .hint {
+  color: #6b7385;
+  font-size: 0.85rem;
+}
+
+.checkpoint-start {
+  background: #ffd75e;
+  color: #0b0e14;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.checkpoint-cancel {
+  background: transparent;
+  color: #6b7385;
+  border: 1px solid #2c3547;
+  border-radius: 8px;
+  padding: 0.6rem 1.1rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.checkpoint-items {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cp-prompt {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.95rem;
+}
+
+.cp-prompt strong {
+  color: #ffd75e;
+}
+
+.checkpoint input {
+  width: 100%;
+  box-sizing: border-box;
+  background: #0b0e14;
+  border: 1px solid #2c3547;
+  color: #e6e6e6;
+  border-radius: 8px;
+  padding: 0.55rem 0.7rem;
+  font-size: 1rem;
+}
+
+.cp-example {
+  color: #6b7385;
+  font-size: 0.8rem;
+  margin: 0.3rem 0 0;
+}
+
+.checkpoint-actions {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+}
+
+.checkpoint-score {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0.25rem 0 0.75rem;
+}
+
+.checkpoint-score.pass {
+  color: #7ee787;
+}
+
+.checkpoint-score.fail {
+  color: #ffa657;
+}
+
+.unlocked {
+  color: #4c9aff;
+}
+
+.checkpoint-results {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.checkpoint-results .ok .expected {
+  color: #7ee787;
+}
+
+.checkpoint-results .partial .expected {
+  color: #ffa657;
+}
+
+.checkpoint-results .miss .expected {
+  color: #ff7b72;
+}
+
+.checkpoint-results .got {
+  color: #6b7385;
+  margin-left: 0.75rem;
+}
+
+.mastered-note {
+  margin-top: 2rem;
+  color: #ffd75e;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .checkpoint {
+    padding: 1rem;
+  }
+
+  .checkpoint input {
+    font-size: 1rem;
+    padding: 0.7rem 0.7rem;
+  }
+
+  .checkpoint-start,
+  .checkpoint-cancel {
+    padding: 0.8rem 1.2rem;
+  }
+}
+
 /* ---- mobile: keep tables usable, let them scroll horizontally ---- */
 @media (max-width: 700px) {
   .lesson {
