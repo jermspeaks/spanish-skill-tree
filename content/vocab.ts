@@ -79,4 +79,110 @@ export const vocab: Vocab[] = [
   // numbers & time
   { term: "el año", translation: "the year", partOfSpeech: "noun", exampleSentence: "Tengo treinta años.", tags: ["time", "numbers"] },
   { term: "el cumpleaños", translation: "the birthday", partOfSpeech: "noun", exampleSentence: "Hoy es mi cumpleaños.", tags: ["time"] },
+
+  // people & family (noun-gender-basics)
+  { term: "el padre", translation: "the father", partOfSpeech: "noun", exampleSentence: "Mi padre trabaja en la ciudad.", tags: ["people", "family"] },
+  { term: "la madre", translation: "the mother", partOfSpeech: "noun", exampleSentence: "Mi madre está en casa.", tags: ["people", "family"] },
+  { term: "el hijo", translation: "the son", partOfSpeech: "noun", exampleSentence: "Su hijo es estudiante.", tags: ["people", "family"] },
+  { term: "la hija", translation: "the daughter", partOfSpeech: "noun", exampleSentence: "Su hija estudia español.", tags: ["people", "family"] },
+  { term: "el hombre", translation: "the man", partOfSpeech: "noun", exampleSentence: "El hombre es alto.", tags: ["people"] },
+  { term: "la mujer", translation: "the woman / the wife", partOfSpeech: "noun", exampleSentence: "La mujer habla español.", tags: ["people"] },
+
+  // places & things (noun-gender-basics)
+  { term: "el coche", translation: "the car", partOfSpeech: "noun", exampleSentence: "El coche es pequeño.", tags: ["transport"] },
+  { term: "el cine", translation: "the cinema", partOfSpeech: "noun", exampleSentence: "El cine está en la ciudad.", tags: ["places"] },
+  { term: "el hotel", translation: "the hotel", partOfSpeech: "noun", exampleSentence: "El hotel es grande.", tags: ["places"] },
+  { term: "el día", translation: "the day", partOfSpeech: "noun", exampleSentence: "Hoy es un día importante.", tags: ["time"] },
+  { term: "la mano", translation: "the hand", partOfSpeech: "noun", exampleSentence: "El gato está en mi mano.", tags: ["body"] },
+
+  // things (indefinite-article)
+  { term: "el reloj", translation: "the clock / watch", partOfSpeech: "noun", exampleSentence: "El reloj está en la mesa.", tags: ["home"] },
+  { term: "el lápiz", translation: "the pencil", partOfSpeech: "noun", exampleSentence: "El lápiz es pequeño.", tags: ["school"] },
+  { term: "la flor", translation: "the flower", partOfSpeech: "noun", exampleSentence: "La flor es blanca.", tags: ["nature"] },
+  { term: "la silla", translation: "the chair", partOfSpeech: "noun", exampleSentence: "La silla está en la escuela.", tags: ["home"] },
+  { term: "la caja", translation: "the box", partOfSpeech: "noun", exampleSentence: "La caja es grande.", tags: ["home"] },
+
+  // descriptions (adjectives-agreement)
+  { term: "inteligente", translation: "intelligent", partOfSpeech: "adjective", exampleSentence: "Mi hermana es inteligente.", tags: ["descriptions"] },
+  { term: "joven", translation: "young", partOfSpeech: "adjective", exampleSentence: "Mi hermano es joven.", tags: ["descriptions"] },
+  { term: "azul", translation: "blue", partOfSpeech: "adjective", exampleSentence: "El coche es azul.", tags: ["descriptions"] },
+  { term: "marrón", translation: "brown", partOfSpeech: "adjective", exampleSentence: "El perro es marrón.", tags: ["descriptions"] },
+  { term: "viejo", translation: "old", partOfSpeech: "adjective", exampleSentence: "El hotel es viejo.", tags: ["descriptions"] },
+
+  // numbers (numbers-cardinals)
+  { term: "dos", translation: "two", partOfSpeech: "number", exampleSentence: "Dos cafés, por favor.", tags: ["numbers"] },
+  { term: "tres", translation: "three", partOfSpeech: "number", exampleSentence: "Tengo tres libros.", tags: ["numbers"] },
+  { term: "cuatro", translation: "four", partOfSpeech: "number", exampleSentence: "Hay cuatro sillas.", tags: ["numbers"] },
+  { term: "cinco", translation: "five", partOfSpeech: "number", exampleSentence: "La clase tiene cinco estudiantes.", tags: ["numbers"] },
+  { term: "seis", translation: "six", partOfSpeech: "number", exampleSentence: "Tengo seis libros.", tags: ["numbers"] },
+  { term: "siete", translation: "seven", partOfSpeech: "number", exampleSentence: "El restaurante tiene siete mesas.", tags: ["numbers"] },
+  { term: "ocho", translation: "eight", partOfSpeech: "number", exampleSentence: "Ocho amigos están en la escuela.", tags: ["numbers"] },
+  { term: "nueve", translation: "nine", partOfSpeech: "number", exampleSentence: "Mi hermana tiene nueve libros.", tags: ["numbers"] },
+  { term: "diez", translation: "ten", partOfSpeech: "number", exampleSentence: "El perro tiene diez años.", tags: ["numbers"] },
+  { term: "cien", translation: "one hundred", partOfSpeech: "number", exampleSentence: "La escuela tiene cien estudiantes.", tags: ["numbers"] },
+
+  // questions (interrogatives)
+  { term: "quién", translation: "who", partOfSpeech: "pronoun", exampleSentence: "¿Quién está en casa?", tags: ["questions"] },
+  { term: "qué", translation: "what", partOfSpeech: "pronoun", exampleSentence: "¿Qué comes hoy?", tags: ["questions"] },
+  { term: "cuál", translation: "which", partOfSpeech: "pronoun", exampleSentence: "¿Cuál es tu teléfono?", tags: ["questions"] },
+  { term: "cuándo", translation: "when", partOfSpeech: "adverb", exampleSentence: "¿Cuándo trabaja tu madre?", tags: ["questions"] },
+  { term: "dónde", translation: "where", partOfSpeech: "adverb", exampleSentence: "¿Dónde está el gato?", tags: ["questions"] },
+  { term: "cómo", translation: "how", partOfSpeech: "adverb", exampleSentence: "¿Cómo está tu hermana?", tags: ["questions"] },
+
+  // verbs (regular-present)
+  { term: "hablar", translation: "to speak", partOfSpeech: "verb", exampleSentence: "Hablo español con mi familia.", tags: ["verbs"] },
+  { term: "vivir", translation: "to live", partOfSpeech: "verb", exampleSentence: "Vivo en la ciudad.", tags: ["verbs"] },
+  { term: "beber", translation: "to drink", partOfSpeech: "verb", exampleSentence: "Bebo agua.", tags: ["verbs"] },
+  { term: "leer", translation: "to read", partOfSpeech: "verb", exampleSentence: "Leo un libro.", tags: ["verbs"] },
+  { term: "escribir", translation: "to write", partOfSpeech: "verb", exampleSentence: "Escribo mi nombre.", tags: ["verbs"] },
+
+  // verbs (stem-changers)
+  { term: "pensar", translation: "to think", partOfSpeech: "verb", exampleSentence: "Pienso en mi familia.", tags: ["verbs"] },
+  { term: "cerrar", translation: "to close", partOfSpeech: "verb", exampleSentence: "Cierro la caja.", tags: ["verbs"] },
+  { term: "dormir", translation: "to sleep", partOfSpeech: "verb", exampleSentence: "El perro duerme aquí.", tags: ["verbs"] },
+  { term: "volver", translation: "to return", partOfSpeech: "verb", exampleSentence: "Vuelvo a la escuela hoy.", tags: ["verbs"] },
+  { term: "pedir", translation: "to ask for / to order", partOfSpeech: "verb", exampleSentence: "Pido un café, por favor.", tags: ["verbs"] },
+
+  // verbs (irregular-yo-present)
+  { term: "hacer", translation: "to do / to make", partOfSpeech: "verb", exampleSentence: "Hago la comida.", tags: ["verbs", "power"] },
+  { term: "poner", translation: "to put", partOfSpeech: "verb", exampleSentence: "Pongo la mesa.", tags: ["verbs"] },
+  { term: "salir", translation: "to leave / to go out", partOfSpeech: "verb", exampleSentence: "Salgo de la escuela a las cinco.", tags: ["verbs"] },
+  { term: "conocer", translation: "to know (a person / place)", partOfSpeech: "verb", exampleSentence: "Conozco tu escuela.", tags: ["verbs"] },
+  { term: "saber", translation: "to know (a fact)", partOfSpeech: "verb", exampleSentence: "Sé dónde está el hotel.", tags: ["verbs"] },
+  { term: "ver", translation: "to see", partOfSpeech: "verb", exampleSentence: "Veo el coche.", tags: ["verbs", "power"] },
+
+  // hay & things (hay-impersonal)
+  { term: "hay", translation: "there is / there are", partOfSpeech: "verb", exampleSentence: "Hay un gato en la mesa.", tags: ["core"] },
+  { term: "el pan", translation: "the bread", partOfSpeech: "noun", exampleSentence: "El pan está en la mesa.", tags: ["food"] },
+  { term: "la leche", translation: "the milk", partOfSpeech: "noun", exampleSentence: "La leche está fría.", tags: ["food"] },
+  { term: "el vaso", translation: "the glass", partOfSpeech: "noun", exampleSentence: "El vaso está en la mesa.", tags: ["home"] },
+
+  // daily routine (reflexive-verbs)
+  { term: "levantarse", translation: "to get up", partOfSpeech: "verb", exampleSentence: "Me levanto a las siete.", tags: ["daily-routine"] },
+  { term: "ducharse", translation: "to shower", partOfSpeech: "verb", exampleSentence: "Me ducho por la mañana.", tags: ["daily-routine"] },
+  { term: "acostarse", translation: "to go to bed", partOfSpeech: "verb", exampleSentence: "Me acuesto a las diez.", tags: ["daily-routine"] },
+  { term: "despertarse", translation: "to wake up", partOfSpeech: "verb", exampleSentence: "Me despierto a las seis.", tags: ["daily-routine"] },
+
+  // time (ir-a-future)
+  { term: "el verano", translation: "the summer", partOfSpeech: "noun", exampleSentence: "El verano es caliente.", tags: ["time"] },
+  { term: "el fin de semana", translation: "the weekend", partOfSpeech: "phrase", exampleSentence: "Estudio el fin de semana.", tags: ["time"] },
+  { term: "esta noche", translation: "tonight", partOfSpeech: "phrase", exampleSentence: "Voy a estudiar esta noche.", tags: ["time"] },
+
+  // negation (negation-words)
+  { term: "nada", translation: "nothing", partOfSpeech: "adverb", exampleSentence: "No como nada.", tags: ["negation"] },
+  { term: "nadie", translation: "nobody", partOfSpeech: "pronoun", exampleSentence: "Nadie está en casa.", tags: ["negation"] },
+  { term: "nunca", translation: "never", partOfSpeech: "adverb", exampleSentence: "Nunca bebo café.", tags: ["negation"] },
+  { term: "también", translation: "too / also", partOfSpeech: "adverb", exampleSentence: "Mi hermana también habla español.", tags: ["negation"] },
+  { term: "tampoco", translation: "neither / not either", partOfSpeech: "adverb", exampleSentence: "Yo tampoco puedo ir hoy.", tags: ["negation"] },
+
+  // transport & days (core-prepositions)
+  { term: "el autobús", translation: "the bus", partOfSpeech: "noun", exampleSentence: "Voy a la escuela en autobús.", tags: ["transport"] },
+  { term: "el tren", translation: "the train", partOfSpeech: "noun", exampleSentence: "El tren está en la ciudad.", tags: ["transport"] },
+  { term: "el lunes", translation: "Monday", partOfSpeech: "noun", exampleSentence: "El lunes trabajo en la escuela.", tags: ["time"] },
+  { term: "el domingo", translation: "Sunday", partOfSpeech: "noun", exampleSentence: "El domingo estoy en casa.", tags: ["time"] },
+
+  // accent examples (accent-rules)
+  { term: "el médico", translation: "the doctor", partOfSpeech: "noun", exampleSentence: "El médico está aquí.", tags: ["people"] },
+  { term: "el árbol", translation: "the tree", partOfSpeech: "noun", exampleSentence: "El árbol es grande.", tags: ["nature"] },
+  { term: "el inglés", translation: "English (language)", partOfSpeech: "noun", exampleSentence: "Mi hermana estudia inglés.", tags: ["languages"] },
 ];

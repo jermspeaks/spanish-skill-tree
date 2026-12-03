@@ -301,7 +301,9 @@
     "status": "needs-authoring",
     "level": "A1",
     "band": "Numbers & questions",
-    "requires": [],
+    "requires": [
+      "indefinite-article"
+    ],
     "sources": [
       {
         "unit": 25,

@@ -3,7 +3,7 @@
   "status": "draft",
   "counts": {
     "concepts": 85,
-    "edges": 83,
+    "edges": 84,
     "unitsMapped": 126
   },
   "bands": [
@@ -183,7 +183,9 @@
       ],
       "level": "A1",
       "band": "Numbers & questions",
-      "requires": []
+      "requires": [
+        "indefinite-article"
+      ]
     },
     {
       "id": "numbers-ordinals",
@@ -987,6 +989,10 @@
     {
       "from": "quantity-words",
       "to": "comparison-with-nouns"
+    },
+    {
+      "from": "indefinite-article",
+      "to": "numbers-cardinals"
     },
     {
       "from": "numbers-cardinals",

@@ -55,7 +55,7 @@ const BANDS = [
   {
     name: "Numbers & questions",
     entries: [
-      { id: "numbers-cardinals", units: [25, 26], lvl: "A1" },
+      { id: "numbers-cardinals", units: [25, 26], lvl: "A1", req: ["indefinite-article"] },
       { id: "numbers-ordinals", units: [27], lvl: "A2" },
       { id: "interrogatives", units: [30, 31, 32], lvl: "A1", req: ["subject-pronouns-ser"] },
       { id: "exclamations", units: [33], lvl: "A2" },

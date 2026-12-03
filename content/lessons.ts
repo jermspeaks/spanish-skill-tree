@@ -244,4 +244,483 @@ Want to do: **quiero + infinitive** (*Quiero comer*).
     ],
     introducesVocab: ["tener", "querer", "poder", "ir", "comer", "el restaurante", "el año", "trabajar", "estudiar"],
   },
+
+  "noun-gender-basics": {
+    body: `# Nouns: Masculine & Feminine
+
+Every Spanish noun has a gender — and that gender controls every article and adjective around it. Storing the gender *with* the word is half of agreement.
+
+## People: usually -o / -a
+
+| masculine | feminine | |
+|---|---|---|
+| el hijo | la hija | son / daughter |
+| el padre | la madre | father / mother |
+| el profesor | la profesora | teacher |
+| el doctor | la doctora | doctor |
+
+Famous irregular pairs: *el actor → la actriz*, *el rey → la reina*. And some pairs are simply different words: *el hombre → la mujer*.
+
+Invariable endings — no change at all: **-ante, -ista**: *el/la estudiante, el/la pianista*.
+
+## Things: the pattern, then the exceptions
+
+- **-o → masculine**: *el libro, el vaso, el teléfono*
+- **-a → feminine**: *la casa, la mesa, la silla*
+
+PERO — memorize these as chunks:
+
+- masculine despite **-a**: *el día, el mapa, el problema, el idioma*
+- feminine despite **-o**: *la mano, la foto, la moto, la radio*
+
+**-e / consonant** nouns are either: masculine by default (*el coche, el cine, el hotel, el lápiz, el pan*), feminine for **-ción / -sión / -dad** (*la canción, la ciudad, la universidad*) plus a set to learn (*la clase, la noche, la leche, la flor*).
+
+## The habit that pays forever
+
+Learn the article **with** the noun: *el problema*, never bare *problema*. This dictionary stores nouns with their article for exactly this reason.`,
+    examples: [
+      { es: "Mi padre trabaja en la ciudad y mi madre trabaja aquí.", en: "My father works in the city and my mother works here." },
+      { es: "La hija de mi hermana es una niña pequeña.", en: "My sister's daughter is a little girl." },
+      { es: "El coche de mi madre está en el hotel.", en: "My mother's car is at the hotel." },
+    ],
+    introducesVocab: ["el padre", "la madre", "el hijo", "la hija", "el hombre", "la mujer", "el coche", "el cine", "el hotel", "la noche", "el día", "la mano"],
+  },
+
+  "indefinite-article": {
+    body: `# The Indefinite Article: un, una, unos, unas
+
+| | masculine | feminine |
+|---|---|---|
+| singular | **un** libro | **una** casa |
+| plural | **unos** libros | **unas** casas |
+
+## Two jobs
+
+1. **Identify** — slotting something into a class:
+   - *—¿Qué es eso? —Es un reloj.*
+   - *La papaya es una fruta.*
+2. **Quantity** — *un/una* = one; *unos/unas* = some, a few:
+   - *Una entrada, por favor.*
+   - *He comprado unos libros.*
+
+*Unos/unas* also cover plural-only objects: *unas tijeras* (scissors), *unos vaqueros* (jeans).
+
+## The famous trap: un before stressed a-
+
+Feminine nouns starting with a **stressed a-** take **un** in the singular: *un águila, un aula* — but *unas águilas*, and *una pequeña hacha* (an adjective in between restores *una*).`,
+    examples: [
+      { es: "Es un reloj y son unas sillas.", en: "It's a clock and they're some chairs." },
+      { es: "Un lápiz y una flor, por favor.", en: "A pencil and a flower, please." },
+      { es: "Hay unas cajas en el coche.", en: "There are some boxes in the car." },
+    ],
+    introducesVocab: ["el reloj", "el lápiz", "la flor", "la silla", "la caja"],
+  },
+
+  "adjectives-agreement": {
+    body: `# Adjectives & Agreement
+
+Adjectives copy their noun — gender and number. This is the engine behind *la casa blanca / los gatos negros*.
+
+## The forms
+
+| ending | masculine sing. | feminine sing. | plural |
+|---|---|---|---|
+| -o | pequeño | pequeña | pequeños / pequeñas |
+| -e | inteligente | inteligente | inteligentes |
+| consonant | azul | azul | azules |
+| -or / -án / -ón | encantador | encantadora | encantadores / encantadoras |
+
+Spelling bites: *feliz → felices, joven → jóvenes, marrón → marrones*.
+
+## Three rules
+
+1. The adjective matches its noun: *Susana y Elena son muy trabajadoras.*
+2. A mixed group (masculine + feminine) takes the **masculine plural**: *Antonio y Marta son altos.*
+3. Most adjectives follow the noun: *un coche pequeño* — opposite of English word order.`,
+    examples: [
+      { es: "Mi hermana es inteligente y mi hermano es alto.", en: "My sister is intelligent and my brother is tall." },
+      { es: "El coche es azul y la casa es pequeña.", en: "The car is blue and the house is small." },
+      { es: "Los gatos negros y los perros blancos.", en: "The black cats and the white dogs." },
+    ],
+    introducesVocab: ["inteligente", "joven", "azul", "marrón", "viejo"],
+  },
+
+  "numbers-cardinals": {
+    body: `# Numbers: uno, dos, tres…
+
+## 0–10
+
+cero · uno · dos · tres · cuatro · cinco · seis · siete · ocho · nueve · diez
+
+Tens: *veinte, treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa*. Compounds use **y**: *treinta y dos*. The 20s are single words: *veintiuno, veintidós*.
+
+## Bigger numbers
+
+- **100** = *cien* — but *ciento uno* (101+)
+- **200–900** agree in gender: *doscientos libros / doscientas personas*
+- **1.000** = *mil* (never *un mil*); *dos mil, diez mil*
+- **1.000.000** = *un millón **de*** personas; *dos millones de*
+
+## What numbers unlock
+
+- Age: *Tengo treinta años.*
+- Dates: *Hoy es el cuatro de febrero.*
+- Time: *a las tres y veinte*
+- Exact quantities: *En mi clase hay catorce estudiantes.*
+
+*Uno/una* shrink before a noun: *veintiún hombres, treinta y una libras* — see the indefinite-article node.`,
+    examples: [
+      { es: "Dos cafés, por favor.", en: "Two coffees, please." },
+      { es: "Mi hermano tiene veinte años y mi hermana trece.", en: "My brother is twenty and my sister is thirteen." },
+      { es: "La escuela tiene cien estudiantes y dos mil libros.", en: "The school has one hundred students and two thousand books." },
+    ],
+    introducesVocab: ["dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve", "diez", "cien"],
+  },
+
+  "interrogatives": {
+    body: `# Interrogatives: quién, qué, cuál, cuándo, dónde
+
+Question words carry a written accent — always: *¿Qué? ¿Quién? ¿Dónde?* (the accent-rules node explains why).
+
+| word | asks about | example |
+|---|---|---|
+| **¿quién?** (¿quiénes?) | a person's identity | *¿Quién es esa señora?* |
+| **¿qué?** | things, actions, definitions | *¿Qué tienes en la mano?* |
+| **¿qué + noun?** | a kind of thing | *¿Qué queso prefieres?* |
+| **¿cuál?** (¿cuáles?) | which one, from a set | *¿Cuál es tu coche?* |
+| **¿cuándo?** | time | *¿Cuándo empieza la clase?* |
+| **¿dónde?** | place | *¿Dónde está el hotel?* |
+| **¿cómo?** | manner, state | *¿Cómo está tu hermana?* |
+
+## Word order
+
+- Interrogative as **subject** → question word + verb: *¿Quién ha llamado?*
+- Interrogative as **complement** → question word + verb + subject: *¿Qué ha vendido Alejo?*`,
+    examples: [
+      { es: "¿Quién trabaja en la escuela?", en: "Who works at the school?" },
+      { es: "¿Qué comes hoy y dónde?", en: "What are you eating today, and where?" },
+      { es: "¿Cuál es tu teléfono? ¿Cuándo trabajas?", en: "Which is your phone? When do you work?" },
+    ],
+    introducesVocab: ["quién", "qué", "cuál", "cuándo", "dónde", "cómo"],
+  },
+
+  "regular-present": {
+    body: `# Present Tense: Regular Verbs
+
+Cut the infinitive ending, add the person ending. Three conjugations, one system:
+
+| person | -ar (trabajar) | -er (comer) | -ir (vivir) |
+|---|---|---|---|
+| yo | trabaj**o** | com**o** | viv**o** |
+| tú | trabaj**as** | com**es** | viv**es** |
+| usted / él / ella | trabaj**a** | com**e** | viv**e** |
+| nosotros/-as | trabaj**amos** | com**emos** | viv**imos** |
+| vosotros/-as | trabaj**áis** | com**éis** | viv**ís** |
+| ustedes / ellos | trabaj**an** | com**en** | viv**en** |
+
+## What the present covers
+
+- Facts and information: *Mi hermano trabaja en una empresa.*
+- Habits: *Cenamos temprano todos los días. ¿Trabajas los domingos?*
+- General truths: *La Tierra gira alrededor del Sol.*
+
+## One built-in irregular
+
+*ver*: **veo, ves, ve**, vemos, veis, ven — a one-letter stem plus the regular endings.`,
+    examples: [
+      { es: "Yo hablo español con mi familia.", en: "I speak Spanish with my family." },
+      { es: "No bebo café, como pan.", en: "I don't drink coffee, I eat bread." },
+      { es: "¿Dónde vives? — Vivo en la ciudad.", en: "Where do you live? — I live in the city." },
+    ],
+    introducesVocab: ["hablar", "vivir", "beber", "leer", "escribir"],
+  },
+
+  "stem-changers": {
+    body: `# Stem-Changing Verbs (the "boot" verbs)
+
+The endings stay regular; a stressed vowel **inside the stem** changes. *nosotros/vosotros* keep the normal stem — the changes draw a boot shape on the conjugation table.
+
+## e → ie (querer, pensar, cerrar, empezar, preferir, entender)
+
+| | querer |
+|---|---|
+| yo | **quiero** |
+| tú | quieres |
+| usted / él / ella | quiere |
+| nosotros | **queremos** |
+| vosotros | **queréis** |
+| ustedes / ellos | quieren |
+
+## o → ue (poder, dormir, contar, volver, encontrar)
+
+*duermo, duermes, duerme… dormimos, dormís, duermen.* Also **jugar** (u→ue): *juego, juegas… jugamos.*
+
+## e → i (only -ir verbs: pedir, seguir, repetir)
+
+*pido, pides, pide… pedimos, pedís, piden.*
+
+## Two outliers you already know
+
+*venir → vengo…* and *decir → digo…* have an irregular **yo on top of** the stem change — that's the next node.`,
+    examples: [
+      { es: "Quiero dormir ahora.", en: "I want to sleep now." },
+      { es: "¿Piensas volver a la escuela hoy?", en: "Are you thinking of coming back to the school today?" },
+      { es: "No puedo cerrar la caja. Pido un café.", en: "I can't close the box. I'm ordering a coffee." },
+    ],
+    introducesVocab: ["pensar", "cerrar", "dormir", "volver", "pedir"],
+  },
+
+  "irregular-yo-present": {
+    body: `# Irregular Yo Forms
+
+Regular everywhere except the *yo* form — so you only memorize the yo:
+
+| verb | yo | rest |
+|---|---|---|
+| hacer | **hago** | haces, hace, hacemos… |
+| poner | **pongo** | pones, pone, ponemos… |
+| traer | **traigo** | traes, trae, traemos… |
+| salir | **salgo** | sales, sale, salimos… |
+| conocer | **conozco** | conoces, conoce, conocemos… |
+| conducir | **conduzco** | conduces, conduce… |
+| saber | **sé** | sabes, sabe, sabemos… |
+| dar | **doy** | das, da, damos… |
+
+Two patterns worth seeing: **-go** (hago, salgo, pongo) and **-zco** after a vowel (conozco, conduzco).
+
+## Fully irregular, but with familiar faces
+
+- *ver*: veo, ves, ve, vemos, veis, ven
+- *oír*: oigo, oyes, oye, oímos, oís, oyen
+- *ir*: voy, vas, va, vamos, vais, van — already yours from the power verbs.`,
+    examples: [
+      { es: "Hago la comida y pongo la mesa.", en: "I make the food and set the table." },
+      { es: "¿Sabes dónde está el hotel?", en: "Do you know where the hotel is?" },
+      { es: "Salgo de la escuela a las cinco. Conozco a tu hermano.", en: "I leave the school at five. I know your brother." },
+    ],
+    introducesVocab: ["hacer", "poner", "salir", "conocer", "saber", "ver"],
+  },
+
+  "hay-impersonal": {
+    body: `# Hay: There is / There are
+
+*Hay* is *haber* in its impersonal form — it **never changes**, whatever follows.
+
+## The pattern
+
+- *hay* + **un/una** + singular: *Hay un vaso en la mesa.*
+- *hay* + a number or plural: *Hay cinco alumnos. Hay naranjas en la nevera.*
+- *hay* + non-countable: *Hay pan. ¿Hay leche? — No hay mucho.*
+
+## Negatives
+
+- *No hay **ningún** hotel en esta calle.* (ningún/ninguna + singular)
+- *No hay árboles en mi calle.*
+
+Ask about it: *¿Cuántos chicos hay en tu clase? — Hay nueve.*
+
+## The junction: hay vs estar
+
+Both put things in places, but:
+
+- ***hay*** — **existence** (one of many, unidentified): *Hay un cine en mi barrio.*
+- ***estar*** — **location** of something specific: *El cine está en la calle Mayor.*
+
+*Hay un teléfono en la mesa* (some phone) vs *El teléfono está en la mesa* (your phone).`,
+    examples: [
+      { es: "Hay un gato en la mesa.", en: "There's a cat on the table." },
+      { es: "En mi casa hay dos relojes.", en: "There are two clocks in my house." },
+      { es: "No hay leche, pero hay pan.", en: "There's no milk, but there's bread." },
+    ],
+    introducesVocab: ["hay", "el pan", "la leche", "el vaso"],
+  },
+
+  "reflexive-verbs": {
+    body: `# Reflexive Verbs: me, te, se
+
+Daily-routine verbs pair the action with the doer — you wake **yourself** up, wash **yourself**. The infinitive wears *se*: *levantarse, ducharse*.
+
+## The pronouns (before the conjugated verb)
+
+| person | pronoun | levantarse |
+|---|---|---|
+| yo | **me** | me levanto |
+| tú | **te** | te levantas |
+| usted / él / ella | **se** | se levanta |
+| nosotros/-as | **nos** | nos levantamos |
+| vosotros/-as | **os** | os levantáis |
+| ustedes / ellos | **se** | se levantan |
+
+Stem changes survive the se: *despertarse → me despierto, te despiertas… nos despertamos.*
+
+## The contrast that bites
+
+- *Me lavo* — I wash **myself**.
+- *Lavo el coche* — I wash the car. (same verb; no reflexive needed)
+
+## The routine module
+
+*Me despierto a las seis, me levanto, me ducho, me acuesto a las diez…* — the daily-routine vocabulary lives in this node's dictionary seed.`,
+    examples: [
+      { es: "Me levanto a las siete y mi hermano se levanta a las ocho.", en: "I get up at seven and my brother gets up at eight." },
+      { es: "Me ducho por la mañana y me acuesto a las diez.", en: "I shower in the morning and go to bed at ten." },
+      { es: "¿Te despiertas temprano? — No, nunca.", en: "Do you wake up early? — No, never." },
+    ],
+    introducesVocab: ["levantarse", "ducharse", "acostarse", "despertarse"],
+  },
+
+  "ir-a-future": {
+    body: `# The Near Future: ir a + infinitive
+
+You already own *ir* (voy, vas, va…). Point it at another verb and the future comes free:
+
+**voy / vas / va / vamos / vais / van + a + infinitive**
+
+- *Voy a estudiar esta noche.*
+- *¿Qué vas a hacer esta noche? — Voy a ir al cine.*
+- *Vamos a cenar en un restaurante mexicano.*
+
+## When to use it
+
+Plans and intentions — now, tonight, mañana, este verano: *Tengo sueño. Voy a acostarme.*
+
+## With reflexive verbs — either position
+
+- *Laura y Jaime **van a casarse** este verano.*
+- *Laura y Jaime **se van a casar** este verano.*
+
+Both correct: the pronoun slides in front of the conjugated verb or hangs off the infinitive.`,
+    examples: [
+      { es: "Voy a estudiar español esta noche.", en: "I'm going to study Spanish tonight." },
+      { es: "Mi hermana va a trabajar este verano.", en: "My sister is going to work this summer." },
+      { es: "¿Qué vas a hacer el fin de semana?", en: "What are you going to do on the weekend?" },
+    ],
+    introducesVocab: ["el verano", "el fin de semana", "esta noche"],
+  },
+
+  "negation-words": {
+    body: `# Negation: no, nada, nadie, nunca
+
+## Where no goes
+
+Before the verb, after object pronouns: *No tengo hambre. No las encuentro.*
+
+## Spanish stacks negatives
+
+Unlike English, extra negative words **agree** with the no:
+
+- *No veo **nada**.* (I don't see anything)
+- *No conozco a **nadie**.* (I don't know anyone)
+- **Nunca** bebo café.
+
+When the negative word comes **before** the verb, *no* disappears:
+
+- *Nadie está en casa.* — but *No está en casa **nadie**.*
+
+## Coincidence: también / tampoco
+
+- *Yo también* — me too (agreeing with an affirmative)
+- *Yo tampoco* — me neither (agreeing with a negative)
+
+*—No puedo ir hoy. —Yo tampoco.*`,
+    examples: [
+      { es: "No como nada por la noche.", en: "I don't eat anything at night." },
+      { es: "Nunca bebo café.", en: "I never drink coffee." },
+      { es: "—No puedo ir hoy. —Yo tampoco.", en: "—I can't go today. —Me neither." },
+    ],
+    introducesVocab: ["nada", "nadie", "nunca", "también", "tampoco"],
+  },
+
+  "core-prepositions": {
+    body: `# Core Prepositions: a, de, en
+
+## a — time, people, direction
+
+- Time of day: *a las cinco, a mediodía*
+- Personal **a** before a specific person (or pet) as object: *Veo a Pedro. Le doy la comida a los gatos.*
+- Direction: *Voy a la escuela.* — and **a + el = al**: *Voy al cine.*
+
+## de — origin, possession
+
+- Origin: *Soy de California.*
+- Possession runs **backwards** vs English: *el coche **de** mi madre* (my mother's car).
+
+## en — place, transport, dates
+
+- Transport: *en autobús, en tren* (not *por*)
+- Months and years: *en enero, en 1492* — but *el 12 de octubre*
+
+## desde / hasta
+
+Start and end points in time: *Trabajo desde las ocho hasta las cinco.*`,
+    examples: [
+      { es: "Voy a la escuela en autobús.", en: "I go to school by bus." },
+      { es: "El coche de mi madre es azul.", en: "My mother's car is blue." },
+      { es: "El lunes trabajo desde las ocho hasta las cinco.", en: "On Monday I work from eight to five." },
+    ],
+    introducesVocab: ["el autobús", "el tren", "el lunes", "el domingo"],
+  },
+
+  "accent-rules": {
+    body: `# Accent Rules: Why the Tilde Exists
+
+Two stress rules predict most words; the tilde marks every rule-breaker.
+
+## The two rules
+
+1. Ends in a **vowel, n, or s** → stress the penultimate syllable: *ca-sa, ha-blan, es-tu-dian-tes*
+2. Ends in any **other consonant** → stress the last syllable: *es-pa-ñol, ha-blar, re-loj*
+
+## The tilde overrides
+
+When the stress breaks the rules, write an accent on the strong syllable:
+
+- *teléfono* (rule 1 would predict te-le-**fo**-no; the stress is te-**lé**-)
+- *lápiz, inglés, sábado, médico, árbol, azúcar*
+
+## Diphthongs and hiatus
+
+Weak vowels *i, u* merge with strong vowels into one syllable — and when the weak vowel carries the stress, it gets the tilde:
+
+- *adiós, león* (stressed weak vowel)
+- *día, continúa* (the vowels split — hiatus — and the tilde marks the strong part)
+
+## Plurals shift the accent
+
+- *inglés → ingleses*, *autobús → autobuses* (rule 1 restored, tilde drops)
+- *joven → jóvenes*, *ratón → ratones* (rule broken, tilde gained)
+
+## Ties back
+
+Interrogatives (*¿qué?, ¿dónde?*) always carry their accent — they are rule-breakers by design.`,
+    examples: [
+      { es: "El médico trabaja en el hospital.", en: "The doctor works at the hospital." },
+      { es: "Hay un árbol grande en la escuela.", en: "There's a big tree at the school." },
+      { es: "Mi hermana estudia inglés.", en: "My sister studies English." },
+    ],
+    introducesVocab: ["el médico", "el árbol", "el inglés"],
+  },
+
+  "capitalization": {
+    body: `# Capitalization: Much Less Than English
+
+Spanish capitalizes far less. Months, days of the week, languages and nationalities all stay lowercase: *el lunes, enero, inglés, español*.
+
+## What does take a capital
+
+1. The first word of a sentence and after a period: *He visto a Jaime. Me ha dado recuerdos para ti.*
+2. After a colon opening a letter: *Querida Luis:*
+3. Proper names — people, places, institutions: *Arturo Sánchez, Museo del Prado, Bolivia*
+4. Titles of dignity and treatment abbreviations: *el Rey, Sra. Allende, Dr. Blanco*
+
+## The article follows the name
+
+When a proper name carries an article, capitalize it too: *La Paz, El Escorial, Los Álamos.*`,
+    examples: [
+      { es: "El lunes trabajo en la escuela.", en: "On Monday I work at the school." },
+      { es: "Mi hermana estudia inglés en el verano.", en: "My sister studies English in the summer." },
+      { es: "La Paz es una ciudad grande.", en: "La Paz is a big city." },
+    ],
+    introducesVocab: [],
+  },
 };
