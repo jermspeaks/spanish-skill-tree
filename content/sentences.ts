@@ -392,7 +392,6 @@ export const sentences: Sentence[] = [
   // future-forms-contrast
   { text: "Vamos a estudiar español este año.", translation: "We're going to study Spanish this year.", requiresVocab: ["ir", "estudiar", "el año"], requiresConcepts: ["future-forms-contrast"] },
   { text: "Mañana voy al cine, luego hablaré con mi madre.", translation: "Tomorrow I'm going to the cinema; later I'll talk with my mother.", requiresVocab: ["ir", "el cine", "luego", "hablar", "la madre"], requiresConcepts: ["future-forms-contrast"] },
-  { text: "El año que viene viviré en California.", translation: "Next year I will live in California.", requiresVocab: ["el año que viene", "vivir"], requiresConcepts: ["future-forms-contrast"] },
   { text: "Creo que hará frío mañana.", translation: "I think it will be cold tomorrow.", requiresVocab: ["creer", "hacer", "frío", "mañana"], requiresConcepts: ["future-forms-contrast"] },
 
   // perfect-vs-preterite

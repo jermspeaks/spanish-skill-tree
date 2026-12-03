@@ -115,6 +115,16 @@ export function validateBundle(bundle: ContentBundle): string[] {
     }
   }
 
+  // Sentence texts must be unique — the D1 table enforces it, and a dup
+  // would silently overwrite the earlier sentence's tags at sync time.
+  const seenTexts = new Set<string>();
+  for (const sentence of bundle.sentences) {
+    if (seenTexts.has(sentence.text)) {
+      errors.push(`duplicate sentence text "${sentence.text}"`);
+    }
+    seenTexts.add(sentence.text);
+  }
+
   // Cycle check on the prerequisite graph (edges are prerequisite -> dependent).
   const adj = new Map<string, string[]>();
   for (const edge of bundle.edges) {
