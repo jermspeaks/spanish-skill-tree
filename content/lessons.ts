@@ -1488,4 +1488,119 @@ Doubt, denial, and impersonal opinions (*no creo que...*, *es posible que...*) f
     ],
     introducesVocab: ["tener ganas de"],
   },
+
+  "subjunctive-probability": {
+    body: `# Maybe: probability + subjunctive
+
+## The trigger expressions, by strength
+
+All pull **que + subjunctive** for the present or future:
+
+| expression | meaning |
+|---|---|
+| **es posible que** | it's possible that |
+| **puede que** | it may be that |
+| **posiblemente / probablemente** | possibly / probably |
+| **quizá / tal vez** | maybe, perhaps |
+
+- *Es posible que él trabaje mañana.*
+- *Quizá **esté** en casa.* — maybe he's home.
+- *Probablemente **venga** luego.* — he'll probably come later.
+
+## Watch the mood flip
+
+These expressions are uncertain, so the verb slips into the subjunctive — even when the same words look like statements: *Puede que haga frío* (maybe), but *Hace frío* (fact).
+
+## For the past
+
+Past doubt takes the imperfect subjunctive (*Era poco probable que encontrara trabajo*) — that node arrives later. For now: present/future doubt → present subjunctive.`,
+    examples: [
+      { es: "Es posible que él trabaje mañana.", en: "It's possible he'll work tomorrow." },
+      { es: "Quizá esté en casa.", en: "Maybe he's at home." },
+      { es: "Probablemente venga luego.", en: "He'll probably come later." },
+    ],
+    introducesVocab: ["posible", "probablemente", "quizá"],
+  },
+
+  "indicative-vs-subjunctive": {
+    body: `# Creo que es / No creo que sea
+
+## Opinion verbs: assertion → indicative, denial → subjunctive
+
+With **creer, pensar, parecer, estar seguro de, recordar** and truth expressions (*es verdad, es cierto, está claro*):
+
+- **Affirming** your opinion → **indicative**: *Creo que mi madre **está** en casa.*
+- **Negating or questioning** it → **subjunctive**: *No creo que **esté** en casa.*
+
+The negative flips the mood because the sentence no longer claims reality — it distances itself from it.
+
+- *Me parece que va a nevar.* vs *No me parece que vaya a nevar.*
+- *Es verdad que mi hermana estudia español.* vs *¿Es verdad que estudie...?* (questions can go either way; the negative always drops into the subjunctive)
+
+## The habit to build
+
+Hear yourself say **no** before an opinion verb? Reach for the subjunctive. That single reflex covers most real-life uses.`,
+    examples: [
+      { es: "Creo que mi madre está en casa.", en: "I think my mother is at home." },
+      { es: "No creo que esté en casa.", en: "I don't think she's at home." },
+      { es: "Es verdad que mi hermana estudia español.", en: "It's true that my sister studies Spanish." },
+    ],
+    introducesVocab: ["creer", "la verdad"],
+  },
+
+  "future-forms-contrast": {
+    body: `# Three Futures: haré / voy a hacer / hago
+
+## Pick by distance and certainty
+
+| form | use |
+|---|---|
+| **ir a + infinitive** | current plans and about-to-happen: *Vamos a estudiar español este año.* |
+| **simple future** (hablaré) | farther-out events and predictions: *El año que viene viviré en California.* · *Creo que hará frío.* |
+| **present** | scheduled, already on the calendar: *Mañana voy al cine.* / *El autobús sale a las ocho.* |
+
+## The certainty dial
+
+*¡Va a estrellarse!* — you can see it happening. *Tendrá un accidente, pero no será grave* — a forecast. The closer and more certain, the more *ir a* wins; the farther or more speculative, the more the simple future wins.
+
+## They stack in one sentence
+
+*Mañana **voy** al cine (scheduled); luego **hablaré** con mi madre (further out).* Same tools, different distances — you own all three forms now, and this node is just choosing between them.`,
+    examples: [
+      { es: "Vamos a estudiar español este año.", en: "We're going to study Spanish this year." },
+      { es: "Mañana voy al cine, luego hablaré con mi madre.", en: "Tomorrow I'm going to the cinema; later I'll talk with my mother." },
+      { es: "El año que viene viviré en California.", en: "Next year I will live in California." },
+    ],
+    introducesVocab: [],
+  },
+
+  "perfect-vs-preterite": {
+    body: `# Perfect vs Preterite: the time window
+
+## Same rule as Spain uses it, now with the full contrast
+
+**Perfect** (he comido) — the window is still open, and you're in it:
+
+- *Hoy he trabajado en la escuela.* — today isn't over
+- *Esta semana he leído una novela.* — the week is still running
+- *Hace un rato... he visto a mi madre.* — very recent past
+
+**Preterite** (comí) — the window is closed:
+
+- *Ayer trabajé en casa.* — yesterday is done
+- *La semana pasada leí dos novelas.* — last week is over
+- *Hace una semana vimos a mi madre.* — a week ago is already history
+
+## The line moves with the word, not the tense
+
+*Hoy he comido* (Spain) but *hoy comí* (Latin America) — same sentence, different tradition. What never changes: **ayer, anoche, la semana pasada always take preterite**, and *hoy, esta semana, este año* lean perfect (in Spain).
+
+One question settles it: **is the time window still open?** Yes → perfect. No → preterite.`,
+    examples: [
+      { es: "Hoy he trabajado en la escuela; ayer trabajé en casa.", en: "Today I've worked at the school; yesterday I worked at home." },
+      { es: "Esta semana he leído una novela; la semana pasada leí dos.", en: "This week I've read a novel; last week I read two." },
+      { es: "¿Qué has comido hoy?", en: "What have you eaten today?" },
+    ],
+    introducesVocab: [],
+  },
 };

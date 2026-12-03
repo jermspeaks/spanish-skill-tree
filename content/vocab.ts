@@ -269,4 +269,13 @@ export const vocab: Vocab[] = [
   { term: "esperar", translation: "to hope / to wait", partOfSpeech: "verb", exampleSentence: "Espero que trabajes mañana.", tags: ["verbs", "power"] },
   { term: "tener ganas de", translation: "to feel like", partOfSpeech: "phrase", exampleSentence: "Tengo ganas de comer sopa.", tags: ["verbs", "emotions"] },
   { term: "venir", translation: "to come", partOfSpeech: "verb", exampleSentence: "¿Vienes a casa hoy?", tags: ["verbs", "power"] },
+
+  // subjunctive-probability
+  { term: "posible", translation: "possible", partOfSpeech: "adjective", exampleSentence: "Es posible que él trabaje mañana.", tags: ["probability", "core"] },
+  { term: "probablemente", translation: "probably", partOfSpeech: "adverb", exampleSentence: "Probablemente venga luego.", tags: ["probability"] },
+  { term: "quizá", translation: "maybe / perhaps", partOfSpeech: "adverb", exampleSentence: "Quizá esté en casa.", tags: ["probability"] },
+
+  // indicative-vs-subjunctive
+  { term: "creer", translation: "to believe / to think", partOfSpeech: "verb", exampleSentence: "Creo que mi madre está en casa.", tags: ["verbs", "opinion"] },
+  { term: "la verdad", translation: "the truth", partOfSpeech: "noun", exampleSentence: "Es verdad que mi hermana estudia español.", tags: ["core"] },
 ];

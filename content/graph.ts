@@ -302,6 +302,34 @@ export const concepts = [
     kind: "conjugation",
     sortKey: 281,
   },
+  {
+    id: "subjunctive-probability",
+    title: "Maybe: probability + subjunctive",
+    summary: "es posible que, puede que, quizá — uncertainty pulls the verb into the subjunctive.",
+    kind: "conjugation",
+    sortKey: 282,
+  },
+  {
+    id: "indicative-vs-subjunctive",
+    title: "Creo que es / No creo que sea",
+    summary: "Opinion verbs assert with the indicative and deny with the subjunctive — the mood fork.",
+    kind: "conjugation",
+    sortKey: 283,
+  },
+  {
+    id: "future-forms-contrast",
+    title: "Three Futures: haré / voy a hacer / hago",
+    summary: "Pick by distance and certainty — plans, forecasts, and calendar entries.",
+    kind: "grammar",
+    sortKey: 284,
+  },
+  {
+    id: "perfect-vs-preterite",
+    title: "Perfect vs Preterite: the time window",
+    summary: "Open window → he comido; closed window → comí. Same rule, moving line.",
+    kind: "grammar",
+    sortKey: 285,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -358,4 +386,9 @@ export const edges: Edge[] = [
   { from: "regular-present", to: "subjunctive-regular" },
   { from: "subjunctive-regular", to: "subjunctive-irregular" },
   { from: "subjunctive-irregular", to: "subjunctive-wishes" },
+  // Mood fork + the two junctions
+  { from: "subjunctive-wishes", to: "subjunctive-probability" },
+  { from: "subjunctive-probability", to: "indicative-vs-subjunctive" },
+  { from: "future-simple", to: "future-forms-contrast" },
+  { from: "present-perfect", to: "perfect-vs-preterite" },
 ];

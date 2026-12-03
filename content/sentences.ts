@@ -375,4 +375,29 @@ export const sentences: Sentence[] = [
   { text: "Me gusta que mi familia esté aquí.", translation: "I like it that my family is here.", requiresVocab: ["gustar", "la familia", "estar", "aquí"], requiresConcepts: ["subjunctive-wishes", "gustar-verbs"] },
   { text: "Tengo ganas de comer sopa.", translation: "I feel like eating soup.", requiresVocab: ["tener", "comer", "la sopa"], requiresConcepts: ["subjunctive-wishes"] },
   { text: "Espero que hagas la comida.", translation: "I hope you make the food.", requiresVocab: ["esperar", "hacer", "la comida"], requiresConcepts: ["subjunctive-wishes"] },
+
+  // subjunctive-probability
+  { text: "Es posible que él trabaje mañana.", translation: "It's possible he'll work tomorrow.", requiresVocab: ["posible", "trabajar", "mañana"], requiresConcepts: ["subjunctive-probability"] },
+  { text: "Quizá esté en casa.", translation: "Maybe he's at home.", requiresVocab: ["quizá", "estar", "en casa"], requiresConcepts: ["subjunctive-probability"] },
+  { text: "Probablemente venga luego.", translation: "He'll probably come later.", requiresVocab: ["probablemente", "venir", "luego"], requiresConcepts: ["subjunctive-probability"] },
+  { text: "Puede que haga frío hoy.", translation: "It may be cold today.", requiresVocab: ["hacer", "frío", "hoy"], requiresConcepts: ["subjunctive-probability"] },
+  { text: "Tal vez coma sopa.", translation: "Maybe she'll eat soup.", requiresVocab: ["comer", "la sopa"], requiresConcepts: ["subjunctive-probability"] },
+
+  // indicative-vs-subjunctive
+  { text: "Creo que mi madre está en casa.", translation: "I think my mother is at home.", requiresVocab: ["creer", "la madre", "estar", "en casa"], requiresConcepts: ["indicative-vs-subjunctive"] },
+  { text: "No creo que esté en casa.", translation: "I don't think she's at home.", requiresVocab: ["creer", "estar"], requiresConcepts: ["indicative-vs-subjunctive"] },
+  { text: "Es verdad que mi hermana estudia español.", translation: "It's true that my sister studies Spanish.", requiresVocab: ["la verdad", "la hermana", "estudiar"], requiresConcepts: ["indicative-vs-subjunctive"] },
+  { text: "Creo que el café es mejor.", translation: "I think the coffee is better.", requiresVocab: ["creer", "el café", "mejor"], requiresConcepts: ["indicative-vs-subjunctive"] },
+
+  // future-forms-contrast
+  { text: "Vamos a estudiar español este año.", translation: "We're going to study Spanish this year.", requiresVocab: ["ir", "estudiar", "el año"], requiresConcepts: ["future-forms-contrast"] },
+  { text: "Mañana voy al cine, luego hablaré con mi madre.", translation: "Tomorrow I'm going to the cinema; later I'll talk with my mother.", requiresVocab: ["ir", "el cine", "luego", "hablar", "la madre"], requiresConcepts: ["future-forms-contrast"] },
+  { text: "El año que viene viviré en California.", translation: "Next year I will live in California.", requiresVocab: ["el año que viene", "vivir"], requiresConcepts: ["future-forms-contrast"] },
+  { text: "Creo que hará frío mañana.", translation: "I think it will be cold tomorrow.", requiresVocab: ["creer", "hacer", "frío", "mañana"], requiresConcepts: ["future-forms-contrast"] },
+
+  // perfect-vs-preterite
+  { text: "Hoy he trabajado en la escuela; ayer trabajé en casa.", translation: "Today I've worked at the school; yesterday I worked at home.", requiresVocab: ["hoy", "haber", "trabajar", "la escuela", "ayer"], requiresConcepts: ["perfect-vs-preterite"] },
+  { text: "Esta semana he leído una novela; la semana pasada leí dos.", translation: "This week I've read a novel; last week I read two.", requiresVocab: ["haber", "leer", "la novela", "la semana pasada", "dos"], requiresConcepts: ["perfect-vs-preterite"] },
+  { text: "¿Qué has comido hoy?", translation: "What have you eaten today?", requiresVocab: ["qué", "haber", "comer", "hoy"], requiresConcepts: ["perfect-vs-preterite"] },
+  { text: "No he comido nada hoy.", translation: "I haven't eaten anything today.", requiresVocab: ["haber", "comer", "nada", "hoy"], requiresConcepts: ["perfect-vs-preterite", "negation-words"] },
 ];
