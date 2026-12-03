@@ -278,4 +278,7 @@ export const vocab: Vocab[] = [
   // indicative-vs-subjunctive
   { term: "creer", translation: "to believe / to think", partOfSpeech: "verb", exampleSentence: "Creo que mi madre está en casa.", tags: ["verbs", "opinion"] },
   { term: "la verdad", translation: "the truth", partOfSpeech: "noun", exampleSentence: "Es verdad que mi hermana estudia español.", tags: ["core"] },
+
+  // conditionals-real
+  { term: "si", translation: "if", partOfSpeech: "connector", exampleSentence: "Si trabajo, como en casa.", tags: ["core", "conditionals"] },
 ];

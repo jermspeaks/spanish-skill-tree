@@ -1603,4 +1603,117 @@ One question settles it: **is the time window still open?** Yes → perfect. No 
     ],
     introducesVocab: [],
   },
+
+  "imperfect-subjunctive": {
+    body: `# Imperfect Subjunctive: the past of doubt and wishes
+
+## The shortcut that builds it for you
+
+Take the **ellos preterite** you already know, drop **-ron**, and add **-ra** endings:
+
+- trabajaron → trabajara, trabajaras, trabajara, trabaj**á**ramos, trabajais, trabajan
+- comieron → comiera... vivieron → viviera...
+
+Same stems as the preterite irregulars: **tuviera, estuviera, hiciera, pudiera, pusiera, supiera, quisiera, viniera**, and **fuera** (ser + ir again).
+
+(The -ase family — *trabajase, comiese* — means the same thing; you'll see it in Spain, but -ra is the everyday form.)
+
+## When it shows up
+
+- **Past wishes/hopes:** *Quería que me escribieras ayer.* — I wanted you to write (yesterday).
+- **After a conditional:** *Me encantaría que vinieras.* — I'd love it if you came.
+- **Unreal conditions:** *Si tuviera dinero...* — the next node's star.
+- **Past doubt:** *Quizá estuviera cansado.* — maybe he was tired.
+
+The endings never carry written accents, unlike the preterite.`,
+    examples: [
+      { es: "Quería que me escribieras ayer.", en: "I wanted you to write to me yesterday." },
+      { es: "Esperaba que mi madre hiciera la comida.", en: "I was hoping my mother would make the food." },
+      { es: "Quizá estuviera cansado.", en: "Maybe he was tired." },
+    ],
+    introducesVocab: [],
+  },
+
+  "conditionals-real": {
+    body: `# Real Conditions: si + present
+
+## The formula for likely things
+
+**Si + present indicative → future, present, or imperative:**
+
+- *Si trabajas, **tendrás** dinero.* — future consequence
+- *Si el café está frío, **no lo bebo**.* — habitual consequence
+- *Si vienes a casa, **come** conmigo.* — imperative consequence
+
+Notice: the **si-clause never takes the future**. English says "if you *will* work" only in polite requests; Spanish *si* + future is wrong. The condition stays in the indicative because it's genuinely possible.
+
+## The subjunctive stays out
+
+Real conditions are facts-or-plausible-futures — that's indicative territory. The subjunctive enters only when the condition becomes unlikely or imaginary (next node).
+
+*Si hay pan, lo como.* — same structure, with the impersonal *hay* you already own.`,
+    examples: [
+      { es: "Si trabajas, tendrás dinero.", en: "If you work, you'll have money." },
+      { es: "Si el café está frío, no lo bebo.", en: "If the coffee is cold, I don't drink it." },
+      { es: "Si vienes a casa, come conmigo.", en: "If you come home, eat with me." },
+    ],
+    introducesVocab: ["si"],
+  },
+
+  "conditionals-unreal": {
+    body: `# Unreal Conditions: si + imperfect subjunctive
+
+## The formula for unlikely or imaginary
+
+**Si + imperfect subjunctive → conditional simple:**
+
+- *Si **tuviera** dinero, **iría** al restaurante.* — I don't have money; I'm imagining.
+- *Si tuviera un coche, no iría en autobús.*
+- *Yo no lo haría si **fuera** tú.* — the classic: if I were you.
+
+Both halves lean on machinery you already own: the si-clause uses imperfect-subjunctive stems straight from the preterite irregulars (*tuviera* ← tuve), and the consequence is the conditional whose stems are the future's.
+
+## Real-but-improbable counts too
+
+*Si encontrara trabajo, me casaría.* — finding work is possible, just very unlikely. The grammar is the same; only your confidence moved.
+
+## The past version
+
+For things that didn't happen at all (si hubiera tenido dinero...) — that's the pluperfect subjunctive, a later node.`,
+    examples: [
+      { es: "Si tuviera dinero, iría al restaurante.", en: "If I had money, I would go to the restaurant." },
+      { es: "Si tuviera un coche, no iría en autobús.", en: "If I had a car, I wouldn't go by bus." },
+      { es: "Yo no lo haría si fuera tú.", en: "I wouldn't do it if I were you." },
+    ],
+    introducesVocab: [],
+  },
+
+  "infinitive-vs-subjunctive": {
+    body: `# Infinitive vs Subjunctive: one rule everywhere
+
+## The person rule, generalized
+
+You met it in the wishes node; here it is as a system. Same person → infinitive. Different people → que + subjunctive:
+
+- *Espero **venir** mañana.* (I hope to come — I'm coming)
+- *Espero **que vengas** mañana.* (I hope YOU come)
+
+It works with the whole verb family you've collected: querer, esperar, preferir, gustar, encantar, necesitar, and the prepositioned ones (*encargarse de*, *alegrarse de* — the preposition stays, then que: *me encargo de que venga*).
+
+## Time shifts the mood
+
+| meaning verb | action verb | form |
+|---|---|---|
+| present/future wish | present/future action | **present subjunctive** (*espero que vengas*) |
+| past wish | past action | **imperfect subjunctive** (*quería que me escribieras*) |
+| conditional | action | **imperfect subjunctive** (*me encantaría que vinieras*) |
+
+That table is the whole subjunctive system in miniature — everything else is vocabulary.`,
+    examples: [
+      { es: "Espero venir mañana.", en: "I hope to come tomorrow." },
+      { es: "Espero que vengas mañana.", en: "I hope you come tomorrow." },
+      { es: "Me encantaría que vinieras.", en: "I would love it if you came." },
+    ],
+    introducesVocab: [],
+  },
 };

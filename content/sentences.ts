@@ -399,4 +399,25 @@ export const sentences: Sentence[] = [
   { text: "Esta semana he leído una novela; la semana pasada leí dos.", translation: "This week I've read a novel; last week I read two.", requiresVocab: ["haber", "leer", "la novela", "la semana pasada", "dos"], requiresConcepts: ["perfect-vs-preterite"] },
   { text: "¿Qué has comido hoy?", translation: "What have you eaten today?", requiresVocab: ["qué", "haber", "comer", "hoy"], requiresConcepts: ["perfect-vs-preterite"] },
   { text: "No he comido nada hoy.", translation: "I haven't eaten anything today.", requiresVocab: ["haber", "comer", "nada", "hoy"], requiresConcepts: ["perfect-vs-preterite", "negation-words"] },
+
+  // imperfect-subjunctive
+  { text: "Quería que me escribieras ayer.", translation: "I wanted you to write to me yesterday.", requiresVocab: ["querer", "escribir", "ayer"], requiresConcepts: ["imperfect-subjunctive"] },
+  { text: "Esperaba que mi madre hiciera la comida.", translation: "I was hoping my mother would make the food.", requiresVocab: ["esperar", "la madre", "hacer", "la comida"], requiresConcepts: ["imperfect-subjunctive"] },
+  { text: "Quizá estuviera cansado.", translation: "Maybe he was tired.", requiresVocab: ["quizá", "cansado"], requiresConcepts: ["imperfect-subjunctive"] },
+
+  // conditionals-real
+  { text: "Si trabajas, tendrás dinero.", translation: "If you work, you'll have money.", requiresVocab: ["si", "trabajar", "tener"], requiresConcepts: ["conditionals-real"] },
+  { text: "Si el café está frío, no lo bebo.", translation: "If the coffee is cold, I don't drink it.", requiresVocab: ["el café", "estar", "frío", "lo", "beber", "no"], requiresConcepts: ["conditionals-real", "direct-object-pronouns"] },
+  { text: "Si vienes a casa, come conmigo.", translation: "If you come home, eat with me.", requiresVocab: ["venir", "en casa", "comer"], requiresConcepts: ["conditionals-real"] },
+  { text: "Si hay pan, lo como.", translation: "If there's bread, I eat it.", requiresVocab: ["hay", "el pan", "lo", "comer"], requiresConcepts: ["conditionals-real", "hay-impersonal"] },
+
+  // conditionals-unreal
+  { text: "Si tuviera dinero, iría al restaurante.", translation: "If I had money, I would go to the restaurant.", requiresVocab: ["tener", "ir", "el restaurante"], requiresConcepts: ["conditionals-unreal"] },
+  { text: "Si tuviera un coche, no iría en autobús.", translation: "If I had a car, I wouldn't go by bus.", requiresVocab: ["tener", "el coche", "ir", "el autobús", "no"], requiresConcepts: ["conditionals-unreal"] },
+  { text: "Yo no lo haría si fuera tú.", translation: "I wouldn't do it if I were you.", requiresVocab: ["lo", "hacer", "no"], requiresConcepts: ["conditionals-unreal", "direct-object-pronouns"] },
+
+  // infinitive-vs-subjunctive
+  { text: "Espero venir mañana.", translation: "I hope to come tomorrow.", requiresVocab: ["esperar", "venir", "mañana"], requiresConcepts: ["infinitive-vs-subjunctive"] },
+  { text: "Espero que vengas mañana.", translation: "I hope you come tomorrow.", requiresVocab: ["esperar", "venir", "mañana"], requiresConcepts: ["infinitive-vs-subjunctive"] },
+  { text: "Me encantaría que vinieras.", translation: "I would love it if you came.", requiresVocab: ["encantar", "venir"], requiresConcepts: ["infinitive-vs-subjunctive", "gustar-verbs"] },
 ];

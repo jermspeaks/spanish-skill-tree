@@ -330,6 +330,34 @@ export const concepts = [
     kind: "grammar",
     sortKey: 285,
   },
+  {
+    id: "imperfect-subjunctive",
+    title: "Imperfect Subjunctive: the past of doubt and wishes",
+    summary: "Take the ellos preterite, swap -ron for -ra — past wishes, unreality, and post-conditional.",
+    kind: "conjugation",
+    sortKey: 286,
+  },
+  {
+    id: "conditionals-real",
+    title: "Real Conditions: si + present",
+    summary: "Likely things: si + indicative → future, present, or imperative consequence.",
+    kind: "grammar",
+    sortKey: 287,
+  },
+  {
+    id: "conditionals-unreal",
+    title: "Unreal Conditions: si + imperfect subjunctive",
+    summary: "Imaginary things: si tuviera... iría — two known machineries clicking together.",
+    kind: "grammar",
+    sortKey: 288,
+  },
+  {
+    id: "infinitive-vs-subjunctive",
+    title: "Infinitive vs Subjunctive: one rule everywhere",
+    summary: "Same person → infinitive; different people → que + subjunctive, with the time-shift table.",
+    kind: "grammar",
+    sortKey: 289,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -391,4 +419,10 @@ export const edges: Edge[] = [
   { from: "subjunctive-probability", to: "indicative-vs-subjunctive" },
   { from: "future-simple", to: "future-forms-contrast" },
   { from: "present-perfect", to: "perfect-vs-preterite" },
+  // Subjunctive close-out + conditionals
+  { from: "subjunctive-irregular", to: "imperfect-subjunctive" },
+  { from: "imperfect", to: "imperfect-subjunctive" },
+  { from: "future-simple", to: "conditionals-real" },
+  { from: "imperfect-subjunctive", to: "conditionals-unreal" },
+  { from: "conditionals-unreal", to: "infinitive-vs-subjunctive" },
 ];
