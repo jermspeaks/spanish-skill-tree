@@ -1,0 +1,21 @@
+{
+  "book": "Gramática de uso del español — Teoría y práctica (C1-C2)",
+  "author": "Luis Aragonés, Ramón Palencia",
+  "source": "raws/Gramática de uso del español Teoría y práctica Con solucionario. C1-C2 -- Aragonés Luis, Palencia Ramón.pdf",
+  "ocrDir": "raws/ocr/c1c2",
+  "extractedAt": "2026-12-03",
+  "unitCount": 106,
+  "pdfPageOffset": -2,
+  "headingNotConfirmed": [
+    8,
+    10,
+    11,
+    34,
+    41,
+    48
+  ],
+  "tocEntryLost": [
+    47
+  ],
+  "note": "Text from tesseract OCR (spa, 200dpi) of a scanned PDF; noisier than the A1-B2 layer. Draft material only."
+}

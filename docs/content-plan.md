@@ -95,7 +95,19 @@ Reading exercises scale with the graph:
 - Mastery = checkpoint score ≥ 0.8. Mastery unlocks dependents. `mastery` decays subtly and spaced checkpoints keep nodes warm — the map visually dims when concepts need review.
 - The "suggested next" panel (like Khan's left rail) = due reviews + available checkpoints ranked by graph position.
 
+## Content sources (extracted textbooks)
+
+`content/extracted/` holds structured extractions of two textbooks — the primary reference material for authoring (noted in `AGENTS.md`, excluded from `content:check`):
+
+- **`gramatica-a1b2/units.json`** — *Gramática de uso del español, Teoría y práctica (A1–B2)* (Aragonés & Palencia): 126 units with `title`, `topic`, `bookPage`, and full `text`. The backbone reference for grammar/conjugation nodes: match a concept to its units and draw explanations and examples from the unit text (rewritten in our lesson voice, not copied wholesale).
+- **`gramatica-c1c2/units.json`** — same series, for advanced nodes (past subjunctive, reported speech…).
+- **`madrigal/lessons.json` + `vocab-candidates.json`** — *Madrigal's Magic Key to Spanish*: 57 lessons; the vocab candidates are a good source when expanding vocabulary seeds.
+
+Workflow per lesson: find the matching units here → draft in our dependency-first lesson format → pull new vocab from the unit examples and Madrigal candidates → tag reading sentences with those words.
+
 ## Content authoring workflow
+
+Raw source material (textbooks in `raws/`) is extracted into draft material by a re-runnable pipeline — see `docs/content-sources.md` and `content/drafts/`. The workflow below applies once a draft concept has been reviewed and is being promoted into the live graph.
 
 1. Draft in `content/` following the templates in `docs/development.md`.
 2. Run `npm run content:check` (zod + referential validation).

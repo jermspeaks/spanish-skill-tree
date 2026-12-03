@@ -4,10 +4,14 @@
  * scripts/extract/ocr-gramatica-c1c2.sh into raws/ocr/c1c2/pg-NNN.txt) into
  * normalized JSON under content/extracted/gramatica-c1c2/.
  *
- * Layout mirrors the A1-B2 volume: units are double pages with a
- * "Unidad N: title / topic" heading. OCR quality is lower than the A1-B2
- * embedded layer, so expect noisier text; the unit list and page anchors
- * are still reliable enough for draft mapping.
+ * Same strategy as the A1-B2 extractor: parse the TOC for the unit list
+ * (title/topic), slice unit text by book page (units are 2-page spreads),
+ * and verify each unit's slice actually leads with its heading (shifting
+ * past section-divider pages when needed). Body headings here are
+ * "<N> <title>" (no "Unidad" prefix).
+ *
+ * OCR noise is heavy; the unit list and page anchors are what matter for
+ * mapping — body text is draft material.
  *
  * Output:
  *   content/extracted/gramatica-c1c2/units.json
@@ -18,19 +22,16 @@ import path from "node:path";
 
 const OCR_DIR = "raws/ocr/c1c2";
 const OUT_DIR = "content/extracted/gramatica-c1c2";
+const BASE_PAGE = 10; // unit 1 starts on book page 10
 
 const txtFiles = readdirSync(OCR_DIR)
   .filter((f) => /^pg-\d+\.txt$/.test(f))
   .sort();
-if (txtFiles.length === 0) {
-  console.error(`no OCR text found in ${OCR_DIR} — run the OCR script first`);
+if (txtFiles.length < 20) {
+  console.error(`OCR incomplete in ${OCR_DIR} (${txtFiles.length} pages) — run npm run extract:c1c2 first`);
   process.exit(1);
 }
-// pg-001.txt is pdf page 1; store 1-based.
-const pdfPages = txtFiles.map((f, i) => ({
-  page: i + 1,
-  text: readFileSync(path.join(OCR_DIR, f), "utf8"),
-}));
+const pdfPages = txtFiles.map((f) => readFileSync(path.join(OCR_DIR, f), "utf8"));
 
 const norm = (s) => s.replace(/\s+/g, " ").trim();
 const loose = (s) =>
@@ -39,81 +40,206 @@ const loose = (s) =>
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/[^a-z0-9]/g, "");
+const dehyphen = (s) => s.replace(/-\s?\n/g, "");
 
-// --- assemble the TOC stream (first N pages) and find unit headings ---
-// In this book each unit heading appears in the body as
-// "Unidad N: title" followed by the topic line. TOC pages repeat them with
-// dotted page numbers; body pages repeat the heading alone. We collect ALL
-// heading matches with their page, then cluster: TOC entries (with page
-// numbers) define the canonical list; body pages define the text anchors.
-const bodyText = (i) => (pdfPages[i]?.text ?? "").replace(/\s+/g, " ").trim();
-const allText = pdfPages.map((p) => p.text);
+// --- find TOC pages (dense with "Unidad N:") ---
+const tocPageIdx = pdfPages
+  .map((t, i) => [i, (t.match(/Unidad\s*\d{1,3}\s*:/g) ?? []).length])
+  .filter(([, c]) => c >= 3)
+  .map(([i]) => i);
+const isTocPage = (i) => tocPageIdx.includes(i);
+if (tocPageIdx.length === 0) {
+  console.error("no TOC pages found — OCR text missing or unusable");
+  process.exit(1);
+}
+const tocStream = dehyphen(tocPageIdx.map((i) => pdfPages[i]).join("\n"));
 
-// --- locate body anchors: pages where "Unidad <n>:" appears as a heading ---
-const anchors = new Map(); // unit number -> pdf page (1-based)
-const headingAnywhere = /(?:U\s*N\s*I\s*D\s*A\s*D|UNI\s*DAD)\s*([0-9]{1,3})\s*[:.]?\s*([^\n]{0,80})/g;
-
-for (let i = 0; i < allText.length; i++) {
-  const t = allText[i];
-  for (const m of t.matchAll(headingAnywhere)) {
-    const n = parseInt(m[1], 10);
-    if (n >= 1 && n <= 99 && !anchors.has(n)) {
-      // Only treat as a body anchor if this page is not a TOC page
-      // (TOC pages list many units; body pages usually one).
-      const count = (t.match(/(?:U\s*N\s*I\s*D\s*A\s*D)\s*[0-9]{1,3}/g) ?? []).length;
-      if (count <= 2) anchors.set(n, i + 1);
-    }
+// --- parse TOC blocks: split on "Unidad N:" ---
+const blocks = [];
+{
+  const re = /Unidad\s*(\d{1,3})\s*:\s*([^\n]*)/g;
+  const starts = [];
+  for (const m of tocStream.matchAll(re)) {
+    starts.push({ num: parseInt(m[1], 10), titleStart: m[2], idx: m.index, after: m.index + m[0].length });
+  }
+  for (let i = 0; i < starts.length; i++) {
+    const s = starts[i];
+    const end = i + 1 < starts.length ? starts[i + 1].idx : tocStream.length;
+    blocks.push({ num: s.num, text: s.titleStart + "\n" + tocStream.slice(s.after, end) });
   }
 }
 
-// --- TOC: find pages dense with "Unidad N" + page numbers ---
-const tocPages = [];
-for (let i = 0; i < allText.length; i++) {
-  const count = (allText[i].match(/(?:U\s*N\s*I\s*D\s*A\s*D)\s*[0-9]{1,3}/g) ?? []).length;
-  if (count >= 4) tocPages.push(i);
+// Validate the sequence 1..N (allow the OCR to have mangled a number by
+// checking continuity of the parsed digits).
+let prev = 0;
+const entries = [];
+for (const b of blocks) {
+  const lines = b.text.split("\n").map(norm).filter(Boolean);
+  // Title = first line + continuation lines that carry no dotted leader and
+  // no trailing page number.
+  let title = lines[0].replace(/[.,;:]+$/, "");
+  let li = 1;
+  while (
+    li < lines.length &&
+    !/\.{2,}|\s\d{1,3}$/.test(lines[li]) &&
+    lines[li].length > 0 &&
+    title.length < 90
+  ) {
+    title += " " + lines[li];
+    li++;
+  }
+  // Topic = next line, minus dotted leader; page = trailing number of the
+  // topic line, else a following bare number line.
+  let topic = "";
+  let page = null;
+  const topicLine = lines[li] ?? "";
+  const pageInTopic = topicLine.match(/(?:\.{2,}|\s)(\d{1,3})\s*$/);
+  topic = topicLine.replace(/\.{2,}.*$/, "").replace(/\s*\d{1,3}\s*$/, "").replace(/[.,;:]+$/, "");
+  // OCR sometimes turns the dotted leader into letter garbage: drop any
+  // trailing run of ≥8 non-space characters.
+  topic = topic.replace(/\s+[a-zàáéíóúüñç]{8,}\s*$/i, "").trim();
+  if (pageInTopic) page = parseInt(pageInTopic[1], 10);
+  else if (lines[li + 1] && /^\d{1,3}$/.test(lines[li + 1])) page = parseInt(lines[li + 1], 10);
+  // OCR digits can be mangled; trust only when plausible vs computed page.
+  const computed = BASE_PAGE + (b.num - 1) * 2;
+  if (page !== null && (page < computed - 4 || page > computed + 6)) page = null;
+  if (b.num !== prev + 1) {
+    // OCR can eat a whole entry (e.g. unit 47's line was garbled). Tolerate
+    // the gap in draft mode; record it in meta.
+    if (b.num <= prev) continue; // duplicate — keep first
+    if (b.num > prev + 3) break; // past the real unit list (index/solutions pages repeat "Unidad" refs)
+    console.warn(`note: TOC gap — no entry parsed for unit(s) ${prev + 1}..${b.num - 1}`);
+  }
+  entries.push({ unit: b.num, title, topic, bookPageHint: page });
+  prev = b.num;
 }
 
-// For the canonical unit list, read the TOC region (contiguous run of
-// tocPages) as one text stream and match "Unidad N: title [newline topic].
-const tocStart = tocPages[0] ?? 0;
-const tocEnd = tocPages.length ? tocPages[tocPages.length - 1] : 0;
-const tocStream = allText.slice(tocStart, tocEnd + 1).join("\n");
+if (entries.length < 40) {
+  console.error(`only ${entries.length} TOC entries parsed — aborting`);
+  process.exit(1);
+}
 
-const entries = [];
-const tocEntryRe =
-  /U[\s]*n[\s]*i[\s]*d[\s]*a[\s]*d\s*([0-9]{1,3})\s*[:.]?\s*([^\n]{3,80})\n?([^\n]{3,90}?)[.\s]{2,}([0-9]{1,3})\s*\n/g;
-for (const m of tocStream.matchAll(tocEntryRe)) {
-  const num = parseInt(m[1], 10);
-  entries.push({
-    unit: num,
-    title: norm(m[2]).replace(/[.,;:]+$/, ""),
-    topic: norm(m[3]).replace(/[.\s]{2,}/g, " ").replace(/[.,;:]+$/, ""),
-    bookPage: parseInt(m[4], 10),
+// --- slice unit text: window-search each unit's heading page ---
+const loosePages = pdfPages.map((t) => loose(dehyphen(t)));
+const leadsWithHeading = (idx, title) => {
+  if (idx < 0 || idx >= pdfPages.length || isTocPage(idx)) return false;
+  return loosePages[idx].slice(0, 300).includes(loose(title).slice(0, 12));
+};
+
+let offset = null;
+{
+  const t1 = entries[0];
+  for (let i = 0; i < pdfPages.length; i++) {
+    if (isTocPage(i)) continue;
+    if (leadsWithHeading(i, t1.title)) {
+      offset = i - BASE_PAGE;
+      break;
+    }
+  }
+  if (offset === null) {
+    console.error("could not anchor unit 1 in OCR text");
+    process.exit(1);
+  }
+}
+
+// The scan drifts from the book's page numbering somewhere mid-book (a
+// divider/insertion), so a constant offset is not enough. For each unit,
+// search a window around the expected page for the one whose start matches
+// the unit title; fall back to the expected page and warn.
+const findUnitPage = (expectedIdx, title) => {
+  const key = loose(title).slice(0, 12);
+  let best = null;
+  for (let d = 0; best === null && d <= 8; d++) {
+    for (const i of [expectedIdx - d, expectedIdx + d]) {
+      if (leadsWithHeading(i, title)) {
+        best = i;
+        break;
+      }
+    }
+  }
+  return best;
+};
+
+const units = [];
+const warnings = [];
+const missingUnits = [];let lastFound = null;
+for (const e of entries) {
+  for (let g = (units[units.length - 1]?.unit ?? 0) + 1; g < e.unit; g++) {
+    missingUnits.push(g);
+    units.push({
+      unit: g,
+      title: "",
+      topic: "",
+      bookPage: BASE_PAGE + (g - 1) * 2,
+      pdfPages: [],
+      text: "",
+      level: null,
+      tocEntryLost: true,
+    });
+  }
+  const expected = BASE_PAGE + (e.unit - 1) * 2 + offset;
+  // monotonic search: never land before the previous unit's page
+  const floor = lastFound !== null ? lastFound : expected - 10;
+  let found = findUnitPage(expected, e.title);
+  if (found !== null && found < floor) found = null;
+  if (found === null) {
+    // fallback: monotonic forward scan for the heading
+    for (let i = Math.max(0, floor + 1); i < pdfPages.length; i++) {
+      if (leadsWithHeading(i, e.title)) {
+        found = i;
+        break;
+      }
+      if (i > expected + 12) break;
+    }
+  }
+  if (found === null) {
+    found = expected;
+    warnings.push(e.unit);
+  }
+  lastFound = found;
+  const left = pdfPages[found]?.trim() ?? "";
+  const right = pdfPages[found + 1]?.trim() ?? "";
+  units.push({
+    unit: e.unit,
+    title: e.title,
+    topic: e.topic,
+    bookPage: found - offset,
+    pdfPages: [found + 1, found + 2], // 1-based, as stored
+    text: [dehyphen(left), dehyphen(right)].filter((s) => s.length > 0).join("\n\n\f\n\n"),
+    level: null,
   });
 }
 
-const byUnit = new Map(entries.map((e) => [e.unit, e]));
-const units = [...byUnit.values()].sort((a, b) => a.unit - b.unit);
-
-// fall back: if the TOC stream parse fails, derive the unit list from body
-// anchors alone (no topics).
-if (units.length < 40) {
-  console.error(
-    `warning: TOC parse yielded ${units.length} entries; falling back to body anchors`,
-  );
-}
-
-for (const u of units) {
-  const anchor = anchors.get(u.unit);
-  if (anchor) {
-    // Unit = anchor page + next page.
-    u.pdfPages = [anchor, anchor + 1];
-    u.text = [bodyText(anchor - 1), bodyText(anchor)].filter(Boolean).join("\n\n\f\n\n");
-  } else {
-    u.pdfPages = [];
-    u.text = "";
+// --- recover units whose TOC entry was lost to OCR, from body headings ---
+// Body headings look like "47 En diciembre, ya habrá nacido el niño."
+// followed by the topic on the next line.
+for (const u of units.filter((x) => x.tocEntryLost)) {
+  const neighbors = units.filter((x) => !x.tocEntryLost && Math.abs(x.unit - u.unit) <= 2);
+  const guess = neighbors.length
+    ? Math.round(neighbors.reduce((a, n) => a + n.pdfPages[0] - 1, 0) / neighbors.length)
+    : BASE_PAGE + (u.unit - 1) * 2 + offset;
+  const headingRe = new RegExp(`^\\s*${u.unit}[\\s.]+([^\\n]{4,90})`, "m");
+  for (let d = 0; d <= 6 && !u.title; d++) {
+    for (const i of d === 0 ? [guess] : [guess - d, guess + d]) {
+      if (i < 0 || i >= pdfPages.length || isTocPage(i)) continue;
+      const m = pdfPages[i].match(headingRe);
+      if (m) {
+        u.title = norm(m[1]).replace(/[.,;:]+$/, "");
+        const lines = pdfPages[i].split("\n").map(norm).filter(Boolean);
+        const li = lines.findIndex((l) => l.startsWith(m[1].slice(0, 10)));
+        u.topic = (lines[li + 1] ?? "")
+          .replace(/\.{2,}.*$/, "")
+          .replace(/\s+[a-zàáéíóúüñç]{8,}\s*$/i, "")
+          .replace(/[.,;:]+$/, "");
+        u.pdfPages = [i + 1, i + 2];
+        u.text = [dehyphen(pdfPages[i]?.trim() ?? ""), dehyphen(pdfPages[i + 1]?.trim() ?? "")]
+          .filter((s) => s.length > 0)
+          .join("\n\n\f\n\n");
+        break;
+      }
+    }
   }
-  u.level = null;
+  if (!u.title) u.title = `(unrecoverable — TOC line lost, unit ${u.unit})`;
 }
 
 const meta = {
@@ -123,8 +249,9 @@ const meta = {
   ocrDir: OCR_DIR,
   extractedAt: new Date().toISOString().slice(0, 10),
   unitCount: units.length,
-  tocEntryCount: entries.length,
-  anchoredUnits: units.filter((u) => u.pdfPages.length > 0).length,
+  pdfPageOffset: offset,
+  headingNotConfirmed: warnings,
+  tocEntryLost: missingUnits,
   note: "Text from tesseract OCR (spa, 200dpi) of a scanned PDF; noisier than the A1-B2 layer. Draft material only.",
 };
 
@@ -133,5 +260,7 @@ writeFileSync(path.join(OUT_DIR, "units.json"), JSON.stringify(units, null, 2) +
 writeFileSync(path.join(OUT_DIR, "meta.json"), JSON.stringify(meta, null, 2) + "\n");
 
 console.log(
-  `gramatica-c1c2: ${units.length} TOC entries, ${meta.anchoredUnits} anchored, wrote ${OUT_DIR}`,
+  `gramatica-c1c2: ${units.length} units, pdf offset ${offset >= 0 ? "+" : ""}${offset}, ` +
+    `${warnings.length ? warnings.length + " headings unconfirmed" : "all headings confirmed"}` +
+    `${missingUnits.length ? `, ${missingUnits.length} TOC entries lost to OCR (${missingUnits.join(",")})` : ""}, wrote ${OUT_DIR}`,
 );
