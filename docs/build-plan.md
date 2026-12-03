@@ -2,7 +2,7 @@
 
 Phased plan for v1. Each phase ends with something deployed and usable. Estimate in days of evenings, not sprints.
 
-Status: Phases 0–6 done. Phase 6 shipped reading exercises generated from the known dictionary: a 180-sentence bank tagged with seed vocab + concepts, a generator that only serves review-or-better vocab with mastered concepts (≤1 glossed unknown), due-soon reinforcement ordering, a tap-to-gloss reading surface, and "I knew it" flow that enters words into the FSRS rotation. Next up: Phase 7 (writing exercises).
+Status: Phases 0–7 done. Phase 7 shipped writing exercises: translate prompts from mastered lessons' examples plus guided production from known vocab's example sentences, word-level diff grading with accept/edit, server-authoritative re-grading, `uses_count` bumps for correctly used words, and the "I wanted to say X" add-word flow. Phase 6 shipped reading exercises from the known dictionary (180-sentence bank, ≤1 glossed unknown, tap-to-gloss, "I knew it" into FSRS). Deployed at spanish.05152024.xyz. Next up: Phase 8 (stats & polish).
 
 ## Phase 0 — Scaffold & deploy pipeline (0.5 day)
 - Vite + React + TS scaffold with `@cloudflare/vite-plugin`, Hono server in `src/server`, empty SPA shell.
@@ -51,6 +51,7 @@ Status: Phases 0–6 done. Phase 6 shipped reading exercises generated from the 
 - Grading: word-level diff vs reference answer + accept/edit; correct usage increments `uses_count`.
 - "I wanted to say X" → inline add-word flow.
 - **Done when:** a writing session can move words up the proficiency scale.
+- **Shipped (2026-12):** pure generator + graders in `src/server/writing.ts`; `GET /api/writing/session`, `POST /api/writing/check` (word-level LCS diff from `grade.ts`), `POST /api/writing/complete` (authoritative re-grade, attempt recording, `uses_count` bumps — produce items when the target word is used, translate items for any known term appearing in a credited answer) in `src/server/routes/writing.ts`; `#/writing` surface in `src/client/features/writing/` with check → diff → accept/edit and the inline add-word flow.
 
 ## Phase 8 — Stats & polish (1 day)
 - Dashboard: streak, due forecast, dictionary growth, per-branch mastery, most/least-used words.

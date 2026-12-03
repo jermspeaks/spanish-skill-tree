@@ -37,7 +37,10 @@ Worker (Hono)
   │      ├── /lessons     (lesson content + completion)
   │      ├── /exercises   (reading/writing generation + grading)
   │      │      ├── /api/reading/session   (reading session generation)
-  │      │      └── /api/reading/complete  (attempt recording + "I knew it")
+  │      │      ├── /api/reading/complete  (attempt recording + "I knew it")
+  │      │      ├── /api/writing/session   (writing prompt generation)
+  │      │      ├── /api/writing/check     (single-item grading + word diff)
+  │      │      └── /api/writing/complete  (authoritative re-grade + uses_count)
   │      └── /stats       (proficiency, streaks, usage counts)
   ▼
 D1 database
@@ -141,9 +144,10 @@ Content (lessons, graph edges, seed vocabulary, sentence bank) lives **in the re
 
 ## Writing exercises
 
-- Prompts are generated from mastered concepts + known vocab (e.g., "describe your morning using 3 reflexive verbs you know").
-- Grading in v1 is self-assisted: word-by-word comparison against a reference answer stored with the prompt, plus your own accept/edit. LLM feedback is a follow-up (kept out of v1 to avoid a dependency and cost).
-- Words you use correctly increment `uses_count`; words you *want* to use but don't know can be added to the dictionary from the writing surface.
+- Prompts are generated from mastered concepts + known vocab (`src/server/writing.ts`, pure + unit-tested): EN → ES translation from mastered lessons' examples, and guided production ("write a sentence using X") from review-or-better vocab's example sentences, due-soon words first.
+- Grading in v1 is self-assisted with server-authoritative scoring: `POST /api/writing/check` re-derives the reference from the item id (`example:<conceptId>:<i>` / `produce:<vocabId>`) and returns a word-level LCS diff (`wordDiff` in `grade.ts`); the writer accepts their own valid variant or edits and re-checks. `POST /api/writing/complete` re-grades everything, records one `exercise_attempt` (kind `writing`), and bumps `uses_count` — for produce items when the target word was used, for translate items for any known term in a credited answer.
+- Words you *want* to use but don't know can be added to the dictionary from the writing surface ("I wanted to say…").
+- LLM feedback is a follow-up (kept out of v1 to avoid a dependency and cost).
 
 ## Repo layout
 
