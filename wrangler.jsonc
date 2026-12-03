@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "spanish-star-path",
+  "main": "src/server/index.ts",
+  "compatibility_date": "2025-12-01",
+  "assets": {
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "spanish-db",
+      "database_id": "219aacfc-e0ec-47d5-be14-c8e2a5ace793"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
