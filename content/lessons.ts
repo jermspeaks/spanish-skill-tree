@@ -1865,4 +1865,145 @@ Cause, means, exchange, duration, approximate place:
     ],
     introducesVocab: ["por", "para", "llamar"],
   },
+
+  "noun-pronominalization": {
+    body: `# Standing In: el verde, uno pequeño
+
+## The noun can disappear
+
+When everyone knows what you're talking about, the article (or one/una) carries the meaning alone, with an adjective:
+
+- *¿Qué libro te gusta? —**El** azul.* — the blue one (specific: that book).
+- *¿Quién es tu hermana? —**La** alta.* — the tall one.
+- *Quiero un coche... **uno** pequeño.* — a small one (any one, a kind).
+
+## el vs uno — the same split as before
+
+- **el/la/los/las** points at something specific (*la alta* = her, the tall one).
+- **uno/una** points at a kind (*uno pequeño* = a small one, whichever).
+
+The adjective agrees with the hidden noun, as always — *la alt**a*** (feminine), *unos pequeño**s***.
+
+## Where you've already done this
+
+Every time you said *lo quiero* instead of repeating *el libro*, you pronominalized. This node just does it with adjectives along for the ride.`,
+    examples: [
+      { es: "¿Qué libro te gusta? El azul.", en: "Which book do you like? The blue one." },
+      { es: "¿Quién es tu hermana? La alta.", en: "Who's your sister? The tall one." },
+      { es: "No quiero este café; quiero otro caliente.", en: "I don't want this coffee; I want a hot one." },
+    ],
+    introducesVocab: [],
+  },
+
+  "demonstratives": {
+    body: `# Este, Ese, Aquel: pointing
+
+## Three distances, full agreement
+
+| | distance | masculine / feminine |
+|---|---|---|
+| **este/esta, estos/estas** | here, near me | *Este gato es negro.* |
+| **ese/esa, esos/esas** | there, near you | *Ese es blanco.* |
+| **aquel/aquella...** | far from both | *Aquel libro es viejo.* |
+
+They work with a noun (*esta chica es amiga de Ana*) or alone (*¿Cuál es tu libro, **este** o **ese**?*).
+
+## They point in time too
+
+- **este** → now and near future: *Este año estudio mucho.*
+- **ese** → a past moment already mentioned: *Ese año hubo elecciones.*
+- **aquel** → remote past: *Aquel verano trabajé mucho.*
+
+## The accent note
+
+Modern Spanish doesn't accent este/ese/aquel anymore — the old *éste/ése* spellings are gone. Write them plain; the tilde only survives on *está* (the verb) vs *esta* (this).`,
+    examples: [
+      { es: "Este gato es negro y ese es blanco.", en: "This cat is black and that one is white." },
+      { es: "¿Cuál es tu libro, este o ese?", en: "Which is your book, this one or that one?" },
+      { es: "Este año estudio mucho.", en: "This year I'm studying a lot." },
+    ],
+    introducesVocab: ["este", "ese", "aquel"],
+  },
+
+  "quantity-words": {
+    body: `# How Much: mucho, poco, demasiado... alguien, algo
+
+## The four quantities — full agreement
+
+| word | meaning | example |
+|---|---|---|
+| **mucho/a, muchos/as** | a lot | *No tengo mucho tiempo.* |
+| **poco/a, pocos/as** | little, few | *Tengo poco tiempo.* |
+| **demasiado/a** | too much | *Hay demasiada gente en el cine.* |
+| **suficiente(s)** | enough | *Hay suficiente pan.* |
+
+After *hay*, watch singular vs plural: *hay **suficiente** agua* but *hay **suficientes** sillas*.
+
+## The identity-unknown four
+
+- **alguien** = someone · **algo** = something
+- **nadie** = no one · **nada** = nothing
+
+Spanish loves the double negative: *No hay **nadie** en casa* and ***Nadie** está en casa* both work — you already own this from the negation node (*no veo nada*).`,
+    examples: [
+      { es: "No tengo mucho tiempo.", en: "I don't have much time." },
+      { es: "Hay demasiada gente en el cine.", en: "There are too many people at the cinema." },
+      { es: "Alguien está en casa.", en: "Someone is at home." },
+    ],
+    introducesVocab: ["mucho", "poco", "demasiado", "suficiente"],
+  },
+
+  "comparison-with-nouns": {
+    body: `# Comparing Nouns: más libros, tanta gente
+
+## The adjective comparison, but for quantities
+
+| amount | pattern | example |
+|---|---|---|
+| more | **más** + noun (+ que) | *Tengo **más** libros que mi hermano.* |
+| fewer / less | **menos** + noun (+ que) | *Hoy hay **menos** gente que ayer.* |
+| as many | **tanto/a, tantos/as** + noun (+ como) | *No tengo **tantos** gatos como mi madre.* |
+
+*Tanto* agrees with the noun — **tanta** gente, **tantos** libros — the adjective-comparison node's *tan...como* had no agreement because adjectives there described; here the quantity does.
+
+## The same que / como split
+
+Two-way comparison → **que**; equality → **como**. Exactly the compass from the comparatives node, now pointed at nouns: *Rodolfo tiene más vacaciones **que** tú, pero tú haces más viajes **que** él.*`,
+    examples: [
+      { es: "Tengo más libros que mi hermano.", en: "I have more books than my brother." },
+      { es: "Hoy hay menos gente que ayer.", en: "Today there are fewer people than yesterday." },
+      { es: "No tengo tantos gatos como mi madre.", en: "I don't have as many cats as my mother." },
+    ],
+    introducesVocab: ["tanto"],
+  },
+
+  "adverbs-place-time": {
+    body: `# Here, There, Now, Then: place & time adverbs
+
+## Place — three distances plus up/down
+
+- **aquí** (here, by me) · **ahí** (there, by you) · **allí** (over there, far from both)
+- *arriba, abajo, dentro, fuera, delante, detrás, cerca, lejos, enfrente*
+
+They usually sit at the end: *El gato está aquí y el perro está allí.*
+
+## Time — the calendar adverbs
+
+You own *hoy, ayer, anoche, mañana*. Add the neighbors: **anteayer** (the day before yesterday), **pasado mañana** (the day after tomorrow), **entonces** (at that moment), **luego / después** (later, after).
+
+- *Ahora estudio; después como.*
+
+## The already / still pair
+
+- **ya** = already: *Ya he comido.* — and **ya no** = no longer: *Ya no trabajo allí.*
+- **todavía** = still: *Todavía trabajo en la escuela.* — and **todavía no** = not yet.
+
+*Ya* closes, *todavía* keeps open — two tiny words that carry most of the small talk about progress.`,
+    examples: [
+      { es: "El gato está aquí y el perro está allí.", en: "The cat is here and the dog is there." },
+      { es: "Ahora estudio; después como.", en: "Now I study; later I eat." },
+      { es: "Todavía trabajo en la escuela.", en: "I still work at the school." },
+    ],
+    introducesVocab: ["allí", "después", "todavía"],
+  },
 };

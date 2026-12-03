@@ -393,6 +393,41 @@ export const concepts = [
     kind: "grammar",
     sortKey: 294,
   },
+  {
+    id: "noun-pronominalization",
+    title: "Standing In: el verde, uno pequeño",
+    summary: "The article or uno carries the dropped noun, with the adjective riding along.",
+    kind: "grammar",
+    sortKey: 295,
+  },
+  {
+    id: "demonstratives",
+    title: "Este, Ese, Aquel: pointing",
+    summary: "Three distances in space and time, full agreement, and the plain (unaccented) modern forms.",
+    kind: "grammar",
+    sortKey: 296,
+  },
+  {
+    id: "quantity-words",
+    title: "How Much: mucho, poco, demasiado... alguien, algo",
+    summary: "Four quantity words with full agreement, plus the identity-unknown four.",
+    kind: "grammar",
+    sortKey: 297,
+  },
+  {
+    id: "comparison-with-nouns",
+    title: "Comparing Nouns: más libros, tanta gente",
+    summary: "más/menos + noun + que, and tanto (agreeing) + noun + como.",
+    kind: "grammar",
+    sortKey: 298,
+  },
+  {
+    id: "adverbs-place-time",
+    title: "Here, There, Now, Then: place & time adverbs",
+    summary: "aquí/ahí/allí, the calendar adverbs, and the ya / todavía progress pair.",
+    kind: "grammar",
+    sortKey: 299,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -466,4 +501,9 @@ export const edges: Edge[] = [
   { from: "combined-object-pronouns", to: "reflexive-pronouns" },
   { from: "core-prepositions", to: "place-prepositions" },
   { from: "core-prepositions", to: "por-vs-para" },
+  // Determiners chains + the adverbs band
+  { from: "definite-article-uses", to: "noun-pronominalization" },
+  { from: "noun-pronominalization", to: "demonstratives" },
+  { from: "indefinite-determiners", to: "quantity-words" },
+  { from: "quantity-words", to: "comparison-with-nouns" },
 ];

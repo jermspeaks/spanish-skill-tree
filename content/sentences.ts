@@ -450,4 +450,31 @@ export const sentences: Sentence[] = [
   { text: "Llámame por teléfono esta noche.", translation: "Call me by phone tonight.", requiresVocab: ["llamar", "por", "esta noche"], requiresConcepts: ["por-vs-para"] },
   { text: "Gracias por venir.", translation: "Thank you for coming.", requiresVocab: ["gracias", "por", "venir"], requiresConcepts: ["por-vs-para"] },
   { text: "Salimos para California mañana.", translation: "We leave for California tomorrow.", requiresVocab: ["salir", "para", "mañana"], requiresConcepts: ["por-vs-para"] },
+
+  // noun-pronominalization
+  { text: "¿Qué libro te gusta? El azul.", translation: "Which book do you like? The blue one.", requiresVocab: ["qué", "el libro", "azul"], requiresConcepts: ["noun-pronominalization", "interrogatives"] },
+  { text: "¿Quién es tu hermana? La alta.", translation: "Who's your sister? The tall one.", requiresVocab: ["quién", "la hermana", "alto"], requiresConcepts: ["noun-pronominalization", "interrogatives"] },
+  { text: "No quiero este café; quiero otro caliente.", translation: "I don't want this coffee; I want a hot one.", requiresVocab: ["querer", "el café", "otro", "caliente"], requiresConcepts: ["noun-pronominalization"] },
+
+  // demonstratives
+  { text: "Este gato es negro y ese es blanco.", translation: "This cat is black and that one is white.", requiresVocab: ["este", "ese", "el gato", "negro", "blanco"], requiresConcepts: ["demonstratives"] },
+  { text: "¿Cuál es tu libro, este o ese?", translation: "Which is your book, this one or that one?", requiresVocab: ["cuál", "el libro", "este", "ese"], requiresConcepts: ["demonstratives", "interrogatives"] },
+  { text: "Este año estudio mucho.", translation: "This year I'm studying a lot.", requiresVocab: ["este", "estudiar", "el año"], requiresConcepts: ["demonstratives"] },
+
+  // quantity-words
+  { text: "No tengo mucho tiempo.", translation: "I don't have much time.", requiresVocab: ["tener", "mucho", "no"], requiresConcepts: ["quantity-words"] },
+  { text: "Hay demasiada gente en el cine.", translation: "There are too many people at the cinema.", requiresVocab: ["hay", "la gente", "el cine", "demasiado"], requiresConcepts: ["quantity-words", "hay-impersonal"] },
+  { text: "Alguien está en casa.", translation: "Someone is at home.", requiresVocab: ["estar", "en casa"], requiresConcepts: ["quantity-words"] },
+  { text: "Como demasiado chocolate.", translation: "I eat too much chocolate.", requiresVocab: ["comer", "demasiado"], requiresConcepts: ["quantity-words"] },
+
+  // comparison-with-nouns
+  { text: "Tengo más libros que mi hermano.", translation: "I have more books than my brother.", requiresVocab: ["tener", "el libro", "que", "el hermano"], requiresConcepts: ["comparison-with-nouns"] },
+  { text: "Hoy hay menos gente que ayer.", translation: "Today there are fewer people than yesterday.", requiresVocab: ["hay", "la gente", "ayer"], requiresConcepts: ["comparison-with-nouns", "hay-impersonal"] },
+  { text: "No tengo tantos gatos como mi madre.", translation: "I don't have as many cats as my mother.", requiresVocab: ["tener", "el gato", "como", "la madre", "tanto"], requiresConcepts: ["comparison-with-nouns"] },
+
+  // adverbs-place-time
+  { text: "El gato está aquí y el perro está allí.", translation: "The cat is here and the dog is there.", requiresVocab: ["el gato", "estar", "el perro", "aquí", "allí"], requiresConcepts: ["adverbs-place-time"] },
+  { text: "Ahora estudio; después como.", translation: "Now I study; later I eat.", requiresVocab: ["estudiar", "comer", "después"], requiresConcepts: ["adverbs-place-time"] },
+  { text: "Todavía trabajo en la escuela.", translation: "I still work at the school.", requiresVocab: ["trabajar", "la escuela", "todavía"], requiresConcepts: ["adverbs-place-time"] },
+  { text: "Pasado mañana voy al cine.", translation: "The day after tomorrow I'm going to the cinema.", requiresVocab: ["ir", "el cine"], requiresConcepts: ["adverbs-place-time"] },
 ];

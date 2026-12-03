@@ -304,4 +304,23 @@ export const vocab: Vocab[] = [
   { term: "por", translation: "by / for (reason, route)", partOfSpeech: "preposition", exampleSentence: "Llámame por teléfono.", tags: ["core", "prepositions"] },
   { term: "para", translation: "for (purpose, recipient)", partOfSpeech: "preposition", exampleSentence: "Este regalo es para mi madre.", tags: ["core", "prepositions"] },
   { term: "llamar", translation: "to call", partOfSpeech: "verb", exampleSentence: "Llámame por teléfono esta noche.", tags: ["verbs"] },
+
+  // demonstratives
+  { term: "este", translation: "this", partOfSpeech: "determiner", exampleSentence: "Este gato es negro.", tags: ["core", "determiners"] },
+  { term: "ese", translation: "that", partOfSpeech: "determiner", exampleSentence: "Ese libro es viejo.", tags: ["core", "determiners"] },
+  { term: "aquel", translation: "that (over there)", partOfSpeech: "determiner", exampleSentence: "Aquel coche está lejos.", tags: ["determiners"] },
+
+  // quantity-words
+  { term: "mucho", translation: "a lot / much", partOfSpeech: "adverb", exampleSentence: "No tengo mucho tiempo.", tags: ["quantity", "core"] },
+  { term: "poco", translation: "little / few", partOfSpeech: "adverb", exampleSentence: "Tengo poco tiempo hoy.", tags: ["quantity"] },
+  { term: "demasiado", translation: "too much", partOfSpeech: "adverb", exampleSentence: "Hay demasiada gente en el cine.", tags: ["quantity"] },
+  { term: "suficiente", translation: "enough", partOfSpeech: "adjective", exampleSentence: "Hay suficiente pan.", tags: ["quantity"] },
+
+  // comparison-with-nouns
+  { term: "tanto", translation: "as much / so much", partOfSpeech: "adverb", exampleSentence: "No tengo tantos gatos como mi madre.", tags: ["comparison"] },
+
+  // adverbs-place-time
+  { term: "allí", translation: "there (far)", partOfSpeech: "adverb", exampleSentence: "El perro está allí.", tags: ["place", "core"] },
+  { term: "después", translation: "after / later", partOfSpeech: "adverb", exampleSentence: "Ahora estudio; después como.", tags: ["time", "core"] },
+  { term: "todavía", translation: "still / yet", partOfSpeech: "adverb", exampleSentence: "Todavía trabajo en la escuela.", tags: ["time", "core"] },
 ];
