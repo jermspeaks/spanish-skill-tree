@@ -322,4 +322,32 @@ export const sentences: Sentence[] = [
   { text: "Ayer fui al cine.", translation: "Yesterday I went to the cinema.", requiresVocab: ["ayer", "ir", "el cine"], requiresConcepts: ["preterite-vs-imperfect"] },
   { text: "Siempre comía sopa; ayer comí pan.", translation: "I always ate soup; yesterday I ate bread.", requiresVocab: ["siempre", "comer", "la sopa", "ayer", "el pan"], requiresConcepts: ["preterite-vs-imperfect"] },
   { text: "Anoche hice la comida.", translation: "Last night I made the food.", requiresVocab: ["anoche", "hacer", "la comida"], requiresConcepts: ["preterite-vs-imperfect", "preterite-irregulars"] },
+
+  // present-perfect
+  { text: "Hoy he trabajado en la escuela.", translation: "Today I have worked at the school.", requiresVocab: ["hoy", "haber", "trabajar", "la escuela"], requiresConcepts: ["present-perfect"] },
+  { text: "Ya he comido.", translation: "I have already eaten.", requiresVocab: ["ya", "haber", "comer"], requiresConcepts: ["present-perfect"] },
+  { text: "¿Has estado alguna vez en California?", translation: "Have you ever been to California?", requiresVocab: ["haber", "alguna vez", "estar"], requiresConcepts: ["present-perfect"] },
+  { text: "Mi madre ha leído una novela.", translation: "My mother has read a novel.", requiresVocab: ["la madre", "haber", "leer", "la novela"], requiresConcepts: ["present-perfect"] },
+  { text: "Nunca he visto California.", translation: "I have never seen California.", requiresVocab: ["nunca", "haber", "ver"], requiresConcepts: ["present-perfect"] },
+
+  // future-simple
+  { text: "Trabajaré mañana en la escuela.", translation: "I will work at the school tomorrow.", requiresVocab: ["trabajar", "mañana", "la escuela"], requiresConcepts: ["future-simple"] },
+  { text: "El año que viene viviré en California.", translation: "Next year I will live in California.", requiresVocab: ["el año que viene", "vivir"], requiresConcepts: ["future-simple"] },
+  { text: "Luego hablaré con mi madre.", translation: "I will talk with my mother later.", requiresVocab: ["luego", "hablar", "la madre"], requiresConcepts: ["future-simple"] },
+  { text: "Mañana hará frío.", translation: "Tomorrow it will be cold.", requiresVocab: ["mañana", "hacer", "frío"], requiresConcepts: ["future-simple"] },
+  { text: "El coche estará aquí mañana.", translation: "The car will be here tomorrow.", requiresVocab: ["el coche", "estar", "aquí", "mañana"], requiresConcepts: ["future-simple"] },
+
+  // conditional-simple
+  { text: "Está buena, pero estaría mejor caliente.", translation: "It's good, but it would be better warm.", requiresVocab: ["bueno", "mejor", "caliente"], requiresConcepts: ["conditional-simple"] },
+  { text: "Me encantaría comer en el restaurante.", translation: "I would love to eat at the restaurant.", requiresVocab: ["encantar", "comer", "el restaurante"], requiresConcepts: ["conditional-simple", "gustar-verbs"] },
+  { text: "Yo no lo haría.", translation: "I wouldn't do it.", requiresVocab: ["lo", "hacer", "no"], requiresConcepts: ["conditional-simple", "direct-object-pronouns"] },
+  { text: "¿Comerías sopa hoy?", translation: "Would you eat soup today?", requiresVocab: ["comer", "la sopa", "hoy"], requiresConcepts: ["conditional-simple"] },
+  { text: "Me gustaría vivir en California.", translation: "I would like to live in California.", requiresVocab: ["gustar", "vivir"], requiresConcepts: ["conditional-simple", "gustar-verbs"] },
+
+  // tu-commands
+  { text: "Abre la caja, por favor.", translation: "Open the box, please.", requiresVocab: ["abrir", "la caja", "por favor"], requiresConcepts: ["tu-commands"] },
+  { text: "¡Haz la comida en casa!", translation: "Make the food at home!", requiresVocab: ["hacer", "la comida", "en casa"], requiresConcepts: ["tu-commands"] },
+  { text: "Levántate a las siete.", translation: "Get up at seven.", requiresVocab: ["levantarse", "siete"], requiresConcepts: ["tu-commands", "reflexive-verbs"] },
+  { text: "No comas sopa hoy.", translation: "Don't eat soup today.", requiresVocab: ["comer", "la sopa", "hoy", "no"], requiresConcepts: ["tu-commands"] },
+  { text: "Estudia español cada día.", translation: "Study Spanish every day.", requiresVocab: ["estudiar"], requiresConcepts: ["tu-commands"] },
 ];

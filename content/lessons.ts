@@ -1222,4 +1222,141 @@ Ask yourself: **event or background?** That's the whole fork.`,
     ],
     introducesVocab: [],
   },
+
+  "present-perfect": {
+    body: `# Present Perfect: what has happened
+
+## The formula: haber + participle
+
+| person | haber | + participle (never changes) |
+|---|---|---|
+| yo | **he** | trabajado |
+| tú | has | comido |
+| él/ella/usted | **ha** | vivido |
+| nosotros | hemos | |
+| vosotros | habéis | |
+| ellos/ustedes | **han** | |
+
+Participles: **-ar → -ado**, **-er/-ir → -ido** (trabajado, comido, vivido, leído, hecho, visto). They never agree with anything.
+
+## What it's for — time that reaches now
+
+- *Hoy he trabajado en la escuela.* — today (still going)
+- *Esta semana hemos comido bien.* — this week
+- *¿Has estado **alguna vez** en California?* — life experiences, no date given
+- *Nunca he visto California.* / *Ya he comido.* — never / already
+
+## Preterite or perfect?
+
+**Perfect** for a time window that includes now (*hoy, esta semana, este año*). **Preterite** for closed moments (*ayer, anoche, la semana pasada*). *Hoy comí* also works in Latin America — Spain reaches for the perfect much more.`,
+    examples: [
+      { es: "Hoy he trabajado en la escuela.", en: "Today I have worked at the school." },
+      { es: "Ya he comido.", en: "I have already eaten." },
+      { es: "¿Has estado alguna vez en California?", en: "Have you ever been to California?" },
+    ],
+    introducesVocab: ["haber", "ya", "alguna vez"],
+  },
+
+  "future-simple": {
+    body: `# Future Simple: will
+
+## One ending set for all three conjugations
+
+The whole infinitive stays, then **é, ás, á, emos, éis, án**:
+
+- hablar → hablar**é**, hablarás, hablará, hablaremos, hablaréis, hablarán
+- comer → comeré... vivir → viviré...
+
+## Irregular stems — shortened, not rebuilt
+
+| verb | stem | yo form |
+|---|---|---|
+| tener | tend**r-** | tendré |
+| hacer | har**-** | haré |
+| poder | podr- | podré |
+| decir | dir- | diré |
+| salir | saldr- | saldré |
+| poner | pondr- | pondré |
+| querer | querr- | querré |
+| saber | sabr- | sabré |
+| venir | vendr- | vendré |
+| haber | habr- | habrá |
+
+## When to use it
+
+- Future actions: *Trabajaré mañana.* — with *mañana, luego, el año que viene*.
+- Predictions: *Mañana **hará** frío.* — with *probablemente, creo que*.
+
+## vs ir a + infinitive
+
+You already own *Voy a estudiar* — that's the near, planned future. The simple future sits farther out or forecasts: *El año que viene viviré en California* — and *creo que lloverá* (I bet it'll rain).`,
+    examples: [
+      { es: "Trabajaré mañana en la escuela.", en: "I will work at the school tomorrow." },
+      { es: "El año que viene viviré en California.", en: "Next year I will live in California." },
+      { es: "Mañana hará frío.", en: "Tomorrow it will be cold." },
+    ],
+    introducesVocab: ["el año que viene", "luego"],
+  },
+
+  "conditional-simple": {
+    body: `# Conditional: would
+
+## The good news: same stems as the future
+
+Swap the future endings for **ía, ías, ía, íamos, íais, ían**:
+
+- hablar → hablar**ía**; comer → comería; vivir → viviría
+- Irregulars ride along free: **tendría, haría, podría, diría, saldría, pondría, querría, sabría, vendría, habría**
+
+## What it's for
+
+- **Theoretical possibility:** *Está buena, pero **estaría** mejor caliente.* (It would taste better warm.)
+- **Wishes with the gustar family:** *Me **encantaría** comer en el restaurante.* — *Me gustaría* = I would like (your politest request form).
+- **Advice:** *Yo no **lo** haría.* — I wouldn't do it.
+- **Past conjecture:** *¿Cuántos años tenías? —No sé. **Tendría** once.* — I'd guess eleven.
+
+## The pattern worth noticing
+
+Conditional = the "would" half of an if-sentence. Its other half (si-clauses) arrives in a later node — this verb is the piece you'll reuse.`,
+    examples: [
+      { es: "Está buena, pero estaría mejor caliente.", en: "It's good, but it would be better warm." },
+      { es: "Me encantaría comer en el restaurante.", en: "I would love to eat at the restaurant." },
+      { es: "Yo no lo haría.", en: "I wouldn't do it." },
+    ],
+    introducesVocab: [],
+  },
+
+  "tu-commands": {
+    body: `# Tú Commands: do it / don't
+
+## Affirmative: easy rule, four exceptions
+
+Positive tú commands are just the **third-person present**:
+
+- -ar verbs: hablar → **habla** (*¡Habla español!*)
+- -er / -ir verbs: comer → **come**, vivir → **vive**
+
+The irregular shorties — worth memorizing as a set:
+
+| verb | command | | verb | command |
+|---|---|---|---|---|
+| decir | **di** | | tener | **ten** |
+| hacer | **haz** | | venir | **ven** |
+| poner | **pon** | | salir | **sal** |
+| ser | **sé** | | ir | **ve** |
+
+## Pronouns attach to the end
+
+*Levántate a las siete.* — get yourself up at seven. (*Levantarse* + te → levántate, accent moves back.)
+
+## Negative: a borrowed form
+
+Negative tú commands use the **subjunctive**: *no hables, no comas, no abras*. The subjunctive node explains *why* later — for now, take the forms: -ar verbs → *no -es*, -er/-ir verbs → *no -as*. Note the vowel flips from the affirmative (*abre* but *no abras*).`,
+    examples: [
+      { es: "Abre la caja, por favor.", en: "Open the box, please." },
+      { es: "¡Haz la comida en casa!", en: "Make the food at home!" },
+      { es: "Levántate a las siete.", en: "Get up at seven." },
+    ],
+    introducesVocab: ["abrir"],
+  },
 };

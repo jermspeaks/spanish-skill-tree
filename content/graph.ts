@@ -246,6 +246,34 @@ export const concepts = [
     kind: "conjugation",
     sortKey: 273,
   },
+  {
+    id: "present-perfect",
+    title: "Present Perfect: what has happened",
+    summary: "haber + participle for time that reaches now — today, this week, ever, never.",
+    kind: "conjugation",
+    sortKey: 274,
+  },
+  {
+    id: "future-simple",
+    title: "Future Simple: will",
+    summary: "One ending set on the whole infinitive, ten shortened irregular stems, predictions.",
+    kind: "conjugation",
+    sortKey: 275,
+  },
+  {
+    id: "conditional-simple",
+    title: "Conditional: would",
+    summary: "Same stems as the future, -ía endings — theory, wishes, advice, past conjecture.",
+    kind: "conjugation",
+    sortKey: 276,
+  },
+  {
+    id: "tu-commands",
+    title: "Tú Commands: do it / don't",
+    summary: "Affirmative from the third-person present, the eight shorties, pronouns attach, negatives borrow the subjunctive.",
+    kind: "conjugation",
+    sortKey: 277,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -292,4 +320,9 @@ export const edges: Edge[] = [
   { from: "preterite-regular", to: "imperfect" },
   { from: "preterite-irregulars", to: "preterite-vs-imperfect" },
   { from: "imperfect", to: "preterite-vs-imperfect" },
+  // The will/would branch + perfect + commands
+  { from: "preterite-irregulars", to: "present-perfect" },
+  { from: "regular-present", to: "future-simple" },
+  { from: "future-simple", to: "conditional-simple" },
+  { from: "regular-present", to: "tu-commands" },
 ];

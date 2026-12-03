@@ -247,4 +247,16 @@ export const vocab: Vocab[] = [
   // imperfect
   { term: "antes", translation: "before / in the past", partOfSpeech: "adverb", exampleSentence: "Antes vivía en California.", tags: ["time", "past"] },
   { term: "siempre", translation: "always", partOfSpeech: "adverb", exampleSentence: "Siempre comía sopa.", tags: ["time", "core"] },
+
+  // present-perfect
+  { term: "haber", translation: "to have (auxiliary)", partOfSpeech: "verb", exampleSentence: "He trabajado hoy.", tags: ["verbs", "power"] },
+  { term: "ya", translation: "already", partOfSpeech: "adverb", exampleSentence: "Ya he comido.", tags: ["time", "core"] },
+  { term: "alguna vez", translation: "ever / some time", partOfSpeech: "phrase", exampleSentence: "¿Has estado alguna vez en California?", tags: ["time"] },
+
+  // future-simple
+  { term: "el año que viene", translation: "next year", partOfSpeech: "phrase", exampleSentence: "El año que viene viviré en California.", tags: ["time", "future"] },
+  { term: "luego", translation: "later", partOfSpeech: "adverb", exampleSentence: "Luego hablaré con mi madre.", tags: ["time", "future"] },
+
+  // tu-commands
+  { term: "abrir", translation: "to open", partOfSpeech: "verb", exampleSentence: "Abre la caja, por favor.", tags: ["verbs"] },
 ];
