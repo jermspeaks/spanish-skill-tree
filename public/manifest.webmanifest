@@ -1,0 +1,16 @@
+{
+  "name": "Spanish Star Path",
+  "short_name": "Spanish",
+  "description": "A Khan-style concept graph for learning Spanish, with FSRS reviews and exercises from your known dictionary.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d111b",
+  "theme_color": "#0d111b",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
