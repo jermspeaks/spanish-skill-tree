@@ -17,7 +17,7 @@ type CheckpointItem =
   | { id: string; kind: "vocab"; prompt: string; answer: string; example: string | null }
   | { id: string; kind: "translate"; prompt: string; answer: string };
 
-const conceptRowSchema = z.object({
+export const conceptRowSchema = z.object({
   id: z.string(),
   title: z.string(),
   introduces_vocab: z.string(),

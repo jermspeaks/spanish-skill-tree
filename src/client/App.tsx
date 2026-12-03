@@ -4,6 +4,7 @@ import { StarMap } from "./features/map/StarMap";
 import { LessonPage } from "./features/lesson/LessonPage";
 import { ReviewScreen } from "./features/review/ReviewScreen";
 import { ReadingSession } from "./features/reading/ReadingSession";
+import { WritingSession } from "./features/writing/WritingSession";
 import { DictionaryPage } from "./features/dictionary/DictionaryPage";
 import { Nav } from "./features/nav/Nav";
 import { useRoute } from "./useRoute";
@@ -12,6 +13,7 @@ import "./features/map/map.css";
 import "./features/lesson/lesson.css";
 import "./features/review/review.css";
 import "./features/reading/reading.css";
+import "./features/writing/writing.css";
 import "./features/dictionary/dictionary.css";
 
 const STATUS_LABEL: Record<string, string> = {
@@ -105,6 +107,14 @@ export default function App() {
     return (
       <main className="app">
         <ReadingSession />
+      </main>
+    );
+  }
+
+  if (route.name === "writing") {
+    return (
+      <main className="app">
+        <WritingSession />
       </main>
     );
   }

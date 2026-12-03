@@ -1,6 +1,7 @@
 import type { GraphPayload, LessonPayload } from "../shared/graph";
 import type { VocabEntry } from "../shared/vocab";
 import type { ReadingItem } from "../server/reading";
+import type { WritingItem, WritingResult } from "../server/writing";
 
 async function request<T>(method: string, path: string, body?: unknown): Promise<T> {
   const r = await fetch(path, {
@@ -44,6 +45,18 @@ export const api = {
       unknown: { term: string; action: "knew-it" | "added" | "skipped" } | null;
     }[],
   ) => request<{ recorded: boolean; score: number }>("POST", "/api/reading/complete", { results }),
+  writingSession: (limit = 8) =>
+    request<{ items: WritingItem[] }>("GET", `/api/writing/session?limit=${limit}`),
+  checkWriting: (itemId: string, text: string) =>
+    request<{ result: WritingResult }>("POST", "/api/writing/check", { itemId, text }),
+  completeWriting: (
+    results: { itemId: string; text: string; accepted: boolean }[],
+  ) =>
+    request<{ score: number; results: WritingResult[]; usedVocabIds: number[] }>(
+      "POST",
+      "/api/writing/complete",
+      { results },
+    ),
 };
 
 type CheckpointPayload = {
