@@ -1,10 +1,15 @@
 import type { Sentence } from "../src/shared/content";
 
 /**
- * The reading sentence bank (v1, foundations).
- * Each sentence is tagged with the vocab terms and concepts a reader must
- * have. The reading generator only serves sentences whose requirements are
- * satisfied by the reader's dictionary + mastered concepts.
+ * The reading sentence bank. Each sentence is tagged with the vocab terms
+ * and concepts a reader must have; the reading generator only serves
+ * sentences whose requirements are satisfied by the reader's dictionary
+ * (review-or-better cards) and mastered concepts.
+ *
+ * Every requiresVocab term must exist in content/vocab.ts (enforced by
+ * content:check). Words outside the bank's tags are function words,
+ * cognates, or inflections of tagged terms — nothing a reader can't
+ * infer or already knows.
  */
 export const sentences: Sentence[] = [
   // pronunciation-stress level
@@ -49,4 +54,183 @@ export const sentences: Sentence[] = [
   { text: "Voy a estudiar español mañana.", translation: "I'm going to study Spanish tomorrow.", requiresVocab: ["ir", "estudiar", "mañana"], requiresConcepts: ["basic-power-verbs"] },
   { text: "Mi hermano tiene un perro y dos gatos.", translation: "My brother has a dog and two cats.", requiresVocab: ["el hermano", "tener", "el perro", "el gato"], requiresConcepts: ["basic-power-verbs", "articles-agreement"] },
   { text: "La gente está feliz porque la comida es buena.", translation: "The people are happy because the food is good.", requiresVocab: ["la gente", "feliz", "la comida", "bueno"], requiresConcepts: ["basic-power-verbs", "estar-vs-ser"] },
+
+  // noun-gender-basics
+  { text: "Mi padre es alto y mi madre es alta.", translation: "My father is tall and my mother is tall.", requiresVocab: ["el padre", "la madre", "alto"], requiresConcepts: ["noun-gender-basics"] },
+  { text: "El hombre es alto y la mujer es alta.", translation: "The man is tall and the woman is tall.", requiresVocab: ["el hombre", "la mujer", "alto"], requiresConcepts: ["noun-gender-basics"] },
+  { text: "Mi hermana es inteligente y mi hermano es joven.", translation: "My sister is intelligent and my brother is young.", requiresVocab: ["la hermana", "el hermano", "inteligente", "joven"], requiresConcepts: ["noun-gender-basics"] },
+  { text: "El hotel es grande y viejo.", translation: "The hotel is big and old.", requiresVocab: ["el hotel", "grande", "viejo"], requiresConcepts: ["noun-gender-basics"] },
+  { text: "La mano de mi madre es pequeña.", translation: "My mother's hand is small.", requiresVocab: ["la mano", "la madre", "pequeño"], requiresConcepts: ["noun-gender-basics"] },
+  { text: "Mi hija estudia español y mi hijo trabaja.", translation: "My daughter studies Spanish and my son works.", requiresVocab: ["la hija", "el hijo", "estudiar", "trabajar"], requiresConcepts: ["noun-gender-basics"] },
+  { text: "Hoy es un día importante.", translation: "Today is an important day.", requiresVocab: ["hoy", "el día", "importante"], requiresConcepts: ["noun-gender-basics"] },
+  { text: "El cine está en la ciudad.", translation: "The cinema is in the city.", requiresVocab: ["el cine", "la ciudad"], requiresConcepts: ["noun-gender-basics"] },
+  { text: "Mi madre bebe café y mi padre bebe agua.", translation: "My mother drinks coffee and my father drinks water.", requiresVocab: ["la madre", "el padre", "beber", "el café", "el agua"], requiresConcepts: ["noun-gender-basics"] },
+  { text: "El gato de mi hija es pequeño y blanco.", translation: "My daughter's cat is small and white.", requiresVocab: ["el gato", "la hija", "pequeño", "blanco"], requiresConcepts: ["noun-gender-basics"] },
+
+  // indefinite-article
+  { text: "Un café y una sopa, por favor.", translation: "A coffee and a soup, please.", requiresVocab: ["el café", "la sopa", "por favor"], requiresConcepts: ["indefinite-article"] },
+  { text: "Quiero un libro y un lápiz.", translation: "I want a book and a pencil.", requiresVocab: ["querer", "el libro", "el lápiz"], requiresConcepts: ["indefinite-article"] },
+  { text: "Mi hermana tiene una casa grande.", translation: "My sister has a big house.", requiresVocab: ["la hermana", "tener", "la casa", "grande"], requiresConcepts: ["indefinite-article"] },
+  { text: "Un hombre está en la escuela.", translation: "A man is at the school.", requiresVocab: ["el hombre", "la escuela"], requiresConcepts: ["indefinite-article"] },
+  { text: "Quiero comer en un restaurante pequeño.", translation: "I want to eat at a small restaurant.", requiresVocab: ["querer", "comer", "el restaurante", "pequeño"], requiresConcepts: ["indefinite-article"] },
+  { text: "Yo estudio en una escuela grande.", translation: "I study at a big school.", requiresVocab: ["yo", "estudiar", "la escuela", "grande"], requiresConcepts: ["indefinite-article"] },
+  { text: "Es una familia amable.", translation: "It's a kind family.", requiresVocab: ["la familia", "amable"], requiresConcepts: ["indefinite-article"] },
+  { text: "Tengo un teléfono y una mesa en casa.", translation: "I have a telephone and a table at home.", requiresVocab: ["tener", "el teléfono", "la mesa", "en casa"], requiresConcepts: ["indefinite-article"] },
+  { text: "Hay un problema con el coche.", translation: "There's a problem with the car.", requiresVocab: ["hay", "el problema", "el coche"], requiresConcepts: ["indefinite-article", "hay-impersonal"] },
+
+  // adjectives-agreement
+  { text: "Las casas son blancas y grandes.", translation: "The houses are white and big.", requiresVocab: ["la casa", "blanco", "grande"], requiresConcepts: ["adjectives-agreement"] },
+  { text: "Mis amigas son inteligentes y amables.", translation: "My friends are intelligent and kind.", requiresVocab: ["la amiga", "inteligente", "amable"], requiresConcepts: ["adjectives-agreement"] },
+  { text: "El coche azul es de mi padre.", translation: "The blue car is my father's.", requiresVocab: ["el coche", "azul", "el padre"], requiresConcepts: ["adjectives-agreement"] },
+  { text: "Los gatos negros duermen aquí.", translation: "The black cats sleep here.", requiresVocab: ["el gato", "negro", "dormir", "aquí"], requiresConcepts: ["adjectives-agreement"] },
+  { text: "La leche está fría pero el pan está caliente.", translation: "The milk is cold but the bread is hot.", requiresVocab: ["la leche", "el pan", "frío", "caliente"], requiresConcepts: ["adjectives-agreement", "estar-vs-ser"] },
+  { text: "Mi padre es alto y mi madre es inteligente.", translation: "My father is tall and my mother is intelligent.", requiresVocab: ["el padre", "la madre", "alto", "inteligente"], requiresConcepts: ["adjectives-agreement"] },
+  { text: "Los estudiantes son jóvenes.", translation: "The students are young.", requiresVocab: ["el estudiante", "joven"], requiresConcepts: ["adjectives-agreement"] },
+  { text: "Las flores blancas están en la mesa.", translation: "The white flowers are on the table.", requiresVocab: ["la flor", "blanco", "la mesa"], requiresConcepts: ["adjectives-agreement"] },
+  { text: "El agua está fría y la comida está buena.", translation: "The water is cold and the food is good.", requiresVocab: ["el agua", "la comida", "frío", "bueno"], requiresConcepts: ["adjectives-agreement", "estar-vs-ser"] },
+  { text: "Mis libros son pequeños pero importantes.", translation: "My books are small but important.", requiresVocab: ["el libro", "pequeño", "importante"], requiresConcepts: ["adjectives-agreement"] },
+
+  // numbers-cardinals
+  { text: "Tengo dos hermanos y tres hermanas.", translation: "I have two brothers and three sisters.", requiresVocab: ["tener", "dos", "tres", "el hermano", "la hermana"], requiresConcepts: ["numbers-cardinals"] },
+  { text: "El restaurante tiene cinco mesas.", translation: "The restaurant has five tables.", requiresVocab: ["el restaurante", "cinco", "la mesa"], requiresConcepts: ["numbers-cardinals"] },
+  { text: "Hay cuatro sillas en la escuela.", translation: "There are four chairs at the school.", requiresVocab: ["hay", "cuatro", "la silla", "la escuela"], requiresConcepts: ["numbers-cardinals", "hay-impersonal"] },
+  { text: "La caja tiene tres libros.", translation: "The box has three books.", requiresVocab: ["la caja", "tres", "el libro"], requiresConcepts: ["numbers-cardinals"] },
+  { text: "Quiero dos cafés, por favor.", translation: "I want two coffees, please.", requiresVocab: ["querer", "dos", "el café", "por favor"], requiresConcepts: ["numbers-cardinals"] },
+  { text: "Hay diez libros en la mesa.", translation: "There are ten books on the table.", requiresVocab: ["hay", "diez", "el libro", "la mesa"], requiresConcepts: ["numbers-cardinals", "hay-impersonal"] },
+  { text: "La escuela tiene cien estudiantes.", translation: "The school has a hundred students.", requiresVocab: ["la escuela", "cien", "el estudiante"], requiresConcepts: ["numbers-cardinals"] },
+  { text: "El perro tiene tres años.", translation: "The dog is three years old.", requiresVocab: ["el perro", "tener", "tres", "el año"], requiresConcepts: ["numbers-cardinals"] },
+  { text: "Mi amiga tiene ocho libros.", translation: "My friend has eight books.", requiresVocab: ["la amiga", "tener", "ocho", "el libro"], requiresConcepts: ["numbers-cardinals"] },
+  { text: "Estudio español seis días de la semana." , translation: "I study Spanish six days of the week.", requiresVocab: ["estudiar", "seis"], requiresConcepts: ["numbers-cardinals"] },
+
+  // interrogatives
+  { text: "¿Quién está en casa?", translation: "Who is at home?", requiresVocab: ["quién", "en casa"], requiresConcepts: ["interrogatives"] },
+  { text: "¿Qué comes hoy?", translation: "What are you eating today?", requiresVocab: ["qué", "comer", "hoy"], requiresConcepts: ["interrogatives"] },
+  { text: "¿Cuál es el problema?", translation: "Which is the problem?", requiresVocab: ["cuál", "el problema"], requiresConcepts: ["interrogatives"] },
+  { text: "¿Cuándo trabaja tu padre?", translation: "When does your father work?", requiresVocab: ["cuándo", "trabajar", "el padre"], requiresConcepts: ["interrogatives"] },
+  { text: "¿Dónde está el gato?", translation: "Where is the cat?", requiresVocab: ["dónde", "el gato"], requiresConcepts: ["interrogatives"] },
+  { text: "¿Cómo está tu madre?", translation: "How is your mother?", requiresVocab: ["cómo", "la madre"], requiresConcepts: ["interrogatives", "estar-vs-ser"] },
+  { text: "¿Quién es ella?", translation: "Who is she?", requiresVocab: ["quién"], requiresConcepts: ["interrogatives"] },
+  { text: "¿Qué lee tu hermana?", translation: "What is your sister reading?", requiresVocab: ["qué", "leer", "la hermana"], requiresConcepts: ["interrogatives"] },
+  { text: "¿Dónde vive tu familia?", translation: "Where does your family live?", requiresVocab: ["dónde", "vivir", "la familia"], requiresConcepts: ["interrogatives"] },
+  { text: "¿Cuándo es tu cumpleaños?", translation: "When is your birthday?", requiresVocab: ["cuándo", "el cumpleaños"], requiresConcepts: ["interrogatives"] },
+
+  // regular-present
+  { text: "Mi familia habla español.", translation: "My family speaks Spanish.", requiresVocab: ["la familia", "hablar"], requiresConcepts: ["regular-present"] },
+  { text: "Leo un libro en la noche.", translation: "I read a book at night.", requiresVocab: ["leer", "el libro", "la noche"], requiresConcepts: ["regular-present"] },
+  { text: "Escribo en el libro.", translation: "I write in the book.", requiresVocab: ["escribir", "el libro"], requiresConcepts: ["regular-present"] },
+  { text: "Bebo agua por la mañana.", translation: "I drink water in the morning.", requiresVocab: ["beber", "el agua", "mañana"], requiresConcepts: ["regular-present"] },
+  { text: "Mi hermana vive en la ciudad.", translation: "My sister lives in the city.", requiresVocab: ["la hermana", "vivir", "la ciudad"], requiresConcepts: ["regular-present"] },
+  { text: "Trabajo en la escuela y estudio en la noche.", translation: "I work at the school and study at night.", requiresVocab: ["trabajar", "la escuela", "estudiar", "la noche"], requiresConcepts: ["regular-present"] },
+  { text: "Yo como sopa y pan.", translation: "I eat soup and bread.", requiresVocab: ["comer", "la sopa", "el pan"], requiresConcepts: ["regular-present"] },
+  { text: "Vivimos en una casa pequeña.", translation: "We live in a small house.", requiresVocab: ["vivir", "la casa", "pequeño"], requiresConcepts: ["regular-present"] },
+  { text: "Mi madre lee y mi padre escribe.", translation: "My mother reads and my father writes.", requiresVocab: ["la madre", "leer", "el padre", "escribir"], requiresConcepts: ["regular-present"] },
+  { text: "¿Hablas español con tu familia?", translation: "Do you speak Spanish with your family?", requiresVocab: ["hablar", "la familia"], requiresConcepts: ["regular-present"] },
+
+  // stem-changers
+  { text: "Pienso en mi familia.", translation: "I think about my family.", requiresVocab: ["pensar", "la familia"], requiresConcepts: ["stem-changers"] },
+  { text: "Cierro la caja a las ocho.", translation: "I close the box at eight.", requiresVocab: ["cerrar", "la caja", "ocho"], requiresConcepts: ["stem-changers"] },
+  { text: "El perro duerme en la casa.", translation: "The dog sleeps in the house.", requiresVocab: ["el perro", "dormir", "la casa"], requiresConcepts: ["stem-changers"] },
+  { text: "Vuelvo a la escuela el lunes.", translation: "I return to the school on Monday.", requiresVocab: ["volver", "la escuela", "el lunes"], requiresConcepts: ["stem-changers"] },
+  { text: "Pido un café, por favor.", translation: "I'll have a coffee, please.", requiresVocab: ["pedir", "el café", "por favor"], requiresConcepts: ["stem-changers"] },
+  { text: "Mi hermana piensa en el verano.", translation: "My sister is thinking about the summer.", requiresVocab: ["la hermana", "pensar", "el verano"], requiresConcepts: ["stem-changers"] },
+  { text: "El gato duerme en la silla.", translation: "The cat sleeps on the chair.", requiresVocab: ["el gato", "dormir", "la silla"], requiresConcepts: ["stem-changers"] },
+  { text: "La escuela cierra a las cinco.", translation: "The school closes at five.", requiresVocab: ["la escuela", "cerrar", "cinco"], requiresConcepts: ["stem-changers"] },
+  { text: "Quiero volver a casa.", translation: "I want to go back home.", requiresVocab: ["querer", "volver", "en casa"], requiresConcepts: ["stem-changers"] },
+  { text: "El perro no duerme en la noche.", translation: "The dog doesn't sleep at night.", requiresVocab: ["el perro", "dormir", "la noche", "no"], requiresConcepts: ["stem-changers"] },
+
+  // irregular-yo-present
+  { text: "Hago la comida en casa.", translation: "I make the food at home.", requiresVocab: ["hacer", "la comida", "en casa"], requiresConcepts: ["irregular-yo-present"] },
+  { text: "Pongo la mesa en la noche.", translation: "I set the table at night.", requiresVocab: ["poner", "la mesa", "la noche"], requiresConcepts: ["irregular-yo-present"] },
+  { text: "Salgo de la escuela a las cinco.", translation: "I leave the school at five.", requiresVocab: ["salir", "la escuela", "cinco"], requiresConcepts: ["irregular-yo-present"] },
+  { text: "Conozco a tu familia.", translation: "I know your family.", requiresVocab: ["conocer", "la familia"], requiresConcepts: ["irregular-yo-present"] },
+  { text: "Sé dónde está el hotel.", translation: "I know where the hotel is.", requiresVocab: ["saber", "dónde", "el hotel"], requiresConcepts: ["irregular-yo-present", "interrogatives"] },
+  { text: "Veo el coche de mi padre.", translation: "I see my father's car.", requiresVocab: ["ver", "el coche", "el padre"], requiresConcepts: ["irregular-yo-present"] },
+  { text: "No conozco a tu hermano.", translation: "I don't know your brother.", requiresVocab: ["conocer", "el hermano", "no"], requiresConcepts: ["irregular-yo-present"] },
+  { text: "Hago mi trabajo hoy.", translation: "I'm doing my work today.", requiresVocab: ["hacer", "el trabajo", "hoy"], requiresConcepts: ["irregular-yo-present"] },
+  { text: "Salgo con mis amigos el fin de semana.", translation: "I go out with my friends on the weekend.", requiresVocab: ["salir", "el amigo", "el fin de semana"], requiresConcepts: ["irregular-yo-present"] },
+  { text: "¿Sabes dónde está el cine?", translation: "Do you know where the cinema is?", requiresVocab: ["saber", "dónde", "el cine"], requiresConcepts: ["irregular-yo-present", "interrogatives"] },
+
+  // hay-impersonal
+  { text: "Hay un gato en la silla.", translation: "There's a cat on the chair.", requiresVocab: ["hay", "el gato", "la silla"], requiresConcepts: ["hay-impersonal"] },
+  { text: "Hay un problema con el teléfono.", translation: "There's a problem with the telephone.", requiresVocab: ["hay", "el problema", "el teléfono"], requiresConcepts: ["hay-impersonal"] },
+  { text: "Hay leche y pan en la mesa.", translation: "There's milk and bread on the table.", requiresVocab: ["hay", "la leche", "el pan", "la mesa"], requiresConcepts: ["hay-impersonal"] },
+  { text: "No hay nada en el vaso.", translation: "There's nothing in the glass.", requiresVocab: ["hay", "nada", "el vaso", "no"], requiresConcepts: ["hay-impersonal"] },
+  { text: "Hay tres escuelas en la ciudad.", translation: "There are three schools in the city.", requiresVocab: ["hay", "tres", "la escuela", "la ciudad"], requiresConcepts: ["hay-impersonal", "numbers-cardinals"] },
+  { text: "Hay una flor en la caja.", translation: "There's a flower in the box.", requiresVocab: ["hay", "la flor", "la caja"], requiresConcepts: ["hay-impersonal"] },
+  { text: "¿Hay un hotel en esta ciudad?", translation: "Is there a hotel in this city?", requiresVocab: ["hay", "el hotel", "la ciudad"], requiresConcepts: ["hay-impersonal"] },
+  { text: "Hay mucha gente en el cine.", translation: "There are a lot of people at the cinema.", requiresVocab: ["hay", "la gente", "el cine"], requiresConcepts: ["hay-impersonal"] },
+  { text: "En mi casa hay un reloj viejo.", translation: "In my house there's an old clock.", requiresVocab: ["hay", "el reloj", "viejo", "la casa"], requiresConcepts: ["hay-impersonal"] },
+  { text: "No hay nadie en la escuela hoy.", translation: "There's nobody at the school today.", requiresVocab: ["hay", "nadie", "la escuela", "hoy", "no"], requiresConcepts: ["hay-impersonal"] },
+
+  // reflexive-verbs
+  { text: "Me levanto a las seis de la mañana.", translation: "I get up at six in the morning.", requiresVocab: ["levantarse", "seis", "mañana"], requiresConcepts: ["reflexive-verbs"] },
+  { text: "Me ducho por la mañana.", translation: "I shower in the morning.", requiresVocab: ["ducharse", "mañana"], requiresConcepts: ["reflexive-verbs"] },
+  { text: "Me acuesto a las diez de la noche.", translation: "I go to bed at ten at night.", requiresVocab: ["acostarse", "diez", "la noche"], requiresConcepts: ["reflexive-verbs"] },
+  { text: "Me despierto a las seis.", translation: "I wake up at six.", requiresVocab: ["despertarse", "seis"], requiresConcepts: ["reflexive-verbs"] },
+  { text: "Mi hermano se ducha en la mañana.", translation: "My brother showers in the morning.", requiresVocab: ["el hermano", "ducharse", "mañana"], requiresConcepts: ["reflexive-verbs"] },
+  { text: "Mi madre se despierta a las cinco.", translation: "My mother wakes up at five.", requiresVocab: ["la madre", "despertarse", "cinco"], requiresConcepts: ["reflexive-verbs"] },
+  { text: "Mi padre se levanta y bebe café.", translation: "My father gets up and drinks coffee.", requiresVocab: ["el padre", "levantarse", "beber", "el café"], requiresConcepts: ["reflexive-verbs"] },
+  { text: "Me despierto, me levanto y me ducho.", translation: "I wake up, get up, and shower.", requiresVocab: ["despertarse", "levantarse", "ducharse"], requiresConcepts: ["reflexive-verbs"] },
+  { text: "Mi familia se acuesta a las diez.", translation: "My family goes to bed at ten.", requiresVocab: ["la familia", "acostarse", "diez"], requiresConcepts: ["reflexive-verbs"] },
+  { text: "No me ducho en la noche.", translation: "I don't shower at night.", requiresVocab: ["ducharse", "la noche", "no"], requiresConcepts: ["reflexive-verbs"] },
+
+  // ir-a-future
+  { text: "Voy a estudiar esta noche.", translation: "I'm going to study tonight.", requiresVocab: ["ir", "estudiar", "esta noche"], requiresConcepts: ["ir-a-future"] },
+  { text: "Voy a comer en el restaurante.", translation: "I'm going to eat at the restaurant.", requiresVocab: ["ir", "comer", "el restaurante"], requiresConcepts: ["ir-a-future"] },
+  { text: "Mi hermana va a trabajar mañana.", translation: "My sister is going to work tomorrow.", requiresVocab: ["la hermana", "ir", "trabajar", "mañana"], requiresConcepts: ["ir-a-future"] },
+  { text: "Vamos a leer un libro.", translation: "We're going to read a book.", requiresVocab: ["ir", "leer", "el libro"], requiresConcepts: ["ir-a-future"] },
+  { text: "Voy a beber agua.", translation: "I'm going to drink water.", requiresVocab: ["ir", "beber", "el agua"], requiresConcepts: ["ir-a-future"] },
+  { text: "Mi padre va a trabajar en la ciudad mañana.", translation: "My father is going to work in the city tomorrow.", requiresVocab: ["el padre", "ir", "trabajar", "la ciudad", "mañana"], requiresConcepts: ["ir-a-future"] },
+  { text: "Voy a hablar con mi madre.", translation: "I'm going to talk with my mother.", requiresVocab: ["ir", "hablar", "la madre"], requiresConcepts: ["ir-a-future"] },
+  { text: "Voy a dormir en la noche.", translation: "I'm going to sleep at night.", requiresVocab: ["ir", "dormir", "la noche"], requiresConcepts: ["ir-a-future"] },
+  { text: "No voy a salir hoy.", translation: "I'm not going to go out today.", requiresVocab: ["ir", "salir", "hoy", "no"], requiresConcepts: ["ir-a-future"] },
+  { text: "Vamos a ver la ciudad.", translation: "We're going to see the city.", requiresVocab: ["ir", "ver", "la ciudad"], requiresConcepts: ["ir-a-future"] },
+
+  // negation-words
+  { text: "No como nada en la noche.", translation: "I don't eat anything at night.", requiresVocab: ["comer", "nada", "la noche", "no"], requiresConcepts: ["negation-words"] },
+  { text: "Nadie está en casa.", translation: "Nobody is at home.", requiresVocab: ["nadie", "en casa"], requiresConcepts: ["negation-words", "estar-vs-ser"] },
+  { text: "Nunca bebo café.", translation: "I never drink coffee.", requiresVocab: ["nunca", "beber", "el café"], requiresConcepts: ["negation-words"] },
+  { text: "Mi hermana también habla español.", translation: "My sister also speaks Spanish.", requiresVocab: ["la hermana", "también", "hablar"], requiresConcepts: ["negation-words"] },
+  { text: "Yo tampoco puedo ir hoy.", translation: "I can't go today either.", requiresVocab: ["yo", "tampoco", "poder", "ir", "hoy"], requiresConcepts: ["negation-words", "basic-power-verbs"] },
+  { text: "No hay nadie en la escuela.", translation: "There's nobody at the school.", requiresVocab: ["hay", "nadie", "la escuela", "no"], requiresConcepts: ["negation-words", "hay-impersonal"] },
+  { text: "No veo nada.", translation: "I don't see anything.", requiresVocab: ["ver", "nada", "no"], requiresConcepts: ["negation-words"] },
+  { text: "Nunca como en el restaurante.", translation: "I never eat at the restaurant.", requiresVocab: ["nunca", "comer", "el restaurante"], requiresConcepts: ["negation-words"] },
+  { text: "Mi padre tampoco bebe café.", translation: "My father doesn't drink coffee either.", requiresVocab: ["el padre", "tampoco", "beber", "el café"], requiresConcepts: ["negation-words"] },
+  { text: "No conozco a nadie en la ciudad.", translation: "I don't know anyone in the city.", requiresVocab: ["conocer", "nadie", "la ciudad", "no"], requiresConcepts: ["negation-words"] },
+
+  // core-prepositions
+  { text: "Voy a la escuela en autobús.", translation: "I go to the school by bus.", requiresVocab: ["ir", "la escuela", "el autobús"], requiresConcepts: ["core-prepositions"] },
+  { text: "El libro de mi hermana está en la mesa.", translation: "My sister's book is on the table.", requiresVocab: ["el libro", "la hermana", "la mesa"], requiresConcepts: ["core-prepositions"] },
+  { text: "Trabajo el lunes y estudio el domingo.", translation: "I work on Monday and study on Sunday.", requiresVocab: ["trabajar", "el lunes", "estudiar", "el domingo"], requiresConcepts: ["core-prepositions"] },
+  { text: "La escuela está en la ciudad.", translation: "The school is in the city.", requiresVocab: ["la escuela", "la ciudad"], requiresConcepts: ["core-prepositions"] },
+  { text: "Voy a la escuela a las ocho.", translation: "I go to the school at eight.", requiresVocab: ["ir", "la escuela", "ocho"], requiresConcepts: ["core-prepositions"] },
+  { text: "El coche de mi padre es azul.", translation: "My father's car is blue.", requiresVocab: ["el coche", "el padre", "azul"], requiresConcepts: ["core-prepositions"] },
+  { text: "Estudio español en el verano.", translation: "I study Spanish in the summer.", requiresVocab: ["estudiar", "el verano"], requiresConcepts: ["core-prepositions"] },
+  { text: "El trabajo de mi madre es importante.", translation: "My mother's work is important.", requiresVocab: ["el trabajo", "la madre", "importante"], requiresConcepts: ["core-prepositions"] },
+  { text: "Voy en tren a la ciudad el domingo.", translation: "I go by train to the city on Sunday.", requiresVocab: ["ir", "el tren", "la ciudad", "el domingo"], requiresConcepts: ["core-prepositions"] },
+  { text: "El cumpleaños de mi madre es hoy.", translation: "My mother's birthday is today.", requiresVocab: ["el cumpleaños", "la madre", "hoy"], requiresConcepts: ["core-prepositions"] },
+
+  // accent-rules
+  { text: "El médico está aquí.", translation: "The doctor is here.", requiresVocab: ["el médico", "aquí"], requiresConcepts: ["accent-rules"] },
+  { text: "El árbol está en la escuela.", translation: "The tree is at the school.", requiresVocab: ["el árbol", "la escuela"], requiresConcepts: ["accent-rules"] },
+  { text: "Mi hermana estudia el inglés.", translation: "My sister studies English.", requiresVocab: ["la hermana", "estudiar", "el inglés"], requiresConcepts: ["accent-rules"] },
+  { text: "Sí, quiero un café.", translation: "Yes, I want a coffee.", requiresVocab: ["sí", "querer", "el café"], requiresConcepts: ["accent-rules"] },
+  { text: "El lápiz es marrón.", translation: "The pencil is brown.", requiresVocab: ["el lápiz", "marrón"], requiresConcepts: ["accent-rules"] },
+  { text: "La sopa está fría.", translation: "The soup is cold.", requiresVocab: ["la sopa", "frío"], requiresConcepts: ["accent-rules", "estar-vs-ser"] },
+  { text: "El teléfono está aquí, en la mesa.", translation: "The telephone is here, on the table.", requiresVocab: ["el teléfono", "aquí", "la mesa"], requiresConcepts: ["accent-rules"] },
+  { text: "Tampoco quiero dormir.", translation: "I don't want to sleep either.", requiresVocab: ["tampoco", "querer", "dormir"], requiresConcepts: ["accent-rules", "negation-words"] },
+  { text: "¿Dónde está el árbol?", translation: "Where is the tree?", requiresVocab: ["dónde", "el árbol"], requiresConcepts: ["accent-rules", "interrogatives"] },
+  { text: "El médico habla español.", translation: "The doctor speaks Spanish.", requiresVocab: ["el médico", "hablar"], requiresConcepts: ["accent-rules"] },
+
+  // capitalization
+  { text: "Estudio el inglés en el verano.", translation: "I study English in the summer.", requiresVocab: ["estudiar", "el inglés", "el verano"], requiresConcepts: ["capitalization"] },
+  { text: "El domingo trabajo en la escuela.", translation: "On Sunday I work at the school.", requiresVocab: ["el domingo", "trabajar", "la escuela"], requiresConcepts: ["capitalization"] },
+  { text: "Mi hermano vive en California.", translation: "My brother lives in California.", requiresVocab: ["el hermano", "vivir"], requiresConcepts: ["capitalization"] },
+  { text: "Mi familia habla español y inglés.", translation: "My family speaks Spanish and English.", requiresVocab: ["la familia", "hablar", "el inglés"], requiresConcepts: ["capitalization"] },
+  { text: "El lunes leo un libro.", translation: "On Monday I read a book.", requiresVocab: ["el lunes", "leer", "el libro"], requiresConcepts: ["capitalization"] },
+  { text: "Vivo en California con mi familia.", translation: "I live in California with my family.", requiresVocab: ["vivir", "la familia"], requiresConcepts: ["capitalization"] },
+  { text: "El fin de semana trabajo en la noche.", translation: "On the weekend I work at night.", requiresVocab: ["el fin de semana", "trabajar", "la noche"], requiresConcepts: ["capitalization"] },
+  { text: "El inglés es importante para el trabajo.", translation: "English is important for work.", requiresVocab: ["el inglés", "importante", "el trabajo"], requiresConcepts: ["capitalization"] },
+  { text: "Mi hermana estudia inglés y yo estudio español.", translation: "My sister studies English and I study Spanish.", requiresVocab: ["la hermana", "estudiar", "el inglés"], requiresConcepts: ["capitalization"] },
+  { text: "El verano es caliente en California.", translation: "The summer is hot in California.", requiresVocab: ["el verano", "caliente"], requiresConcepts: ["capitalization"] },
 ];
