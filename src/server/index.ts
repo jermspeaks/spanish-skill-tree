@@ -6,6 +6,7 @@ import { vocabRoutes } from "./routes/vocab";
 import { checkpointRoutes } from "./routes/checkpoint";
 import { readingRoutes } from "./routes/reading";
 import { writingRoutes } from "./routes/writing";
+import { statsRoutes } from "./routes/stats";
 
 const app = new Hono<AppEnv>();
 
@@ -17,6 +18,7 @@ app.route("/", vocabRoutes);
 app.route("/", checkpointRoutes);
 app.route("/", readingRoutes);
 app.route("/", writingRoutes);
+app.route("/", statsRoutes);
 
 app.get("/api/health", (c) => {
   return c.json({ ok: true, service: "spanish-star-path", ts: Date.now() });

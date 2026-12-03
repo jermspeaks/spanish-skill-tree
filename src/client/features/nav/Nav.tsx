@@ -17,6 +17,7 @@ export function Nav({
     { href: "#/dictionary", label: "dictionary", active: route.name === "dictionary" },
     { href: "#/reading", label: "reading", active: route.name === "reading" },
     { href: "#/writing", label: "writing", active: route.name === "writing" },
+    { href: "#/stats", label: "stats", active: route.name === "stats" },
   ];
   return (
     <nav className="nav">

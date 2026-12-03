@@ -2,6 +2,7 @@ import type { GraphPayload, LessonPayload } from "../shared/graph";
 import type { VocabEntry } from "../shared/vocab";
 import type { ReadingItem } from "../server/reading";
 import type { WritingItem, WritingResult } from "../server/writing";
+import type { DueBucket } from "../server/stats";
 
 async function request<T>(method: string, path: string, body?: unknown): Promise<T> {
   const r = await fetch(path, {
@@ -57,6 +58,27 @@ export const api = {
       "/api/writing/complete",
       { results },
     ),
+  stats: () => request<StatsPayload>("GET", "/api/stats"),
+};
+
+export type StatsPayload = {
+  streak: number;
+  forecast: Record<DueBucket, number>;
+  dictionary: {
+    total: number;
+    known: number;
+    addedLastDay: number;
+    addedLastWeek: number;
+    addedLastMonth: number;
+  };
+  concepts: { id: string; title: string; sortKey: number; status: string; mastery: number }[];
+  statusCounts: Record<string, number>;
+  usage: {
+    mostUsed: { term: string; translation: string; uses_count: number; reps: number }[];
+    leastUsed: { term: string; translation: string; uses_count: number; reps: number }[];
+  };
+  attempts: { kind: string; n: number }[];
+  ts: number;
 };
 
 type CheckpointPayload = {
