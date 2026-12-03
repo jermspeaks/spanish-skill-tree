@@ -878,4 +878,153 @@ With body parts and personal items Spanish uses **el/la**, not mi/tu: *Me duele 
     ],
     introducesVocab: ["mi", "tu", "su", "nuestro", "mío"],
   },
+
+  "direct-object-pronouns": {
+    body: `# Direct Object Pronouns: lo, la, los, las
+
+## What they replace
+
+The direct object — the thing the verb acts on. Ask "*whom? what?*" after the verb:
+
+- *No encuentro el pan.* → what? → *No **lo** encuentro.*
+- *¿Quieres este libro? —No, no **lo** quiero.*
+
+## The forms (they copy the THING, not the speaker)
+
+| | thing replaced |
+|---|---|
+| **lo** | a him / a masculine thing |
+| **la** | a her / a feminine thing |
+| **los** | them (masc, or masc+fem mixed) |
+| **las** | them (fem) |
+
+- *¿Amas a tus padres? —Sí, **los** quiero.*
+- *¿Dónde está Marisa? No **la** veo.*
+
+## Placement — always before the conjugated verb
+
+- *No **lo** encuentro.* — never ~encuentro lo
+- After an infinitive, it can attach to the end: *Quiero **comerlo** hoy.* (same meaning as *Lo quiero comer*.)
+
+## With people, watch the personal a
+
+People as direct objects keep the *a*: *Veo a mi hermano* → *Lo veo.* (You'll see this *a* again — it's the personal *a*.)`,
+    examples: [
+      { es: "¿El libro? Lo leo en la noche.", en: "The book? I read it at night." },
+      { es: "No lo sé.", en: "I don't know." },
+      { es: "Quiero comerlo hoy.", en: "I want to eat it today." },
+    ],
+    introducesVocab: ["lo", "la", "los", "las"],
+  },
+
+  "indirect-object-pronouns": {
+    body: `# Indirect Object Pronouns: me, te, le...
+
+## What they replace
+
+The *to whom / for whom* of the sentence:
+
+- *Luis ha regalado un reloj a Chus.* → *Luis **le** ha regalado un reloj.*
+
+## The forms — no gender, only person + number
+
+| person | pronoun |
+|---|---|
+| me | to me |
+| te | to you (informal) |
+| **le** | to him / to her / to you (formal) |
+| nos | to us |
+| os | to you all (Spain) |
+| **les** | to them / to you all |
+
+## Placement — same rule as lo/la/los/las
+
+Before the conjugated verb, or after an infinitive:
+
+- *Mi madre **me** escribe.* — My mother writes to me.
+- *Quiero **escribirle**.* — I want to write to her.
+
+## The le/les clarity trick
+
+*Le* is ambiguous (him? her? you?). Spanish keeps the noun too:
+
+- *Le leo un libro **a mi hijo**.* — I read a book to my son.
+
+This doubling is normal, not redundant.`,
+    examples: [
+      { es: "Mi madre me escribe.", en: "My mother writes to me." },
+      { es: "Le leo un libro a mi hijo.", en: "I read a book to my son." },
+      { es: "Les hablo español.", en: "I speak Spanish to them." },
+    ],
+    introducesVocab: ["me", "te", "le", "les", "nos"],
+  },
+
+  "gustar-verbs": {
+    body: `# Gustar: to be pleasing
+
+## The flip
+
+*Gustar* doesn't mean "to like" — it means **to be pleasing to**. The thing liked is the subject; the liker is an indirect object:
+
+- *Me gusta el café.* — Coffee pleases me. (I like coffee.)
+- *No **le** gusta trabajar.* — She doesn't like working.
+
+## The number trap
+
+**gusta** with one thing (or any infinitive), **gustan** with several:
+
+- *Me gusta el café.* — one thing
+- *Me **gustan** los gatos.* — several cats
+- *Me gusta comer.* — infinitives are always singular
+
+## Stronger: encantar
+
+*Me encanta la comida española.* — I love Spanish food. Same construction, bigger feeling.
+
+## The family grows
+
+Same pattern, different meaning — these arrive as you need them:
+
+- **doler** (to hurt): *Me duele la cabeza.* (also explains the body-part *la* from the possessives node)
+- apetecer (to feel like), importar (to matter), interesar (to interest)
+
+With people, use **a + person** for clarity: *A mi hijo le encantan los pasteles.*`,
+    examples: [
+      { es: "Me gusta el café.", en: "I like coffee." },
+      { es: "Me gustan los gatos.", en: "I like cats." },
+      { es: "No me gusta trabajar mañana.", en: "I don't like working tomorrow." },
+    ],
+    introducesVocab: ["gustar", "encantar", "doler", "la cabeza"],
+  },
+
+  "estar-progressive": {
+    body: `# Estar + -ando/-iendo: right now
+
+## The formula
+
+**estar (conjugated) + gerund** — for actions happening at this moment:
+
+- *Estoy trabajando ahora.* — I'm working right now.
+- *¿Qué estás haciendo? —Estoy leyendo.* — What are you doing? I'm reading.
+
+## Building the gerund
+
+- **-ar → -ando**: hablar → hablando, trabajar → trabajando
+- **-er / -ir → -iendo**: comer → comiendo, escribir → escribiendo
+
+Stem-changers keep their boot: dormir → **d**urmiendo (o→ue survives), pedir → pidiendo. *Leer* goes to **leyendo** (yinsert — i between vowels won't stand).
+
+## Hago vs estoy haciendo
+
+- *Hago gimnasia todas las mañanas.* — habitual, the present tense
+- *Estoy haciendo un rompecabezas.* — in progress right now
+
+Don't use the progressive with state verbs — *tener, querer, saber, conocer* just use the plain present: *Tengo un perro*, never ~estoy teniendo.`,
+    examples: [
+      { es: "Estoy trabajando ahora.", en: "I'm working right now." },
+      { es: "El perro está durmiendo.", en: "The dog is sleeping." },
+      { es: "Estamos comiendo en el restaurante.", en: "We're eating at the restaurant." },
+    ],
+    introducesVocab: ["ahora", "estar"],
+  },
 };

@@ -261,4 +261,32 @@ export const sentences: Sentence[] = [
   { text: "Nuestro coche es azul y su coche es negro.", translation: "Our car is blue and his car is black.", requiresVocab: ["nuestro", "su", "el coche", "azul", "negro"], requiresConcepts: ["possessives"] },
   { text: "El libro es mío y el lápiz es tuyo.", translation: "The book is mine and the pencil is yours.", requiresVocab: ["mío", "el libro", "el lápiz"], requiresConcepts: ["possessives"] },
   { text: "Mi hermana estudia en su escuela.", translation: "My sister studies at her school.", requiresVocab: ["mi", "la hermana", "estudiar", "su", "la escuela"], requiresConcepts: ["possessives"] },
+
+  // direct-object-pronouns
+  { text: "¿El libro? Lo leo en la noche.", translation: "The book? I read it at night.", requiresVocab: ["el libro", "lo", "leer", "la noche"], requiresConcepts: ["direct-object-pronouns"] },
+  { text: "No lo sé.", translation: "I don't know.", requiresVocab: ["lo", "saber", "no"], requiresConcepts: ["direct-object-pronouns"] },
+  { text: "Quiero comerlo hoy.", translation: "I want to eat it today.", requiresVocab: ["querer", "comer", "lo", "hoy"], requiresConcepts: ["direct-object-pronouns"] },
+  { text: "¿Los gatos? Los veo en la mesa.", translation: "The cats? I see them on the table.", requiresVocab: ["el gato", "los", "ver", "la mesa"], requiresConcepts: ["direct-object-pronouns"] },
+  { text: "La leche está fría y no la bebo.", translation: "The milk is cold and I don't drink it.", requiresVocab: ["la leche", "la", "beber", "frío"], requiresConcepts: ["direct-object-pronouns", "estar-vs-ser"] },
+
+  // indirect-object-pronouns
+  { text: "Mi madre me escribe.", translation: "My mother writes to me.", requiresVocab: ["la madre", "me", "escribir"], requiresConcepts: ["indirect-object-pronouns"] },
+  { text: "Te escribo en español.", translation: "I'm writing to you in Spanish.", requiresVocab: ["te", "escribir"], requiresConcepts: ["indirect-object-pronouns"] },
+  { text: "Le leo un libro a mi hijo.", translation: "I read a book to my son.", requiresVocab: ["le", "leer", "el libro", "el hijo"], requiresConcepts: ["indirect-object-pronouns", "core-prepositions"] },
+  { text: "Les hablo español.", translation: "I speak Spanish to them.", requiresVocab: ["les", "hablar"], requiresConcepts: ["indirect-object-pronouns"] },
+  { text: "Mi padre nos escribe.", translation: "My father writes to us.", requiresVocab: ["el padre", "nos", "escribir"], requiresConcepts: ["indirect-object-pronouns"] },
+
+  // gustar-verbs
+  { text: "Me gusta el café.", translation: "I like coffee.", requiresVocab: ["gustar", "el café"], requiresConcepts: ["gustar-verbs"] },
+  { text: "Me gustan los gatos.", translation: "I like cats.", requiresVocab: ["gustar", "el gato"], requiresConcepts: ["gustar-verbs"] },
+  { text: "No me gusta trabajar mañana.", translation: "I don't like working tomorrow.", requiresVocab: ["gustar", "trabajar", "mañana", "no"], requiresConcepts: ["gustar-verbs"] },
+  { text: "Me encanta la comida española.", translation: "I love Spanish food.", requiresVocab: ["encantar", "la comida"], requiresConcepts: ["gustar-verbs"] },
+  { text: "Me duele la cabeza.", translation: "My head hurts.", requiresVocab: ["doler", "la cabeza"], requiresConcepts: ["gustar-verbs"] },
+
+  // estar-progressive
+  { text: "Estoy trabajando ahora.", translation: "I'm working right now.", requiresVocab: ["estar", "trabajar", "ahora"], requiresConcepts: ["estar-progressive"] },
+  { text: "El perro está durmiendo.", translation: "The dog is sleeping.", requiresVocab: ["estar", "el perro", "dormir"], requiresConcepts: ["estar-progressive"] },
+  { text: "Estamos comiendo en el restaurante.", translation: "We're eating at the restaurant.", requiresVocab: ["estar", "comer", "el restaurante"], requiresConcepts: ["estar-progressive"] },
+  { text: "Estoy leyendo una novela.", translation: "I'm reading a novel.", requiresVocab: ["estar", "leer", "la novela"], requiresConcepts: ["estar-progressive"] },
+  { text: "Mi madre está escribiendo a mi padre.", translation: "My mother is writing to my father.", requiresVocab: ["estar", "la madre", "escribir", "el padre"], requiresConcepts: ["estar-progressive", "core-prepositions"] },
 ];

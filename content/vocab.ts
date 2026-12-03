@@ -211,4 +211,27 @@ export const vocab: Vocab[] = [
   { term: "su", translation: "his / her / their / your (formal)", partOfSpeech: "determiner", exampleSentence: "Su escuela está en la ciudad.", tags: ["possessives", "core"] },
   { term: "nuestro", translation: "our", partOfSpeech: "determiner", exampleSentence: "Nuestro coche es azul.", tags: ["possessives"] },
   { term: "mío", translation: "mine", partOfSpeech: "pronoun", exampleSentence: "El coche es mío.", tags: ["possessives"] },
+
+  // direct-object-pronouns
+  { term: "lo", translation: "him / it (m.)", partOfSpeech: "pronoun", exampleSentence: "¿El libro? Lo leo en la noche.", tags: ["pronouns", "core"] },
+  { term: "la", translation: "her / it (f.)", partOfSpeech: "pronoun", exampleSentence: "La leche está fría y no la bebo.", tags: ["pronouns", "core"] },
+  { term: "los", translation: "them (m. / mixed)", partOfSpeech: "pronoun", exampleSentence: "¿Los gatos? Los veo en la mesa.", tags: ["pronouns", "core"] },
+  { term: "las", translation: "them (f.)", partOfSpeech: "pronoun", exampleSentence: "¿Las flores? Las veo.", tags: ["pronouns", "core"] },
+
+  // indirect-object-pronouns
+  { term: "me", translation: "me / to me", partOfSpeech: "pronoun", exampleSentence: "Mi madre me escribe.", tags: ["pronouns", "core"] },
+  { term: "te", translation: "you / to you", partOfSpeech: "pronoun", exampleSentence: "Te escribo en español.", tags: ["pronouns", "core"] },
+  { term: "le", translation: "to him / to her / to you (formal)", partOfSpeech: "pronoun", exampleSentence: "Le leo un libro a mi hijo.", tags: ["pronouns", "core"] },
+  { term: "les", translation: "to them / to you all", partOfSpeech: "pronoun", exampleSentence: "Les hablo español.", tags: ["pronouns", "core"] },
+  { term: "nos", translation: "to us", partOfSpeech: "pronoun", exampleSentence: "Mi padre nos escribe.", tags: ["pronouns", "core"] },
+
+  // gustar-verbs
+  { term: "gustar", translation: "to be pleasing (to like)", partOfSpeech: "verb", exampleSentence: "Me gusta el café.", tags: ["verbs", "power"] },
+  { term: "encantar", translation: "to love / to delight", partOfSpeech: "verb", exampleSentence: "Me encanta la comida española.", tags: ["verbs"] },
+  { term: "doler", translation: "to hurt", partOfSpeech: "verb", exampleSentence: "Me duele la cabeza.", tags: ["verbs", "body"] },
+  { term: "la cabeza", translation: "the head", partOfSpeech: "noun", exampleSentence: "Me duele la cabeza.", tags: ["body"] },
+
+  // estar-progressive
+  { term: "ahora", translation: "right now / now", partOfSpeech: "adverb", exampleSentence: "Estoy trabajando ahora.", tags: ["time", "core"] },
+  { term: "estar", translation: "to be (state / location)", partOfSpeech: "verb", exampleSentence: "Estoy en casa.", tags: ["verbs", "power"] },
 ];

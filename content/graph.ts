@@ -183,6 +183,34 @@ export const concepts = [
     kind: "grammar",
     sortKey: 97,
   },
+  {
+    id: "direct-object-pronouns",
+    title: "Direct Object Pronouns: lo, la, los, las",
+    summary: "The thing the verb acts on, replaced by a pronoun that copies the thing — before the verb.",
+    kind: "grammar",
+    sortKey: 260,
+  },
+  {
+    id: "indirect-object-pronouns",
+    title: "Indirect Object Pronouns: me, te, le",
+    summary: "To whom / for whom — no gender, le/les clarity with a + person.",
+    kind: "grammar",
+    sortKey: 261,
+  },
+  {
+    id: "gustar-verbs",
+    title: "Gustar: to be pleasing",
+    summary: "The liker is an indirect object and the liked thing is the subject — me gusta / me gustan.",
+    kind: "conjugation",
+    sortKey: 262,
+  },
+  {
+    id: "estar-progressive",
+    title: "Estar + -ando/-iendo: right now",
+    summary: "The present progressive — in-progress actions, gerund formation, and hago vs estoy haciendo.",
+    kind: "conjugation",
+    sortKey: 263,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -215,4 +243,10 @@ export const edges: Edge[] = [
   { from: "adjectives-agreement", to: "comparative-adjectives" },
   { from: "comparative-adjectives", to: "superlative-adjectives" },
   { from: "superlative-adjectives", to: "possessives" },
+  // Pronoun chain + gustar family
+  { from: "articles-agreement", to: "direct-object-pronouns" },
+  { from: "regular-present", to: "direct-object-pronouns" },
+  { from: "direct-object-pronouns", to: "indirect-object-pronouns" },
+  { from: "indirect-object-pronouns", to: "gustar-verbs" },
+  { from: "gustar-verbs", to: "estar-progressive" },
 ];
