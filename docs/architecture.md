@@ -43,10 +43,10 @@ D1 database
 
 ## Auth model
 
-1. Cloudflare Access is configured for `spanish.05152024.xyz/*` with a policy allowing only your email (and optionally a service token for CLI/scripts).
-2. Access injects `Cf-Access-Jwt-Assertion` on every request.
-3. The Hono middleware verifies the JWT against the team domain (`<team>.cloudflareaccess.com`) and audience (AUD tag), and exposes `user.email` / `user.id` to handlers.
-4. If validation fails → 401. There is no fallback auth path, no dev bypass in production. Local dev uses a signed test identity (see `docs/development.md`).
+1. Cloudflare Access is configured for `spanish.05152024.xyz/*` with a policy allowing only your email.
+2. The Worker runtime verifies the Access JWT **natively** before the handler runs and exposes it via `ctx.access` (`ExecutionContext.access`): the audience tag and `getIdentity()` (email, groups, etc.). No manual JWT/JWKS parsing in our code.
+3. The Hono `requireAccess` middleware (`src/server/middleware/access.ts`) fails closed when `ctx.access` is absent, checks the audience against `ACCESS_AUD` (a Worker var), and exposes `user.email` to handlers.
+4. No fallback auth path exists. Local dev uses the `access.dev` simulation block in `wrangler.jsonc` (a fixed dev identity, never deployed).
 
 ## Data model (D1)
 
@@ -158,7 +158,7 @@ spanish-star-path/
 
 ## Deployment
 
-- `wrangler deploy` (or `npm run deploy` → vite build + deploy) pushes the Worker with static assets.
+- `wrangler deploy` (via `npm run deploy`) pushes the Worker with static assets.
 - D1 migrations: `wrangler d1 migrations apply spanish-db --remote`.
-- One-time setup: create D1 database, bind it in `wrangler.jsonc`, add the Access application + policy for `spanish.05152024.xyz`, set `ACCESS_TEAM_DOMAIN` and `ACCESS_AUD` as Worker secrets/vars.
-- Zero Trust means the app itself is only reachable by you; custom headers/CSP are still recommended as standard hygiene.
+- Config: D1 binding + `ACCESS_AUD` var + custom-domain route (`spanish.05152024.xyz`) live in `wrangler.jsonc`; `workers_dev: false` disables the workers.dev bypass so Access is the only door.
+- Zero Trust means the app itself is only reachable by you; standard header/CSP hygiene still recommended.

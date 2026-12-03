@@ -29,10 +29,7 @@ npm run db:migrate:remote    # apply to production D1
 
 ## Local auth
 
-Cloudflare Access doesn't exist in local dev. `src/server/middleware/auth.ts`:
-
-- **Production:** verify `Cf-Access-Jwt-Assertion` (JWKS from team domain, AUD from env). Fail closed.
-- **Dev only:** if `NODE_ENV !== "production"` (or a `DEV_AUTH=1` env on local wrangler), accept a fixed mock identity `{ id: "local-user", email: "dev@local" }`. There must be **no code path** where dev auth can run in the deployed Worker — guard by `env.DEV_AUTH` which is never set remotely.
+Cloudflare Access doesn't exist in local dev. `wrangler.jsonc` has an `access.dev` block that simulates an authenticated identity (`dev@local`) so the `requireAccess` middleware passes locally. That block only affects local wrangler/vite dev sessions and is never deployed. In production the middleware fails closed when `ctx.access` is absent or the audience tag doesn't match `ACCESS_AUD`.
 
 ## Project conventions
 
