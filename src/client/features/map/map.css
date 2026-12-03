@@ -33,6 +33,31 @@
   font-size: 1.4rem;
 }
 
+.nav {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.92rem;
+}
+
+.nav a {
+  color: #6b7385;
+  text-decoration: none;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.nav a.active {
+  color: #ffd75e;
+  border-color: #2c3547;
+  background: #131826;
+}
+
+.suggested-item--review .dot {
+  background: #ffa657;
+}
+
 .subtitle {
   color: #6b7385;
   font-size: 0.85rem;
@@ -88,4 +113,36 @@
 .hint {
   color: #6b7385;
   font-size: 0.85rem;
+}
+
+/* ---- mobile ---- */
+@media (max-width: 700px) {
+  .app {
+    margin: 0.75rem auto;
+    padding: 0 0.6rem;
+  }
+
+  .star-map {
+    height: 68vh;
+    min-height: 420px;
+    border-radius: 10px;
+  }
+
+  .topbar {
+    flex-wrap: wrap;
+    gap: 0.3rem;
+  }
+
+  .topbar h1 {
+    font-size: 1.15rem;
+  }
+
+  .suggested-item {
+    padding: 0.8rem 0.85rem; /* comfortable touch targets */
+    font-size: 1rem;
+  }
+
+  .suggested-item .state {
+    font-size: 0.85rem;
+  }
 }

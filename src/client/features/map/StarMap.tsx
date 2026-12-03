@@ -2,11 +2,15 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { GraphEdge, GraphNode, GraphPayload } from "../../../shared/graph";
 import {
   fitView,
+  focusView,
   layoutGraph,
   NODE_H,
   NODE_W,
+  VB_H,
+  VB_W,
   type NodePosition,
   type View,
+  type ViewBox,
 } from "./layout";
 
 const MIN_ZOOM = 0.5;
@@ -52,22 +56,78 @@ export function StarMap({
   );
 
   const svgRef = useRef<SVGSVGElement | null>(null);
-  const [view, setView] = useState<View & { fitted: boolean }>(() => ({
-    ...fitView(positions),
-    fitted: true,
-  }));
+  const [viewBox, setViewBox] = useState<ViewBox>({ w: VB_W, h: VB_H });
 
-  // Refit when the graph shape changes (new content syncs).
+  // Keep 1 viewBox unit == 1 screen pixel so zoom is device-independent.
   useEffect(() => {
-    setView((v) =>
-      v.fitted ? { ...fitView(positions), fitted: true } : v,
-    );
-  }, [positions]);
+    const el = svgRef.current;
+    if (!el) return;
+    const update = () => {
+      const rect = el.getBoundingClientRect();
+      if (rect.width > 0 && rect.height > 0) {
+        setViewBox((prev) =>
+          Math.abs(prev.w - rect.width) > 1 || Math.abs(prev.h - rect.height) > 1
+            ? { w: rect.width, h: rect.height }
+            : prev,
+        );
+      }
+    };
+    update();
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
 
+  const [view, setView] = useState<View & { fitted: boolean; mode?: "fit" | "focus" }>(() => {
+    const isMobile = window.innerWidth < 700;
+    const vb = { w: window.innerWidth - 16, h: window.innerHeight * 0.68 };
+    return isMobile
+      ? { ...focusView(positions, graph.nodes, vb), fitted: true, mode: "focus" }
+      : { ...fitView(positions, { w: VB_W, h: VB_H }), fitted: true, mode: "fit" };
+  });
+
+  // Refit when the graph shape or canvas size changes — same mode
+  // (fit on desktop, focus on mobile) that the view started with.
+  useEffect(() => {
+    setView((v) => {
+      if (!v.fitted) return v;
+      return v.mode === "focus"
+        ? { ...focusView(positions, graph.nodes, viewBox), fitted: true, mode: "focus" }
+        : { ...fitView(positions, viewBox), fitted: true, mode: "fit" };
+    });
+  }, [positions, graph.nodes, viewBox]);
+
+  // Multi-touch state: track active pointers; two = pinch zoom.
+  const pointers = useRef(new Map<number, { x: number; y: number }>());
+  const pinch = useRef<{
+    dist: number;
+    zoom: number;
+    midX: number;
+    midY: number;
+    panX: number;
+    panY: number;
+  } | null>(null);
   const drag = useRef<{ startX: number; startY: number; panX: number; panY: number; moved: boolean } | null>(null);
 
   const onPointerDown = useCallback((e: React.PointerEvent<SVGSVGElement>) => {
     (e.target as Element).setPointerCapture?.(e.pointerId);
+    pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+    if (pointers.current.size === 2) {
+      // Second finger down: switch from drag to pinch.
+      drag.current = null;
+      const [a, b] = [...pointers.current.values()];
+      pinch.current = {
+        dist: Math.hypot(a.x - b.x, a.y - b.y),
+        zoom: view.zoom,
+        midX: (a.x + b.x) / 2,
+        midY: (a.y + b.y) / 2,
+        panX: view.x,
+        panY: view.y,
+      };
+      return;
+    }
+
     drag.current = {
       startX: e.clientX,
       startY: e.clientY,
@@ -75,9 +135,34 @@ export function StarMap({
       panY: view.y,
       moved: false,
     };
-  }, [view.x, view.y]);
+  }, [view.x, view.y, view.zoom]);
 
   const onPointerMove = useCallback((e: React.PointerEvent<SVGSVGElement>) => {
+    if (!pointers.current.has(e.pointerId)) return;
+    pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+    const p = pinch.current;
+    if (p && pointers.current.size >= 2) {
+      const [a, b] = [...pointers.current.values()];
+      const dist = Math.hypot(a.x - b.x, a.y - b.y);
+      const factor = dist / Math.max(p.dist, 1);
+      const rect = svgRef.current?.getBoundingClientRect();
+      if (!rect) return;
+      const midX = (a.x + b.x) / 2 - rect.left - rect.width / 2;
+      const midY = (a.y + b.y) / 2 - rect.top - rect.height / 2;
+      setView(() => {
+        const zoom = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, p.zoom * factor));
+        const s = zoom / p.zoom;
+        return {
+          zoom,
+          x: midX - (midX - p.panX) * s,
+          y: midY - (midY - p.panY) * s,
+          fitted: false,
+        };
+      });
+      return;
+    }
+
     const d = drag.current;
     if (!d) return;
     const dx = e.clientX - d.startX;
@@ -86,8 +171,10 @@ export function StarMap({
     setView((v) => ({ ...v, x: d.panX + dx, y: d.panY + dy, fitted: false }));
   }, []);
 
-  const onPointerUp = useCallback(() => {
-    drag.current = null;
+  const onPointerUp = useCallback((e: React.PointerEvent<SVGSVGElement>) => {
+    pointers.current.delete(e.pointerId);
+    if (pointers.current.size < 2) pinch.current = null;
+    if (pointers.current.size === 0) drag.current = null;
   }, []);
 
   const onWheel = useCallback((e: React.WheelEvent<SVGSVGElement>) => {
@@ -115,10 +202,11 @@ export function StarMap({
     <svg
       ref={svgRef}
       className="star-map"
-      viewBox="-480 -270 960 540"
+      viewBox={`${-viewBox.w / 2} ${-viewBox.h / 2} ${viewBox.w} ${viewBox.h}`}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
       onPointerUp={onPointerUp}
+      onPointerCancel={onPointerUp}
       onPointerLeave={onPointerUp}
       onWheel={onWheel}
       role="application"
@@ -130,7 +218,13 @@ export function StarMap({
           <stop offset="100%" stopColor="#0b0e14" />
         </radialGradient>
       </defs>
-      <rect x={-480} y={-270} width={960} height={540} fill="url(#starfield)" />
+      <rect
+        x={-viewBox.w / 2}
+        y={-viewBox.h / 2}
+        width={viewBox.w}
+        height={viewBox.h}
+        fill="url(#starfield)"
+      />
       <g transform={`translate(${view.x} ${view.y}) scale(${view.zoom})`}>
         {edgesInView.map((e) => {
           const a = positions.get(e.from);

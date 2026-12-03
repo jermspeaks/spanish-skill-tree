@@ -2,6 +2,7 @@ import { Hono } from "hono";
 import { z } from "zod";
 import type { AppEnv } from "../middleware/access";
 import type { GraphNodeStatus, LessonPayload } from "../../shared/graph";
+import { newCard } from "../fsrs";
 
 export const lessonRoutes = new Hono<AppEnv>();
 
@@ -92,6 +93,32 @@ lessonRoutes.get("/api/lesson/:id", async (c) => {
          ON CONFLICT(concept_id) DO NOTHING`,
       )
       .bind(id)
+      .run();
+  }
+
+  // Seed fresh FSRS cards for this lesson's vocabulary (first open only).
+  if (vocab.length > 0) {
+    const terms = vocab.map((v) => v.term);
+    const placeholders = terms.map(() => "?").join(", ");
+    const card = newCard();
+    await db
+      .prepare(
+        `INSERT INTO vocab_card_state (vocab_id, due, stability, difficulty, elapsed_days, scheduled_days, reps, lapses, state, last_review, uses_count, learning_steps)
+         SELECT id, ?, ?, ?, ?, ?, ?, ?, ?, NULL, 0, ? FROM vocabulary WHERE term IN (${placeholders})
+         ON CONFLICT(vocab_id) DO NOTHING`,
+      )
+      .bind(
+        card.due.getTime(),
+        card.stability,
+        card.difficulty,
+        card.elapsed_days,
+        card.scheduled_days,
+        card.reps,
+        card.lapses,
+        card.state,
+        card.learning_steps,
+        ...terms,
+      )
       .run();
   }
 

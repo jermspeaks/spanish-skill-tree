@@ -4,14 +4,20 @@ import { useEffect, useState } from "react";
  * Minimal hash router: "#/" for the map, "#/lesson/<id>" for a lesson page.
  * Keeps URLs bookmarkable without a routing dependency.
  */
-export type Route = { name: "map" } | { name: "lesson"; id: string };
-
 export function parseHash(hash: string): Route {
   const h = hash.replace(/^#\/?/, "");
   const match = /^lesson\/([a-z0-9-]+)$/.exec(h);
   if (match) return { name: "lesson", id: match[1] };
+  if (h === "dictionary") return { name: "dictionary" };
+  if (h === "review") return { name: "review" };
   return { name: "map" };
 }
+
+export type Route =
+  | { name: "map" }
+  | { name: "lesson"; id: string }
+  | { name: "dictionary" }
+  | { name: "review" };
 
 export function useRoute(): Route {
   const [route, setRoute] = useState<Route>(() => parseHash(window.location.hash));

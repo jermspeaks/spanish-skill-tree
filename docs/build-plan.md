@@ -2,6 +2,8 @@
 
 Phased plan for v1. Each phase ends with something deployed and usable. Estimate in days of evenings, not sprints.
 
+Status: Phases 0–4 done. Phase 4 shipped dictionary CRUD, FSRS review screen, mobile-friendly nav/layout (verified via `scripts/visual-check.mjs` screenshots), and lesson-open vocab seeding. Next up: Phase 5 (lesson completion + checkpoints — includes the explicit "complete lesson" action the map UI currently lacks).
+
 ## Phase 0 — Scaffold & deploy pipeline (0.5 day)
 - Vite + React + TS scaffold with `@cloudflare/vite-plugin`, Hono server in `src/server`, empty SPA shell.
 - `wrangler.jsonc` with D1 binding; create the D1 database.

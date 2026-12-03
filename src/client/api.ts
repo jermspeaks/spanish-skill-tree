@@ -1,13 +1,30 @@
 import type { GraphPayload, LessonPayload } from "../shared/graph";
+import type { VocabEntry } from "../shared/vocab";
 
-async function get<T>(path: string): Promise<T> {
-  const r = await fetch(path);
+async function request<T>(method: string, path: string, body?: unknown): Promise<T> {
+  const r = await fetch(path, {
+    method,
+    headers: body ? { "Content-Type": "application/json" } : undefined,
+    body: body ? JSON.stringify(body) : undefined,
+  });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return (await r.json()) as T;
 }
 
 export const api = {
-  graph: () => get<GraphPayload>("/api/graph"),
-  lesson: (id: string) => get<LessonPayload>(`/api/lesson/${id}`),
-  me: () => get<{ email: string }>("/api/me"),
+  graph: () => request<GraphPayload>("GET", "/api/graph"),
+  lesson: (id: string) => request<LessonPayload>("GET", `/api/lesson/${id}`),
+  me: () => request<{ email: string }>("GET", "/api/me"),
+  vocabulary: () => request<{ entries: VocabEntry[] }>("GET", "/api/vocabulary"),
+  reviewQueue: (limit = 20) =>
+    request<{ entries: VocabEntry[]; ts: number }>("GET", `/api/review/queue?limit=${limit}`),
+  addWord: (body: {
+    term: string;
+    translation: string;
+    partOfSpeech?: string;
+    exampleSentence?: string;
+    tags?: string[];
+  }) => request<{ id: number }>("POST", "/api/vocabulary", body),
+  grade: (vocabId: number, grade: 1 | 2 | 3 | 4) =>
+    request<{ card: unknown }>("POST", `/api/vocabulary/${vocabId}/review`, { grade }),
 };

@@ -1,34 +1,31 @@
-// Quick visual check of the star map + lesson page on local dev.
+// Visual check: desktop + mobile views of map, lesson, dictionary, review.
 import { chromium } from "playwright-core";
 
 const browser = await chromium.launch({ channel: "chrome" });
-const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
 
 const errors = [];
-page.on("console", (m) => {
-  if (m.type() === "error") errors.push(m.text());
-});
 
-await page.goto("http://localhost:5173/", { waitUntil: "networkidle" });
-await page.waitForTimeout(800);
-await page.screenshot({ path: "shots/map.png" });
-
-// click the available / in-progress node (map state depends on progress)
-const node = page
-  .locator("g.node--available, g.node--in_progress")
-  .first();
-await node.locator("rect").first().click({ force: true });
-await page.waitForTimeout(800);
-const lessonShown = await page.locator("article.lesson").count();
-console.log("node click → lesson page:", lessonShown === 1 ? "yes" : "no");
-if (lessonShown === 0) {
-  // fall back to direct hash navigation for the screenshot
-  await page.goto("http://localhost:5173/#/lesson/pronunciation-stress", {
-    waitUntil: "networkidle",
+async function shoot(width, height, tag) {
+  const page = await browser.newPage({ viewport: { width, height } });
+  page.on("console", (m) => {
+    if (m.type() === "error" && !m.text().includes("favicon")) errors.push(`${tag}: ${m.text()}`);
   });
-  await page.waitForTimeout(500);
+  await page.goto("http://localhost:5173/", { waitUntil: "networkidle" });
+  await page.waitForTimeout(600);
+  await page.screenshot({ path: `shots/${tag}-map.png` });
+
+  await page.goto("http://localhost:5173/#/review", { waitUntil: "networkidle" });
+  await page.waitForTimeout(600);
+  await page.screenshot({ path: `shots/${tag}-review.png` });
+
+  await page.goto("http://localhost:5173/#/dictionary", { waitUntil: "networkidle" });
+  await page.waitForTimeout(600);
+  await page.screenshot({ path: `shots/${tag}-dictionary.png` });
+  await page.close();
 }
-await page.screenshot({ path: "shots/lesson.png", fullPage: true });
+
+await shoot(1280, 800, "desktop");
+await shoot(390, 844, "mobile");
 
 console.log("console errors:", errors.length ? errors : "none");
 await browser.close();

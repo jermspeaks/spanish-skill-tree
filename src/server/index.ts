@@ -2,6 +2,7 @@ import { Hono } from "hono";
 import { requireAccess, type AppEnv } from "./middleware/access";
 import { graphRoutes } from "./routes/graph";
 import { lessonRoutes } from "./routes/lesson";
+import { vocabRoutes } from "./routes/vocab";
 
 const app = new Hono<AppEnv>();
 
@@ -9,6 +10,7 @@ app.use("/api/*", requireAccess);
 
 app.route("/", graphRoutes);
 app.route("/", lessonRoutes);
+app.route("/", vocabRoutes);
 
 app.get("/api/health", (c) => {
   return c.json({ ok: true, service: "spanish-star-path", ts: Date.now() });

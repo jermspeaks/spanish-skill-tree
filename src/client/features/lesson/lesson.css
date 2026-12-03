@@ -128,3 +128,36 @@
 .vocab .example {
   color: #9aa2b5;
 }
+
+/* ---- mobile: keep tables usable, let them scroll horizontally ---- */
+@media (max-width: 700px) {
+  .lesson {
+    overflow-x: hidden;
+  }
+
+  .lesson-body table,
+  .vocab table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    max-width: 100%;
+  }
+
+  .lesson-body {
+    font-size: 1rem;
+  }
+
+  .vocab th,
+  .vocab td,
+  .lesson-body th,
+  .lesson-body td {
+    padding: 0.45rem 0.55rem;
+    white-space: nowrap;
+  }
+
+  .vocab td:last-child,
+  .lesson-body td:last-child {
+    white-space: normal;
+    min-width: 10rem;
+  }
+}

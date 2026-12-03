@@ -2,6 +2,22 @@
 
 Backlog of things to explore after v1. Not commitments. Roughly ordered by expected value.
 
+## Proficiency practice ideas (how to move a word to "owned")
+
+The dictionary's `uses_count` should rise only through varied *production*, not recognition. Ideas to rotate as exercise types:
+
+1. **Directional flashcards** — ES→EN (recall meaning) vs EN→ES (recall word); only EN→ES counts toward production.
+2. **Type the word in context** — show a sentence with the target word blanked; typing it (with correct accents) is the minimum production bar.
+3. **Conjugation drills** — given a verb + person + tense, type the form; feeds both the word and the owning concept's mastery.
+4. **Sentence building** — given 4–6 known words, compose a grammatical sentence; self-checked against reference or (later) LLM feedback.
+5. **Translation ladder** — EN→ES sentences that require one specific new word plus only known grammar; direct uses_count signal.
+6. **Cloze on your own writing** — occasionally re-ask sentences you wrote in the free-writing surface, with a word blanked (your past errors are the best source).
+7. **Word family probes** — for a verb you "own", ask for a related form (noun, another tense) to test generalization.
+8. **Listening-first variants** (later, with TTS) — hear the word, type it (dictation); hearing feeds recognition, typing feeds production.
+
+Proficiency tier proposal: *new → learned (review state) → used (produced correctly ≥1×) → owned (produced correctly ≥3× across ≥2 exercise types)*. "Owned" words stop appearing in easy queues but stay in periodic maintenance reviews.
+
+
 ## Learning & content
 
 - **Sentence mining.** Import sentences from real content you consume (shows, articles, podcasts); auto-extract unknown words as dictionary candidates; attach them to the graph via the concepts they exercise. Big compounding win.

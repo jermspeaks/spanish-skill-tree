@@ -1,0 +1,116 @@
+.review {
+  max-width: 34rem;
+}
+
+.review-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.review h1 {
+  color: #ffd75e;
+  margin: 0 0 1rem;
+}
+
+.review .count {
+  color: #6b7385;
+  font-size: 0.85rem;
+}
+
+.card {
+  background: #131826;
+  border: 1px solid #2c3547;
+  border-radius: 14px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card--revealed {
+  cursor: default;
+  border-color: #4c9aff;
+}
+
+.card-prompt {
+  color: #6b7385;
+  font-size: 0.85rem;
+  margin: 0 0 0.75rem;
+}
+
+.card-question {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.card-answer {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #ffd75e;
+  margin: 0.75rem 0 0;
+}
+
+.card-example {
+  color: #8b93a7;
+  font-size: 0.95rem;
+  margin: 0.5rem 0 0;
+}
+
+.card hr {
+  border: none;
+  border-top: 1px solid #232a38;
+  margin: 1rem 0 0;
+}
+
+.grades {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.grade {
+  appearance: none;
+  border: 1px solid #2c3547;
+  background: #131826;
+  color: #e6e6e6;
+  padding: 0.7rem 0;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.grade:active {
+  transform: scale(0.98);
+}
+
+.grade--again { color: #ff7b72; }
+.grade--hard { color: #ffa657; }
+.grade--good { color: #7ee787; }
+.grade--easy { color: #4c9aff; }
+
+.done {
+  color: #7ee787;
+}
+
+.review .back {
+  color: #6b7385;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 700px) {
+  .grades {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grade {
+    padding: 0.9rem 0; /* bigger touch targets */
+    font-size: 1.05rem;
+  }
+}

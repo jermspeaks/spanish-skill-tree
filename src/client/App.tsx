@@ -2,10 +2,15 @@ import { useEffect, useState } from "react";
 import { api } from "./api";
 import { StarMap } from "./features/map/StarMap";
 import { LessonPage } from "./features/lesson/LessonPage";
+import { ReviewScreen } from "./features/review/ReviewScreen";
+import { DictionaryPage } from "./features/dictionary/DictionaryPage";
+import { Nav } from "./features/nav/Nav";
 import { useRoute } from "./useRoute";
 import type { GraphPayload, LessonPayload } from "../shared/graph";
 import "./features/map/map.css";
 import "./features/lesson/lesson.css";
+import "./features/review/review.css";
+import "./features/dictionary/dictionary.css";
 
 const STATUS_LABEL: Record<string, string> = {
   available: "ready to learn",
@@ -16,6 +21,7 @@ export default function App() {
   const route = useRoute();
   const [graph, setGraph] = useState<GraphPayload | null>(null);
   const [lesson, setLesson] = useState<LessonPayload | null>(null);
+  const [dueCount, setDueCount] = useState<number | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
@@ -24,6 +30,15 @@ export default function App() {
       .then(setGraph)
       .catch((e) => setError((e as Error).message));
   }, []);
+
+  // Due count for the reviews badge; refresh when route changes (a session
+  // may have drained the queue).
+  useEffect(() => {
+    api
+      .reviewQueue(50)
+      .then((r) => setDueCount(r.entries.length))
+      .catch(() => setDueCount(null));
+  }, [route]);
 
   useEffect(() => {
     if (route.name !== "lesson") {
@@ -52,6 +67,7 @@ export default function App() {
   if (error) {
     return (
       <main className="app">
+        <Nav route={route} dueCount={dueCount} />
         <h1>Spanish Star Path</h1>
         <p className="error">{error}</p>
       </main>
@@ -61,11 +77,28 @@ export default function App() {
   if (route.name === "lesson") {
     return (
       <main className="app">
+        <Nav route={route} dueCount={dueCount} />
         {lesson ? (
           <LessonPage lesson={lesson} />
         ) : (
           <p className="loading">loading lesson…</p>
         )}
+      </main>
+    );
+  }
+
+  if (route.name === "review") {
+    return (
+      <main className="app">
+        <ReviewScreen />
+      </main>
+    );
+  }
+
+  if (route.name === "dictionary") {
+    return (
+      <main className="app">
+        <DictionaryPage />
       </main>
     );
   }
@@ -104,6 +137,13 @@ export default function App() {
             <span className="state">{STATUS_LABEL[n.status]}</span>
           </a>
         ))}
+        {dueCount !== null && dueCount > 0 && (
+          <a href="#/review" className="suggested-item suggested-item--review">
+            <span className="dot" />
+            <span className="title">{dueCount} cards due</span>
+            <span className="state">reviews</span>
+          </a>
+        )}
       </aside>
     </main>
   );

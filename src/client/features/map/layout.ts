@@ -7,22 +7,54 @@ export const NODE_H = 76;
 export const LEVEL_H = 170;
 export const COL_W = 210;
 
-/** StarMap's SVG viewBox (half-extents from 0,0). */
+/** StarMap viewBox fallback before the container is measured. */
 export const VB_W = 960;
 export const VB_H = 540;
+
+export type ViewBox = { w: number; h: number };
 
 export type View = { zoom: number; x: number; y: number };
 
 /** Compute the pan/zoom that fits the whole graph in the viewBox. */
-export function fitView(positions: Map<string, NodePosition>): View {
+export function fitView(
+  positions: Map<string, NodePosition>,
+  vb: ViewBox,
+): View {
   if (positions.size === 0) return { zoom: 1, x: 0, y: 0 };
   const b = graphBounds(positions);
   const w = b.maxX - b.minX + NODE_W + 120;
   const h = b.maxY - b.minY + NODE_H + 120;
-  const zoom = Math.max(0.4, Math.min(1, Math.min(VB_W / w, VB_H / h)));
+  const zoom = Math.max(
+    0.4,
+    Math.min(1, Math.min((vb.w - 24) / w, (vb.h - 24) / h)),
+  );
   const cx = (b.minX + b.maxX) / 2;
   const cy = (b.minY + b.maxY) / 2;
   return { zoom, x: -cx * zoom, y: -cy * zoom };
+}
+
+/**
+ * Mobile-first initial view: if fitting the whole graph would make node
+ * text unreadable, zoom to a readable level centered on the node the user
+ * should work on next (first available/in-progress by sort order).
+ * `vb` is in screen pixels (dynamic viewBox), so zoom 1 == natural size.
+ */
+export function focusView(
+  positions: Map<string, NodePosition>,
+  nodes: { id: string; sortKey: number; status: string }[],
+  vb: ViewBox,
+): View {
+  const fit = fitView(positions, vb);
+  if (fit.zoom >= 0.72) return fit;
+  const target = [...nodes]
+    .filter((n) => n.status === "available" || n.status === "in_progress")
+    .sort((a, b) => a.sortKey - b.sortKey)[0];
+  const p = target
+    ? positions.get(target.id)
+    : positions.values().next().value;
+  if (!p) return fit;
+  const zoom = Math.max(fit.zoom, 0.85);
+  return { zoom, x: -p.x * zoom, y: -p.y * zoom };
 }
 
 /**
