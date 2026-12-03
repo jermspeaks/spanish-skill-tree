@@ -420,4 +420,34 @@ export const sentences: Sentence[] = [
   { text: "Espero venir mañana.", translation: "I hope to come tomorrow.", requiresVocab: ["esperar", "venir", "mañana"], requiresConcepts: ["infinitive-vs-subjunctive"] },
   { text: "Espero que vengas mañana.", translation: "I hope you come tomorrow.", requiresVocab: ["esperar", "venir", "mañana"], requiresConcepts: ["infinitive-vs-subjunctive"] },
   { text: "Me encantaría que vinieras.", translation: "I would love it if you came.", requiresVocab: ["encantar", "venir"], requiresConcepts: ["infinitive-vs-subjunctive", "gustar-verbs"] },
+
+  // definite-article-uses
+  { text: "El lunes voy al cine.", translation: "On Monday I'm going to the cinema.", requiresVocab: ["el lunes", "ir", "el cine"], requiresConcepts: ["definite-article-uses"] },
+  { text: "Los domingos trabajo en casa.", translation: "On Sundays I work at home.", requiresVocab: ["el domingo", "trabajar", "en casa"], requiresConcepts: ["definite-article-uses"] },
+  { text: "Mi hermana toca el piano.", translation: "My sister plays the piano.", requiresVocab: ["la hermana", "tocar"], requiresConcepts: ["definite-article-uses"] },
+  { text: "El partido es a las nueve.", translation: "The match is at nine.", requiresVocab: ["nueve"], requiresConcepts: ["definite-article-uses"] },
+
+  // indefinite-determiners
+  { text: "Todos mis libros están en casa.", translation: "All my books are at home.", requiresVocab: ["todo", "el libro", "estar", "en casa"], requiresConcepts: ["indefinite-determiners"] },
+  { text: "Quiero otra sopa, por favor.", translation: "I want another soup, please.", requiresVocab: ["otro", "querer", "la sopa", "por favor"], requiresConcepts: ["indefinite-determiners"] },
+  { text: "Algún día viviré en California.", translation: "Someday I'll live in California.", requiresVocab: ["vivir"], requiresConcepts: ["indefinite-determiners"] },
+  { text: "Ningún gato duerme en la mesa.", translation: "Not a single cat sleeps on the table.", requiresVocab: ["el gato", "dormir", "la mesa"], requiresConcepts: ["indefinite-determiners"] },
+
+  // reflexive-pronouns
+  { text: "Me lavo el pelo.", translation: "I wash my hair.", requiresVocab: ["lavarse"], requiresConcepts: ["reflexive-pronouns"] },
+  { text: "Ricardo se afeita todas las mañanas.", translation: "Ricardo shaves every morning.", requiresVocab: ["afeitarse"], requiresConcepts: ["reflexive-pronouns"] },
+  { text: "Nos queremos mucho.", translation: "We love each other a lot.", requiresVocab: ["nos"], requiresConcepts: ["reflexive-pronouns"] },
+  { text: "Mi padre se afeita por la mañana.", translation: "My father shaves in the morning.", requiresVocab: ["el padre", "afeitarse", "mañana"], requiresConcepts: ["reflexive-pronouns"] },
+
+  // place-prepositions
+  { text: "El libro está encima de la mesa.", translation: "The book is on the table.", requiresVocab: ["el libro", "encima de", "la mesa"], requiresConcepts: ["place-prepositions"] },
+  { text: "El gato está debajo de la silla.", translation: "The cat is under the chair.", requiresVocab: ["el gato", "debajo de", "la silla"], requiresConcepts: ["place-prepositions"] },
+  { text: "Vivimos cerca de la escuela.", translation: "We live near the school.", requiresVocab: ["vivir", "cerca de", "la escuela"], requiresConcepts: ["place-prepositions"] },
+  { text: "El coche está lejos de la casa.", translation: "The car is far from the house.", requiresVocab: ["el coche", "lejos de", "la casa"], requiresConcepts: ["place-prepositions"] },
+
+  // por-vs-para
+  { text: "Este regalo es para mi madre.", translation: "This gift is for my mother.", requiresVocab: ["para", "la madre"], requiresConcepts: ["por-vs-para"] },
+  { text: "Llámame por teléfono esta noche.", translation: "Call me by phone tonight.", requiresVocab: ["llamar", "por", "esta noche"], requiresConcepts: ["por-vs-para"] },
+  { text: "Gracias por venir.", translation: "Thank you for coming.", requiresVocab: ["gracias", "por", "venir"], requiresConcepts: ["por-vs-para"] },
+  { text: "Salimos para California mañana.", translation: "We leave for California tomorrow.", requiresVocab: ["salir", "para", "mañana"], requiresConcepts: ["por-vs-para"] },
 ];

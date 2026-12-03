@@ -1716,4 +1716,153 @@ That table is the whole subjunctive system in miniature — everything else is v
     ],
     introducesVocab: [],
   },
+
+  "definite-article-uses": {
+    body: `# El and Los: the article's extra jobs
+
+## With titles — on, but not in person
+
+*El señor Alonso es mi jefe.* — but drop it when speaking to him: *Buenos días, señor Alonso.*
+
+## With time — three different patterns
+
+| pattern | use |
+|---|---|
+| **la/las** + hour | *El partido es a las nueve.* |
+| **el** + weekday | one specific day: *El lunes voy al cine.* |
+| **los** + weekday | every that-day: *Los domingos trabajo en casa.* |
+
+Dates too: *el doce de junio* (no article when just answering "what day is it?": *Lunes.*)
+
+## Instruments and subjects
+
+- You **play** *el* piano: *Mi hermana toca el piano.*
+- Subjects and languages as subjects keep it: *El chino es muy difícil* — but never after *hablar, estudiar, saber* (*hablo chino*).
+
+## Sports use a, not el
+
+*jugar **al** fútbol* — but *hacer gimnasia* takes nothing. Two verbs, two patterns.`,
+    examples: [
+      { es: "El lunes voy al cine.", en: "On Monday I'm going to the cinema." },
+      { es: "Los domingos trabajo en casa.", en: "On Sundays I work at home." },
+      { es: "Mi hermana toca el piano.", en: "My sister plays the piano." },
+    ],
+    introducesVocab: ["tocar"],
+  },
+
+  "indefinite-determiners": {
+    body: `# Todos, algún, otro: the group words
+
+## The four group sizes
+
+| word | meaning |
+|---|---|
+| **todo/toda/todos/todas** | the whole group: *Todos mis libros están en casa.* |
+| **algún/algunos** | part of the group: *algún día* (someday) |
+| **un, una** | one unspecified member |
+| **ningún/ninguna** | not a single one: *Ningún gato duerme en la mesa.* |
+
+Watch the shortened forms before a masculine singular noun: **algún** libro, **ningún** gato (from *alguno, ninguno*).
+
+## otro = another one (not "other")
+
+- *Quiero **otra** sopa, por favor.* — one more (same kind).
+- *Enséñeme **otros** libros.* — different books (this kind bores me).
+
+*Otro* never takes another article: **otro libro**, never ~un otro libro — English "another" already contains "an"; Spanish follows suit.`,
+    examples: [
+      { es: "Todos mis libros están en casa.", en: "All my books are at home." },
+      { es: "Quiero otra sopa, por favor.", en: "I want another soup, please." },
+      { es: "Algún día viviré en California.", en: "Someday I'll live in California." },
+    ],
+    introducesVocab: ["todo", "otro"],
+  },
+
+  "reflexive-pronouns": {
+    body: `# Reflexive Pronouns: the action comes back
+
+## me, te, se, nos, os, se
+
+The doer and the receiver are the same person — the pronoun marks it:
+
+- *Me ducho.* — I shower (myself). *Ricardo se afeita.* — Ricardo shaves (himself).
+
+The reflexive verbs you own (*levantarse, ducharse, acostarse, despertarse*) conjugate with exactly these pronouns in front: *me levanto, se ducha, nos acostamos*.
+
+## Body parts keep el/la — now it clicks
+
+The possessives node told you: body parts use **el/la**, not mi/tu — because the reflexive pronoun already says whose:
+
+- *Me lavo **el** pelo.* — I wash my hair (the hair, being washed by me).
+- *Se pone la chaqueta.* — he puts on his jacket.
+
+## nos/se can be each other
+
+*Nos **queremos** mucho.* — we love each other (not ourselves). Context — or *el uno al otro* — separates reciprocal from plain reflexive.`,
+    examples: [
+      { es: "Me lavo el pelo.", en: "I wash my hair." },
+      { es: "Ricardo se afeita todas las mañanas.", en: "Ricardo shaves every morning." },
+      { es: "Nos queremos mucho.", en: "We love each other a lot." },
+    ],
+    introducesVocab: ["lavarse", "afeitarse"],
+  },
+
+  "place-prepositions": {
+    body: `# Where Things Are: compound prepositions
+
+## The five position pairs
+
+| | |
+|---|---|
+| **encima de** | on top of: *El libro está encima de la mesa.* |
+| **debajo de** | under: *El gato está debajo de la silla.* |
+| **dentro de / fuera de** | inside / outside of |
+| **cerca de / lejos de** | near / far from: *Vivimos cerca de la escuela.* |
+| **al lado de / enfrente de** | next to / across from |
+
+## Two habits to build
+
+1. **de follows almost all of them** — they're phrases, not single words: *encima **de** la mesa, cerca **de** la escuela* (and *del* = de + el: *cerca **del** centro*).
+2. **estar** is the verb of choice — location is estar territory: *El coche está lejos de la casa.*
+
+These stack with the core prepositions you own (*en, a, de*) — *dentro de la caja en la cocina* is a fully legal sentence.`,
+    examples: [
+      { es: "El libro está encima de la mesa.", en: "The book is on the table." },
+      { es: "El gato está debajo de la silla.", en: "The cat is under the chair." },
+      { es: "Vivimos cerca de la escuela.", en: "We live near the school." },
+    ],
+    introducesVocab: ["encima de", "debajo de", "dentro de", "cerca de", "lejos de"],
+  },
+
+  "por-vs-para": {
+    body: `# Por vs Para: the classic fork
+
+## PARA — the target
+
+Destination, purpose, recipient, deadline, opinion:
+
+- *Salimos **para** California mañana.* — headed there
+- *Este regalo es **para** mi madre.* — intended recipient
+- *Llámame **para** las ocho.* — deadline
+- ***Para** mí, es imposible.* — in my opinion
+
+## POR — the route and the reason
+
+Cause, means, exchange, duration, approximate place:
+
+- *Gracias **por** el café.* — the reason for the thanks
+- *Llámame **por** teléfono.* — by means of
+- *Trabajo **por** la noche.* — a stretch of time
+- *Paga cinco euros **por** el libro.* — per / in exchange
+
+## The one-line compass
+
+**para = the arrow's tip** (where it lands, who it's for); **por = the arrow's path** (why it flew, how it traveled). When both feel possible, ask: am I describing the *point* or the *journey*?`,
+    examples: [
+      { es: "Este regalo es para mi madre.", en: "This gift is for my mother." },
+      { es: "Llámame por teléfono esta noche.", en: "Call me by phone tonight." },
+      { es: "Gracias por venir.", en: "Thank you for coming." },
+    ],
+    introducesVocab: ["por", "para", "llamar"],
+  },
 };

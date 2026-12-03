@@ -281,4 +281,27 @@ export const vocab: Vocab[] = [
 
   // conditionals-real
   { term: "si", translation: "if", partOfSpeech: "connector", exampleSentence: "Si trabajo, como en casa.", tags: ["core", "conditionals"] },
+
+  // definite-article-uses
+  { term: "tocar", translation: "to play / to touch", partOfSpeech: "verb", exampleSentence: "Mi hermana toca el piano.", tags: ["verbs"] },
+
+  // indefinite-determiners
+  { term: "todo", translation: "all / every", partOfSpeech: "determiner", exampleSentence: "Todos mis libros están en casa.", tags: ["core"] },
+  { term: "otro", translation: "another / other", partOfSpeech: "determiner", exampleSentence: "Quiero otra sopa, por favor.", tags: ["core"] },
+
+  // reflexive-pronouns
+  { term: "lavarse", translation: "to wash (oneself)", partOfSpeech: "verb", exampleSentence: "Me lavo el pelo.", tags: ["daily-routine"] },
+  { term: "afeitarse", translation: "to shave", partOfSpeech: "verb", exampleSentence: "Ricardo se afeita todas las mañanas.", tags: ["daily-routine"] },
+
+  // place-prepositions
+  { term: "encima de", translation: "on top of", partOfSpeech: "preposition", exampleSentence: "El libro está encima de la mesa.", tags: ["place"] },
+  { term: "debajo de", translation: "under", partOfSpeech: "preposition", exampleSentence: "El gato está debajo de la silla.", tags: ["place"] },
+  { term: "dentro de", translation: "inside", partOfSpeech: "preposition", exampleSentence: "El pan está dentro de la caja.", tags: ["place"] },
+  { term: "cerca de", translation: "near", partOfSpeech: "preposition", exampleSentence: "Vivimos cerca de la escuela.", tags: ["place", "core"] },
+  { term: "lejos de", translation: "far from", partOfSpeech: "preposition", exampleSentence: "El coche está lejos de la casa.", tags: ["place"] },
+
+  // por-vs-para
+  { term: "por", translation: "by / for (reason, route)", partOfSpeech: "preposition", exampleSentence: "Llámame por teléfono.", tags: ["core", "prepositions"] },
+  { term: "para", translation: "for (purpose, recipient)", partOfSpeech: "preposition", exampleSentence: "Este regalo es para mi madre.", tags: ["core", "prepositions"] },
+  { term: "llamar", translation: "to call", partOfSpeech: "verb", exampleSentence: "Llámame por teléfono esta noche.", tags: ["verbs"] },
 ];

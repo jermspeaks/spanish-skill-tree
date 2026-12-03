@@ -358,6 +358,41 @@ export const concepts = [
     kind: "grammar",
     sortKey: 289,
   },
+  {
+    id: "definite-article-uses",
+    title: "El and Los: the article's extra jobs",
+    summary: "Titles, hours, specific vs habitual weekdays, instruments, and subject languages.",
+    kind: "grammar",
+    sortKey: 290,
+  },
+  {
+    id: "indefinite-determiners",
+    title: "Todos, algún, otro: the group words",
+    summary: "Whole group, part of group, one more vs a different one, and the shortened algún/ningún.",
+    kind: "grammar",
+    sortKey: 291,
+  },
+  {
+    id: "reflexive-pronouns",
+    title: "Reflexive Pronouns: the action comes back",
+    summary: "me/te/se/nos mark doer = receiver, unlock body-part el/la, and go reciprocal with nos/se.",
+    kind: "grammar",
+    sortKey: 292,
+  },
+  {
+    id: "place-prepositions",
+    title: "Where Things Are: compound prepositions",
+    summary: "encima de, debajo de, dentro de, cerca de, lejos de — phrases that always carry de.",
+    kind: "grammar",
+    sortKey: 293,
+  },
+  {
+    id: "por-vs-para",
+    title: "Por vs Para: the classic fork",
+    summary: "The arrow's tip vs the arrow's path — destination, purpose, cause, means.",
+    kind: "grammar",
+    sortKey: 294,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -425,4 +460,10 @@ export const edges: Edge[] = [
   { from: "future-simple", to: "conditionals-real" },
   { from: "imperfect-subjunctive", to: "conditionals-unreal" },
   { from: "conditionals-unreal", to: "infinitive-vs-subjunctive" },
+  // Grammar-glue quick wins
+  { from: "article-absence-contrast", to: "definite-article-uses" },
+  { from: "possessives", to: "indefinite-determiners" },
+  { from: "combined-object-pronouns", to: "reflexive-pronouns" },
+  { from: "core-prepositions", to: "place-prepositions" },
+  { from: "core-prepositions", to: "por-vs-para" },
 ];
