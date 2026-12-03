@@ -40,23 +40,20 @@ for (const m of opf.matchAll(/<item\s+[^>]*>/g)) {
 }
 const spine = [...opf.matchAll(/<itemref\s+[^>]*idref="([^"]+)"/g)].map((m) => m[1]);
 
-// --- parse the NCX for titles + TOC descriptions ---
-const ncx = read("Madr_9780307754875_epub_ncx_r1.ncx");
-const toc = [];
-const navPoints = [...ncx.matchAll(/<navPoint[^>]*>([\s\S]*?)<\/navPoint>/g)];
-for (const np of navPoints) {
-  const src = np[1].match(/content src="([^"]+)"/)?.[1] ?? "";
-  const label = [...np[1].matchAll(/<text>([^<]*)<\/text>/g)].map((m) => m[1]);
-  // navPoints can nest; the last <text> is the description when present
-  toc.push({ src, label });
-}
-
+// --- parse the epub's own Contents page for titles + TOC descriptions ---
+// Structure: <div class="toc_chap"><a href="FILE">TITLE</a></div> followed by
+// an optional <p class="toc">DESCRIPTION</p>.
+const tocHtml = read("OEBPS/Madr_9780307754875_epub_toc_r1.htm");
 const tocBySrc = new Map();
-for (const t of toc) {
-  const key = t.src.replace(/^OEBPS\//, "");
-  const prev = tocBySrc.get(key);
-  // keep the longest label set per src (outer navPoint wraps children)
-  if (!prev || t.label.length > prev.label.length) tocBySrc.set(key, t.label);
+{
+  const entryRe =
+    /<div class="toc_chap"><a class="hlink" href="([^"]+)">([\s\S]*?)<\/a><\/div>(?:\s*<p class="toc">([\s\S]*?)<\/p>)?/g;
+  for (const m of tocHtml.matchAll(entryRe)) {
+    const src = m[1].replace(/^OEBPS\//, "").replace(/#.*$/, "");
+    const title = decode(m[2].replace(/<[^>]+>/g, "")).trim();
+    const desc = m[3] ? decode(m[3].replace(/<[^>]+>/g, "")).trim() : null;
+    if (!tocBySrc.has(src)) tocBySrc.set(src, { title, desc });
+  }
 }
 
 // --- HTML → text ---
@@ -100,15 +97,14 @@ for (const id of spine) {
   const text = htmlToText(html);
   if (text.length < 200) continue; // cover, title page, blanks
 
-  const labels = tocBySrc.get(key) ?? [];
-  // First label is the display title ("12. Lección Número Doce"); the rest
-  // (when present) are the TOC description bullets.
-  const isLesson = /^Lección/i.test(labels[0] ?? "") || /Lecci/i.test(key);
+  const tocEntry = tocBySrc.get(key);
+  const title = tocEntry?.title ?? (text.split("\n")[0] || key).slice(0, 80);
+  const isLesson = /^c\d/.test(key); // chapter files: c01..c45 + "Test Your Progress"
   lessons.push({
     order: lessons.length + 1,
     src: key,
-    title: labels[0] ?? (text.split("\n")[0] || key).slice(0, 80),
-    tocDescription: labels.slice(1).join(" ") || null,
+    title,
+    tocDescription: tocEntry?.desc ?? null,
     kind: isLesson ? "lesson" : "front-matter",
     text,
   });

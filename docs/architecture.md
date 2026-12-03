@@ -43,10 +43,11 @@ D1 database
 
 ## Auth model
 
-1. Cloudflare Access is configured for `spanish.05152024.xyz/*` with a policy allowing only your email.
-2. The Worker runtime verifies the Access JWT **natively** before the handler runs and exposes it via `ctx.access` (`ExecutionContext.access`): the audience tag and `getIdentity()` (email, groups, etc.). No manual JWT/JWKS parsing in our code.
-3. The Hono `requireAccess` middleware (`src/server/middleware/access.ts`) fails closed when `ctx.access` is absent, checks the audience against `ACCESS_AUD` (a Worker var), and exposes `user.email` to handlers.
-4. No fallback auth path exists. Local dev uses the `access.dev` simulation block in `wrangler.jsonc` (a fixed dev identity, never deployed).
+1. Cloudflare Access is configured for `spanish.05152024.xyz/*` with a policy allowing only your email (One-time PIN by default).
+2. Access injects the signed JWT in the `Cf-Access-Jwt-Assertion` header on every request it forwards.
+3. The Hono `requireAccess` middleware (`src/server/middleware/access.ts`) verifies it with `hono/jwt`'s `verifyWithJwks`: RS256 against the team's JWKS (`<team>.cloudflareaccess.com/cdn-cgi/access/certs`, edge-cached 1h), issuer locked to `ACCESS_TEAM_DOMAIN` (a Worker var), audience checked against `ACCESS_AUD`, and exposes `user.email` to handlers.
+4. We do **not** use the Worker-native `ctx.access`: Workers with Static Assets run behind an internal router Worker that does not forward `ctx.access` to the user Worker, so it is always undefined in production. The JWT header path is the only reliable one. (In local dev, `access.dev` in `wrangler.jsonc` populates `ctx.access`, which the middleware accepts as the dev-only fallback.)
+5. No fallback auth path exists in production. Fail closed on missing header, bad issuer, bad signature, or audience mismatch.
 
 ## Data model (D1)
 
