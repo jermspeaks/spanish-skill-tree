@@ -1,0 +1,63 @@
+# Initial Build Plan
+
+Phased plan for v1. Each phase ends with something deployed and usable. Estimate in days of evenings, not sprints.
+
+## Phase 0 — Scaffold & deploy pipeline (0.5 day)
+- Vite + React + TS scaffold with `@cloudflare/vite-plugin`, Hono server in `src/server`, empty SPA shell.
+- `wrangler.jsonc` with D1 binding; create the D1 database.
+- Deploy to Workers; wire custom domain `spanish.05152024.xyz`.
+- **Done when:** the app is reachable at the domain (behind Access) and `/api/health` returns ok.
+
+## Phase 1 — Zero Trust auth middleware (0.5 day)
+- Access JWT validation middleware on the Hono app (team domain + AUD via env vars).
+- Local dev mode: `--x-remote-bindings` or a dev-only signed mock identity (documented in `docs/development.md`), never enabled in production.
+- **Done when:** the browser session shows your email; curl without a service token gets 401.
+
+## Phase 2 — Data model + content pipeline (1 day)
+- D1 migrations for all tables (see `docs/architecture.md`).
+- `content/` skeleton: `graph.ts` with the **foundations branch only** (first ~6 concepts), zod schemas, `content:check` + `content:sync` scripts.
+- Seed initial vocabulary (~150 words across first themes).
+- **Done when:** `content:sync` round-trips; `/api/graph` returns nodes/edges with statuses.
+
+## Phase 3 — Star path UI (1.5 days)
+- Zoomable concept map (pan/zoom canvas; React + SVG initially — no heavy graph lib unless needed).
+- Node states: locked / available / in-progress / mastered, with mastery ring.
+- Click → lesson page (markdown body, examples, vocab list).
+- "Suggested next" panel: available checkpoints + due reviews.
+- **Done when:** you can open the app, see the map, open a lesson.
+
+## Phase 4 — Dictionary + FSRS reviews (1.5 days)
+- Dictionary CRUD UI (add word with translation, POS, example, tags).
+- `ts-fsrs` integration; review screen (card flip, grade 1–4); due queue for today.
+- Word proficiency display: state, stability, lapses, uses_count.
+- **Done when:** completing a lesson introduces its vocab, and daily reviews schedule correctly.
+
+## Phase 5 — Lesson completion + checkpoints (1 day)
+- Checkpoint generation per concept (from lesson examples + its vocab + sentence bank).
+- Mastery gating: score ≥ 0.8 → dependents unlock; mastery ring updates.
+- **Done when:** the graph actually progresses — the reason this app exists.
+
+## Phase 6 — Reading exercises (1.5 days)
+- Sentence bank seeded (~200 tagged sentences matched to known vocab).
+- Generator: filter by known vocab + mastered concepts, sprinkle ≤1 unknown glossed word, spaced across due-soon words to reinforce.
+- Reading surface: tap-to-gloss, "I knew it" / "add to dictionary" on unknown words.
+- **Done when:** a reading session only ever shows words you've met (or glossed).
+
+## Phase 7 — Writing exercises (1.5 days)
+- Translation and guided-production prompts from lesson content.
+- Grading: word-level diff vs reference answer + accept/edit; correct usage increments `uses_count`.
+- "I wanted to say X" → inline add-word flow.
+- **Done when:** a writing session can move words up the proficiency scale.
+
+## Phase 8 — Stats & polish (1 day)
+- Dashboard: streak, due forecast, dictionary growth, per-branch mastery, most/least-used words.
+- PWA manifest + mobile-friendly layout (reviews on phone matter).
+- **Done when:** v1 complete; deploy; start actually learning.
+
+## Explicit non-goals for v1
+- Speaking/listening/TTS, LLM grading or passage generation, multi-user anything, Anki import/export (follow-up doc), gamification beyond streak.
+
+## What we deliberately skip and why
+- **No auth system of our own** — Access is the auth.
+- **No CMS/admin UI for content** — git + sync script is the authoring UX.
+- **No server-side rendering** — the app is for one logged-in person; SPA is fine.

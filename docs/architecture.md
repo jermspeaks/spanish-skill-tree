@@ -1,0 +1,164 @@
+# Architecture
+
+**Spanish Star Path** — a single-user Spanish learning app: a Khan-Academy-style dependency graph of lessons, a spaced-repetition vocabulary dictionary (FSRS), and reading/writing exercises generated from what you actually know.
+
+## Constraints & context
+
+- **One user.** No accounts, no signup, no multi-tenancy. Identity comes from Cloudflare Access; the app trusts it and stores the user id from the Access JWT claim (kept in the data model so nothing breaks if it's ever shared later).
+- **Deployed on Cloudflare Workers** at `spanish.05152024.xyz`, protected by **Cloudflare Zero Trust (Access)** in front of the whole app.
+- **No Next.js.** Stack is Hono + Vite + React.
+
+## Stack
+
+| Layer | Choice | Why |
+| --- | --- | --- |
+| Runtime | Cloudflare Workers | Single deploy target; pairs with D1 |
+| API/server | Hono | Small, TS-first, runs natively on Workers |
+| Frontend | React SPA built with Vite | Proficient-stack; interactive star map needs a real client |
+| Build/deploy | `@cloudflare/vite-plugin` + `wrangler` | One Worker serves both static assets and the API — no separate CORS/hosting story |
+| Database | Cloudflare D1 (SQLite) | Vocab, FSRS card states, lesson graph, exercise history |
+| Scheduling math | `ts-fsrs` | FSRS-4.5+ implementation in TS; runs in the Worker, no external service |
+| Auth | Cloudflare Access JWT validation | Zero trust enforced at edge + verified in-app (defense in depth) |
+
+## High-level shape
+
+```
+Browser (React SPA)
+  │  https://spanish.05152024.xyz
+  ▼
+Cloudflare Access (Zero Trust)  ← blocks everyone but you
+  │  Cf-Access-Jwt-Assertion header
+  ▼
+Worker (Hono)
+  ├── GET /*assets → static React app (built by Vite)
+  ├── /api/* → JSON API
+  │      ├── /vocabulary  (CRUD + review scheduling)
+  │      ├── /graph       (concept nodes/edges + progress)
+  │      ├── /lessons     (lesson content + completion)
+  │      ├── /exercises   (reading/writing generation + grading)
+  │      └── /stats       (proficiency, streaks, usage counts)
+  ▼
+D1 database
+```
+
+## Auth model
+
+1. Cloudflare Access is configured for `spanish.05152024.xyz/*` with a policy allowing only your email (and optionally a service token for CLI/scripts).
+2. Access injects `Cf-Access-Jwt-Assertion` on every request.
+3. The Hono middleware verifies the JWT against the team domain (`<team>.cloudflareaccess.com`) and audience (AUD tag), and exposes `user.email` / `user.id` to handlers.
+4. If validation fails → 401. There is no fallback auth path, no dev bypass in production. Local dev uses a signed test identity (see `docs/development.md`).
+
+## Data model (D1)
+
+```sql
+-- Vocabulary: the dictionary you build over time
+CREATE TABLE vocabulary (
+  id INTEGER PRIMARY KEY,
+  term TEXT NOT NULL UNIQUE,          -- Spanish
+  translation TEXT NOT NULL,          -- English
+  part_of_speech TEXT,                -- noun/verb/adj/phrase/...
+  example_sentence TEXT,              -- Spanish example using ONLY simpler vocab ideally
+  tags TEXT,                          -- JSON array: ["food","A1"]
+  added_at INTEGER NOT NULL
+);
+
+-- FSRS state per vocab item (mirrors ts-fsrs Card)
+CREATE TABLE vocab_card_state (
+  vocab_id INTEGER PRIMARY KEY REFERENCES vocabulary(id),
+  due INTEGER NOT NULL,               -- epoch ms
+  stability REAL NOT NULL,
+  difficulty REAL NOT NULL,
+  elapsed_days INTEGER NOT NULL,
+  scheduled_days INTEGER NOT NULL,
+  reps INTEGER NOT NULL,
+  lapses INTEGER NOT NULL,
+  state INTEGER NOT NULL,             -- 0 new / 1 learning / 2 review / 3 relearning
+  last_review INTEGER,
+  uses_count INTEGER DEFAULT 0        -- times used correctly in exercises
+);
+
+-- Star path: concepts are nodes, prerequisites are edges
+CREATE TABLE concept (
+  id TEXT PRIMARY KEY,                -- slug, e.g. "present-tense-ar"
+  title TEXT NOT NULL,
+  summary TEXT NOT NULL,
+  kind TEXT NOT NULL,                 -- conjugation/grammar/vocab-theme/idiom
+  content TEXT NOT NULL,              -- markdown lesson body (or ref into content bundle)
+  sort_key INTEGER NOT NULL
+);
+
+CREATE TABLE concept_edge (
+  from_concept TEXT REFERENCES concept(id),  -- prerequisite
+  to_concept TEXT REFERENCES concept(id),
+  PRIMARY KEY (from_concept, to_concept)
+);
+
+CREATE TABLE concept_progress (
+  concept_id TEXT PRIMARY KEY REFERENCES concept(id),
+  status TEXT NOT NULL,               -- locked | available | in_progress | mastered
+  mastery REAL DEFAULT 0,             -- 0..1, from checkpoint exercise scores
+  completed_at INTEGER
+);
+
+-- Exercise history (both directions)
+CREATE TABLE exercise_attempt (
+  id INTEGER PRIMARY KEY,
+  kind TEXT NOT NULL,                 -- reading | writing | review | checkpoint
+  concept_id TEXT,                    -- nullable, for checkpoint exercises
+  payload TEXT NOT NULL,              -- JSON: the exercise itself
+  response TEXT,                      -- JSON: what you answered
+  score REAL,                         -- 0..1
+  created_at INTEGER NOT NULL
+);
+```
+
+Content (lessons, graph edges, seed vocabulary, sentence bank) lives **in the repo** under `content/` as typed TS/JSON, is validated with zod, and is **synced into D1 by a script** (`npm run content:sync`). Rationale: content is versioned, reviewable, and re-seedable; D1 stays the store for *state* only.
+
+## The star path (concept graph)
+
+- A directed acyclic graph, rendered as a zoomable map (Khan-style: nodes with mastery states, edges showing what unlocks what).
+- Statuses are computed: a concept is `available` when all its prerequisites are `mastered`.
+- Each concept has a **checkpoint exercise** (auto-generated from its content + related vocab) that gates mastery. Passing raises `mastery`; spaced checkpoints keep it fresh.
+- Initial graph is seeded from `content/graph.ts` — see `docs/content-plan.md`.
+
+## Vocabulary & FSRS
+
+- Scheduling uses `ts-fsrs`: each vocab item has a card; `POST /api/vocabulary/review` submits a grade (again/hard/good/easy), the Worker computes the next state and due date and persists it.
+- "Proficiency" surfaced in UI = card state + stability + lapses + `uses_count` (how often you've *used* the word correctly in exercises, not just reviewed it — this is the anti-Duolingo signal).
+- A background "due queue" powers the daily review screen.
+
+## Reading exercises from your known dictionary
+
+- A curated **sentence bank** in `content/sentences.ts`: each sentence is tagged with the vocab items and grammar concepts it requires.
+- The generator queries sentences where every required vocab item is in a review-or-better state and every required concept is mastered → then picks sentences with a small "next target" sprinkled in (comprehensible input +1).
+- Unkown-but-inferable words are allowed at a low ratio and get a tap-to-reveal gloss; words you look up can be one-click added to your dictionary.
+- No LLM required for v1 (deterministic, free, fast). LLM-generated passages are a follow-up idea.
+
+## Writing exercises
+
+- Prompts are generated from mastered concepts + known vocab (e.g., "describe your morning using 3 reflexive verbs you know").
+- Grading in v1 is self-assisted: word-by-word comparison against a reference answer stored with the prompt, plus your own accept/edit. LLM feedback is a follow-up (kept out of v1 to avoid a dependency and cost).
+- Words you use correctly increment `uses_count`; words you *want* to use but don't know can be added to the dictionary from the writing surface.
+
+## Repo layout
+
+```
+spanish-star-path/
+├── AGENTS.md
+├── docs/                    # this documentation
+├── content/                 # lessons, graph, vocab seeds, sentence bank (zod-validated)
+├── src/
+│   ├── server/              # Hono app, middleware, routes, fsrs service, content sync
+│   └── client/              # React SPA (star map, reviews, exercises, dictionary)
+├── migrations/              # D1 SQL migrations
+├── scripts/                 # content sync, seed, deploy helpers
+├── wrangler.jsonc
+└── vite.config.ts
+```
+
+## Deployment
+
+- `wrangler deploy` (or `npm run deploy` → vite build + deploy) pushes the Worker with static assets.
+- D1 migrations: `wrangler d1 migrations apply spanish-db --remote`.
+- One-time setup: create D1 database, bind it in `wrangler.jsonc`, add the Access application + policy for `spanish.05152024.xyz`, set `ACCESS_TEAM_DOMAIN` and `ACCESS_AUD` as Worker secrets/vars.
+- Zero Trust means the app itself is only reachable by you; custom headers/CSP are still recommended as standard hygiene.
