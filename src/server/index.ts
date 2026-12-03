@@ -1,12 +1,16 @@
 import { Hono } from "hono";
+import { requireAccess, type AppEnv } from "./middleware/access";
 
-const app = new Hono<{ Bindings: Env }>();
+const app = new Hono<AppEnv>();
+
+app.use("/api/*", requireAccess);
 
 app.get("/api/health", (c) => {
   return c.json({ ok: true, service: "spanish-star-path", ts: Date.now() });
 });
 
-// 401 catch-all for /api/* until Access JWT middleware lands in Phase 1.
-app.all("/api/*", (c) => c.json({ error: "not found" }, 404));
+app.get("/api/me", (c) => {
+  return c.json({ email: c.get("user").email });
+});
 
 export default app;

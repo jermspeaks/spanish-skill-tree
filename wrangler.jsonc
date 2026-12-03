@@ -3,6 +3,26 @@
   "name": "spanish-star-path",
   "main": "src/server/index.ts",
   "compatibility_date": "2025-12-01",
+  // Only the Access-protected custom domain; no workers.dev bypass.
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "spanish.05152024.xyz",
+      "custom_domain": true
+    }
+  ],
+  "vars": {
+    "ACCESS_AUD": "0565fca24f5cac2e2dab36126cb485b04506875d833f9b9508e20bcc992e1798"
+  },
+  // Local-dev simulation of an authenticated Access identity (never deployed).
+  "access": {
+    "dev": {
+      "aud": "0565fca24f5cac2e2dab36126cb485b04506875d833f9b9508e20bcc992e1798",
+      "identity": {
+        "email": "dev@local"
+      }
+    }
+  },
   "assets": {
     "not_found_handling": "single-page-application"
   },
