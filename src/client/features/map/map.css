@@ -163,6 +163,21 @@
     display: flex; /* hamburger + dropdown replaces inline links */
   }
 
+  /* The hamburger leaves the flow and sits inline with the page heading,
+     clear of the iOS safe area so it's easy to press. */
+  .app {
+    position: relative;
+    margin: 0.75rem auto;
+    padding: 0 0.6rem;
+  }
+
+  .nav {
+    position: absolute;
+    top: calc(env(safe-area-inset-top, 0px) + 0.45rem);
+    right: 0.6rem;
+    margin: 0;
+  }
+
   .nav-links {
     display: none;
     position: absolute;
@@ -188,11 +203,6 @@
     padding: 0.7rem 0.9rem; /* comfortable touch targets */
     font-size: 1rem;
     border-radius: 8px;
-  }
-
-  .app {
-    margin: 0.75rem auto;
-    padding: 0 0.6rem;
   }
 
   .star-map {
