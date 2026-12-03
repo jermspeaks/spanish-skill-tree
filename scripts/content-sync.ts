@@ -1,0 +1,67 @@
+/**
+ * Sync content/ into D1. Content is the source of truth; D1 rows are
+ * upserted so ids (and therefore card state / progress) stay stable.
+ * Never deletes vocabulary — removing a word from the seed leaves it in
+ * the dictionary (you learned it; deleting it would lose FSRS state).
+ */
+import { execSync } from "node:child_process";
+import { mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { buildBundle } from "../content";
+
+const remote = process.argv.includes("--remote");
+const flag = remote ? "--remote" : "--local";
+
+function esc(value: string): string {
+  return value.replace(/'/g, "''");
+}
+
+const bundle = buildBundle();
+
+const statements: string[] = [];
+
+// Edges are stateless: rebuild them wholesale.
+statements.push("DELETE FROM concept_edge;");
+
+for (const c of bundle.concepts) {
+  statements.push(
+    `INSERT INTO concept (id, title, summary, kind, content, sort_key) VALUES ('${esc(c.id)}', '${esc(c.title)}', '${esc(c.summary)}', '${esc(c.kind)}', '${esc(c.body)}', ${c.sortKey}) ` +
+      `ON CONFLICT(id) DO UPDATE SET title = excluded.title, summary = excluded.summary, kind = excluded.kind, content = excluded.content, sort_key = excluded.sort_key;`,
+  );
+}
+
+for (const e of bundle.edges) {
+  statements.push(
+    `INSERT INTO concept_edge (from_concept, to_concept) VALUES ('${esc(e.from)}', '${esc(e.to)}');`,
+  );
+}
+
+for (const v of bundle.vocab) {
+  statements.push(
+    `INSERT INTO vocabulary (term, translation, part_of_speech, example_sentence, tags, added_at) VALUES ('${esc(v.term)}', '${esc(v.translation)}', '${esc(v.partOfSpeech)}', '${esc(v.exampleSentence)}', '${esc(JSON.stringify(v.tags))}', ${Date.now()}) ` +
+      `ON CONFLICT(term) DO UPDATE SET translation = excluded.translation, part_of_speech = excluded.part_of_speech, example_sentence = excluded.example_sentence, tags = excluded.tags;`,
+  );
+}
+
+for (const s of bundle.sentences) {
+  statements.push(
+    `INSERT INTO sentence (text, translation, requires_vocab, requires_concepts) VALUES ('${esc(s.text)}', '${esc(s.translation)}', '${esc(JSON.stringify(s.requiresVocab))}', '${esc(JSON.stringify(s.requiresConcepts))}') ` +
+      `ON CONFLICT(text) DO UPDATE SET translation = excluded.translation, requires_vocab = excluded.requires_vocab, requires_concepts = excluded.requires_concepts;`,
+  );
+}
+
+const sql = statements.join("\n");
+const dir = mkdtempSync(join(tmpdir(), "ssp-sync-"));
+const file = join(dir, "content.sql");
+writeFileSync(file, sql);
+
+execSync(
+  `npx wrangler d1 execute spanish-db ${flag} --file "${file}" --yes`,
+  { stdio: "inherit", cwd: join(import.meta.dirname, "..") },
+);
+
+console.log(
+  `synced (${remote ? "remote" : "local"}): ${bundle.concepts.length} concepts, ` +
+    `${bundle.vocab.length} vocab, ${bundle.sentences.length} sentences`,
+);

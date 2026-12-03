@@ -12,7 +12,8 @@
     }
   ],
   "vars": {
-    "ACCESS_AUD": "0565fca24f5cac2e2dab36126cb485b04506875d833f9b9508e20bcc992e1798"
+    "ACCESS_AUD": "0565fca24f5cac2e2dab36126cb485b04506875d833f9b9508e20bcc992e1798",
+    "ACCESS_TEAM_DOMAIN": "https://muddy-shadow-8cbf.cloudflareaccess.com"
   },
   // Local-dev simulation of an authenticated Access identity (never deployed).
   "access": {

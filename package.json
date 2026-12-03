@@ -9,6 +9,10 @@
     "preview": "npm run build && vite preview",
     "deploy": "npm run build && wrangler deploy",
     "cf-typegen": "wrangler types",
+    "content:check": "tsx scripts/content-check.ts",
+    "content:sync": "tsx scripts/content-sync.ts",
+    "db:migrate:local": "wrangler d1 migrations apply spanish-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply spanish-db --remote",
     "typecheck": "tsc -b",
     "test": "vitest run"
   },
@@ -23,9 +27,10 @@
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.1.1",
+    "tsx": "^4.23.15",
     "typescript": "^5.9.3",
     "vite": "^7.0.0",
-    "vitest": "^4.0.15",
+    "vitest": "^3.2.4",
     "wrangler": "^4.170.0"
   }
 }
