@@ -15,6 +15,7 @@ export function Nav({
   const links: { href: string; label: string; active: boolean }[] = [
     { href: "#/", label: "star path", active: route.name === "map" },
     { href: "#/dictionary", label: "dictionary", active: route.name === "dictionary" },
+    { href: "#/reading", label: "reading", active: route.name === "reading" },
   ];
   return (
     <nav className="nav">

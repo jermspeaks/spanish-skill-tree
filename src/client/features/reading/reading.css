@@ -1,0 +1,141 @@
+.reading {
+  max-width: 34rem;
+}
+
+.reading-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.reading h1 {
+  color: #ffd75e;
+  margin: 0 0 1rem;
+}
+
+.reading .count {
+  color: #6b7385;
+  font-size: 0.85rem;
+}
+
+.passage {
+  background: #131826;
+  border: 1px solid #2c3547;
+  border-radius: 14px;
+  padding: 2rem 1.5rem;
+  min-height: 180px;
+}
+
+.passage-text {
+  font-size: 1.35rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.gloss-word {
+  appearance: none;
+  background: none;
+  border: none;
+  padding: 0;
+  color: #4c9aff;
+  font: inherit;
+  text-decoration: underline dotted #4c9aff;
+  text-underline-offset: 5px;
+  cursor: pointer;
+}
+
+.gloss-word:active {
+  transform: scale(0.98);
+}
+
+.gloss-trigger {
+  appearance: none;
+  background: none;
+  border: none;
+  padding: 0;
+  margin-top: 0.75rem;
+  color: #4c9aff;
+  font-size: 0.85rem;
+  text-decoration: underline dotted #4c9aff;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.gloss-card {
+  margin-top: 1rem;
+  border-top: 1px solid #232a38;
+  padding-top: 1rem;
+}
+
+.gloss-term {
+  color: #ffd75e;
+  font-weight: 700;
+  margin: 0;
+}
+
+.gloss-translation {
+  color: #e6e6e6;
+  margin: 0.25rem 0 0;
+}
+
+.gloss-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.gloss-actions .grade {
+  flex: 1;
+}
+
+.reading-actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.grade {
+  appearance: none;
+  border: 1px solid #2c3547;
+  background: #131826;
+  color: #e6e6e6;
+  padding: 0.7rem 0;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.grade:active {
+  transform: scale(0.98);
+}
+
+.grade--again { color: #ff7b72; }
+.grade--good { color: #7ee787; }
+
+.passage-translation {
+  color: #8b93a7;
+  font-size: 0.95rem;
+  margin: 0.75rem 0 0;
+}
+
+.done {
+  color: #7ee787;
+}
+
+.reading .back {
+  color: #6b7385;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 700px) {
+  .reading-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .reading-actions .grade {
+    padding: 0.9rem 0; /* bigger touch targets */
+    font-size: 1.05rem;
+  }
+}

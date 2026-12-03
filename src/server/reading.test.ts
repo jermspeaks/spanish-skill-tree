@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   DUE_SOON_WINDOW_MS,
+  findGlossWord,
   selectReading,
   type VocabKnowledge,
 } from "./reading";
@@ -166,5 +167,27 @@ describe("selectReading", () => {
   it("returns nothing for an empty bank", () => {
     const items = selectReading([], [], mastered, { limit: 10, now: NOW });
     expect(items).toHaveLength(0);
+  });
+});
+
+describe("findGlossWord", () => {
+  it("matches the inflected form against the citation-form term", () => {
+    expect(findGlossWord("Tengo que trabajar mañana.", "tener")).toBe("Tengo");
+    expect(findGlossWord("Mi hermano trabaja en la ciudad.", "trabajar")).toBe("trabaja");
+  });
+
+  it("ignores the article in noun terms", () => {
+    expect(findGlossWord("Hoy es mi cumpleaños.", "el cumpleaños")).toBe("cumpleaños.");
+    expect(findGlossWord("El café está caliente.", "el café")).toBe("café");
+  });
+
+  it("matches accent-insensitively", () => {
+    expect(findGlossWord("Tengo treinta años.", "el año")).toBe("años.");
+  });
+
+  it("returns null when there is no confident match", () => {
+    // querer -> quiero (stem change breaks the 3-char stem)
+    expect(findGlossWord("Quiero comer en el restaurante.", "querer")).toBeNull();
+    expect(findGlossWord("Estoy en casa.", "la familia")).toBeNull();
   });
 });

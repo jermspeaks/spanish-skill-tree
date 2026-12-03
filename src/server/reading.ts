@@ -37,6 +37,12 @@ export type ReadingItem = {
   knownTerms: { term: string; translation: string }[];
   /** the single unknown word, or null when the sentence is fully known */
   gloss: Gloss | null;
+  /**
+   * The actual token in `text` the gloss refers to (sentences use inflected
+   * forms — "Tengo" for the term "tener"), or null when no confident match
+   * exists; the client then exposes the gloss through a plain reveal button.
+   */
+  glossWord: string | null;
 };
 
 /** Card states that count as "known" for reading: review / relearning. */
@@ -56,6 +62,51 @@ type Candidate = {
 
 function isKnown(v: VocabKnowledge): boolean {
   return v.state !== null && KNOWN_STATES.has(v.state);
+}
+
+/** Lowercase, strip diacritics and edge punctuation ("¿Hola?" -> "hola"). */
+function normalizeToken(word: string): string {
+  return word
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+}
+
+/**
+ * Find the token in `text` that a vocab `term` refers to. Seed terms carry
+ * articles ("el café") and citation forms ("tener") while sentences use
+ * inflected ones ("Tengo"), so this matches on a shared 3-char stem with a
+ * bounded length difference. Conservative on purpose: when nothing matches
+ * confidently we return null and the UI falls back to a reveal button.
+ */
+export function findGlossWord(text: string, term: string): string | null {
+  const STOP_WORDS = new Set(["el", "la", "los", "las", "un", "una", "de", "del", "al"]);
+  const tokens = term
+    .toLowerCase()
+    .split(/\s+/)
+    .map(normalizeToken)
+    .filter((t) => t.length > 0 && !STOP_WORDS.has(t));
+  const target = tokens[0] ?? normalizeToken(term);
+  if (!target) return null;
+
+  for (const word of text.split(/\s+/)) {
+    const w = normalizeToken(word);
+    if (!w) continue;
+    if (w === target) return word;
+    // Plural: "año" -> "años", "café" -> "cafés".
+    if (w === `${target}s` || target === `${w}s`) return word;
+    const stemLen = Math.min(3, target.length, w.length);
+    if (
+      target.length >= 4 &&
+      w.length >= 4 &&
+      w.slice(0, stemLen) === target.slice(0, stemLen) &&
+      Math.abs(w.length - target.length) <= 2
+    ) {
+      return word;
+    }
+  }
+  return null;
 }
 
 /**
@@ -140,5 +191,6 @@ export function selectReading(
             vocabId: c.unknown.id,
             inDictionary: true,
           },
+    glossWord: c.unknown === null ? null : findGlossWord(c.sentence.text, c.unknown.term),
   }));
 }
