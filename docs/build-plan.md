@@ -2,7 +2,7 @@
 
 Phased plan for v1. Each phase ends with something deployed and usable. Estimate in days of evenings, not sprints.
 
-Status: Phases 0–5 done. Phase 5 shipped server-graded checkpoints (vocab recall + example translation, accent-tolerant scoring), mastery gating at ≥80%, dependent unlocking, `uses_count` bumps on correct vocab production, and checkpoint attempt history. Next up: Phase 6 (reading exercises from the known dictionary).
+Status: Phases 0–6 done. Phase 6 shipped reading exercises generated from the known dictionary: a 180-sentence bank tagged with seed vocab + concepts, a generator that only serves review-or-better vocab with mastered concepts (≤1 glossed unknown), due-soon reinforcement ordering, a tap-to-gloss reading surface, and "I knew it" flow that enters words into the FSRS rotation. Next up: Phase 7 (writing exercises).
 
 ## Phase 0 — Scaffold & deploy pipeline (0.5 day)
 - Vite + React + TS scaffold with `@cloudflare/vite-plugin`, Hono server in `src/server`, empty SPA shell.
@@ -44,6 +44,7 @@ Status: Phases 0–5 done. Phase 5 shipped server-graded checkpoints (vocab reca
 - Generator: filter by known vocab + mastered concepts, sprinkle ≤1 unknown glossed word, spaced across due-soon words to reinforce.
 - Reading surface: tap-to-gloss, "I knew it" / "add to dictionary" on unknown words.
 - **Done when:** a reading session only ever shows words you've met (or glossed).
+- **Shipped (2026-12):** 180-sentence bank across all 21 concepts; pure generator in `src/server/reading.ts`; `GET /api/reading/session` + `POST /api/reading/complete` in `src/server/routes/reading.ts`; `#/reading` surface in `src/client/features/reading/`. Unknown glosses come from dictionary rows (all bank vocab is seed-synced), so "add to dictionary" only applies to genuinely unlisted words; "I knew it" seeds or grades the word's FSRS card so it counts as known next session.
 
 ## Phase 7 — Writing exercises (1.5 days)
 - Translation and guided-production prompts from lesson content.

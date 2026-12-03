@@ -36,6 +36,8 @@ Worker (Hono)
   │      ├── /graph       (concept nodes/edges + progress)
   │      ├── /lessons     (lesson content + completion)
   │      ├── /exercises   (reading/writing generation + grading)
+  │      │      ├── /api/reading/session   (reading session generation)
+  │      │      └── /api/reading/complete  (attempt recording + "I knew it")
   │      └── /stats       (proficiency, streaks, usage counts)
   ▼
 D1 database
@@ -131,8 +133,10 @@ Content (lessons, graph edges, seed vocabulary, sentence bank) lives **in the re
 ## Reading exercises from your known dictionary
 
 - A curated **sentence bank** in `content/sentences.ts`: each sentence is tagged with the vocab items and grammar concepts it requires.
-- The generator queries sentences where every required vocab item is in a review-or-better state and every required concept is mastered → then picks sentences with a small "next target" sprinkled in (comprehensible input +1).
-- Unkown-but-inferable words are allowed at a low ratio and get a tap-to-reveal gloss; words you look up can be one-click added to your dictionary.
+- The generator (`src/server/reading.ts`, pure + unit-tested) serves sentences where every required vocab item is in a review-or-better state and every required concept is mastered → then picks sentences with a small "next target" sprinkled in (comprehensible input +1).
+- Session ordering reinforces due-soon words (48h window) and interleaves stretch sentences into due-soon-heavy pools; selection is deterministic within a session.
+- Unkown-but-inferable words are allowed at a low ratio and get a tap-to-reveal gloss; the server resolves the inflected token in the sentence text (`findGlossWord`) so the client can underline it. Since all bank vocab is seed-synced into the dictionary, glosses come from dictionary rows; "I knew it" on a gloss seeds or grades the word's FSRS card so it counts as known from the next session.
+- `GET /api/reading/session` builds a session; `POST /api/reading/complete` records one `exercise_attempt` (kind `reading`, score = understood fraction) and applies the "I knew it" actions.
 - No LLM required for v1 (deterministic, free, fast). LLM-generated passages are a follow-up idea.
 
 ## Writing exercises
