@@ -1,5 +1,14 @@
 import { describe, expect, it } from "vitest";
-import { gradeAnswer, normalizeAnswer, stripDiacritics, wordOverlap } from "./grade";
+import {
+  containsTerm,
+  gradeAnswer,
+  normalizeAnswer,
+  normalizeToken,
+  stemMatch,
+  stripDiacritics,
+  wordDiff,
+  wordOverlap,
+} from "./grade";
 
 describe("normalizeAnswer", () => {
   it("trims, lowercases, and strips surrounding punctuation", () => {
@@ -50,5 +59,82 @@ describe("gradeAnswer", () => {
 describe("wordOverlap", () => {
   it("penalizes extra wrong words", () => {
     expect(wordOverlap("el gato", "el gato perro grande")).toBe(2 / 4);
+  });
+});
+
+describe("normalizeToken", () => {
+  it("folds case, accents, and edge punctuation", () => {
+    expect(normalizeToken("¿Teléfono?")).toBe("telefono");
+    expect(normalizeToken("años.")).toBe("anos");
+  });
+});
+
+describe("stemMatch", () => {
+  it("matches exact and plural forms", () => {
+    expect(stemMatch("gato", "gato")).toBe(true);
+    expect(stemMatch("anos", "ano")).toBe(true);
+  });
+
+  it("matches inflections via a shared stem", () => {
+    expect(stemMatch("tengo", "tener")).toBe(true);
+    expect(stemMatch("trabajo", "trabajar")).toBe(true);
+    expect(stemMatch("alta", "alto")).toBe(true);
+  });
+
+  it("rejects unrelated words", () => {
+    expect(stemMatch("perro", "gato")).toBe(false);
+    expect(stemMatch("quiero", "querer")).toBe(false); // stem change breaks the 3-char stem
+  });
+});
+
+describe("containsTerm", () => {
+  it("detects the term across articles and inflection", () => {
+    expect(containsTerm("Tengo dos gatos.", "tener")).toBe(true);
+    expect(containsTerm("Tengo dos gatos.", "el gato")).toBe(true);
+    expect(containsTerm("Trabajo en la ciudad.", "trabajar")).toBe(true);
+  });
+
+  it("returns false when the term is absent", () => {
+    expect(containsTerm("Tengo un perro.", "el gato")).toBe(false);
+    expect(containsTerm("", "tener")).toBe(false);
+  });
+});
+
+describe("wordDiff", () => {
+  it("marks every token as matching for identical answers", () => {
+    const ops = wordDiff("El gato es negro.", "El gato es negro.");
+    expect(ops).toEqual([
+      { kind: "match", expected: "El", got: "El" },
+      { kind: "match", expected: "gato", got: "gato" },
+      { kind: "match", expected: "es", got: "es" },
+      { kind: "match", expected: "negro.", got: "negro." },
+    ]);
+  });
+
+  it("reports missing and extra tokens in order", () => {
+    const ops = wordDiff("El gato es negro y grande.", "El gato negro.");
+    expect(ops).toEqual([
+      { kind: "match", expected: "El", got: "El" },
+      { kind: "match", expected: "gato", got: "gato" },
+      { kind: "missing", expected: "es" },
+      { kind: "match", expected: "negro", got: "negro." },
+      { kind: "missing", expected: "y" },
+      { kind: "missing", expected: "grande." },
+    ]);
+  });
+
+  it("keeps raw tokens for display while matching through accents", () => {
+    const ops = wordDiff("El teléfono está aquí.", "El telefono esta aqui.");
+    expect(ops.filter((op) => op.kind === "match")).toHaveLength(4);
+    expect(ops[1]).toEqual({ kind: "match", expected: "teléfono", got: "telefono" });
+  });
+
+  it("emits extras for a fully different answer", () => {
+    const ops = wordDiff("el gato", "xyz");
+    expect(ops).toEqual([
+      { kind: "missing", expected: "el" },
+      { kind: "missing", expected: "gato" },
+      { kind: "extra", got: "xyz" },
+    ]);
   });
 });

@@ -1,4 +1,5 @@
 import type { Sentence } from "../shared/content";
+import { normalizeToken, stemMatch } from "./grade";
 
 /**
  * Reading-exercise generation. Pure functions over the sentence bank and the
@@ -64,47 +65,34 @@ function isKnown(v: VocabKnowledge): boolean {
   return v.state !== null && KNOWN_STATES.has(v.state);
 }
 
-/** Lowercase, strip diacritics and edge punctuation ("¿Hola?" -> "hola"). */
-function normalizeToken(word: string): string {
-  return word
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+/** Lowercase, strip edge punctuation — display-safe token for the UI. */
+function displayToken(word: string): string {
+  return word.toLowerCase().replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
 }
 
 /**
  * Find the token in `text` that a vocab `term` refers to. Seed terms carry
  * articles ("el café") and citation forms ("tener") while sentences use
- * inflected ones ("Tengo"), so this matches on a shared 3-char stem with a
- * bounded length difference. Conservative on purpose: when nothing matches
- * confidently we return null and the UI falls back to a reveal button.
+ * inflected ones ("Tengo"), so this matches on stems. Conservative on
+ * purpose: when nothing matches confidently we return null and the UI
+ * falls back to a reveal button.
  */
 export function findGlossWord(text: string, term: string): string | null {
   const STOP_WORDS = new Set(["el", "la", "los", "las", "un", "una", "de", "del", "al"]);
   const tokens = term
     .toLowerCase()
     .split(/\s+/)
-    .map(normalizeToken)
+    .map(displayToken)
     .filter((t) => t.length > 0 && !STOP_WORDS.has(t));
-  const target = tokens[0] ?? normalizeToken(term);
+  const target = tokens[0] ?? displayToken(term);
   if (!target) return null;
 
+  const targetNorm = normalizeToken(target);
   for (const word of text.split(/\s+/)) {
     const w = normalizeToken(word);
     if (!w) continue;
-    if (w === target) return word;
-    // Plural: "año" -> "años", "café" -> "cafés".
-    if (w === `${target}s` || target === `${w}s`) return word;
-    const stemLen = Math.min(3, target.length, w.length);
-    if (
-      target.length >= 4 &&
-      w.length >= 4 &&
-      w.slice(0, stemLen) === target.slice(0, stemLen) &&
-      Math.abs(w.length - target.length) <= 2
-    ) {
-      return word;
-    }
+    if (w === targetNorm) return word;
+    if (stemMatch(w, targetNorm)) return word;
   }
   return null;
 }
