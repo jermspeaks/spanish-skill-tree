@@ -10,13 +10,25 @@ body {
 }
 
 .app {
-  max-width: 48rem;
-  margin: 4rem auto;
+  max-width: 72rem;
+  margin: 2rem auto;
   padding: 0 1.5rem;
+}
+
+.app--map {
+  max-width: 72rem;
 }
 
 h1 {
   color: #ffd75e;
+}
+
+.error {
+  color: #ff7b72;
+}
+
+.loading {
+  color: #6b7385;
 }
 
 code.ok {

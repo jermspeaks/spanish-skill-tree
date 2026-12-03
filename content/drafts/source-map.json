@@ -1,0 +1,1400 @@
+{
+  "generatedFrom": "content/extracted/gramatica-a1b2/units.json",
+  "status": "draft",
+  "counts": {
+    "concepts": 85,
+    "edges": 83,
+    "unitsMapped": 126
+  },
+  "bands": [
+    "Determiners & nouns",
+    "Adjectives & quantity",
+    "Numbers & questions",
+    "Pronouns",
+    "Present tense system",
+    "Past tenses",
+    "Future & conditional",
+    "Imperative",
+    "Subjunctive",
+    "Non-finite forms",
+    "Adverbs",
+    "Prepositions & connectors",
+    "Subordinate clauses",
+    "Orthography"
+  ],
+  "nodes": [
+    {
+      "id": "noun-gender-basics",
+      "units": [
+        1,
+        2
+      ],
+      "level": "A1",
+      "band": "Determiners & nouns",
+      "requires": [
+        "cognates-gender"
+      ]
+    },
+    {
+      "id": "indefinite-article",
+      "units": [
+        4
+      ],
+      "level": "A1",
+      "band": "Determiners & nouns",
+      "requires": [
+        "noun-gender-basics"
+      ]
+    },
+    {
+      "id": "article-absence-contrast",
+      "units": [
+        5,
+        7
+      ],
+      "level": "A2",
+      "band": "Determiners & nouns",
+      "requires": [
+        "indefinite-article"
+      ]
+    },
+    {
+      "id": "definite-article-uses",
+      "units": [
+        8,
+        9,
+        10
+      ],
+      "level": "A2",
+      "band": "Determiners & nouns",
+      "requires": [
+        "article-absence-contrast"
+      ]
+    },
+    {
+      "id": "noun-pronominalization",
+      "units": [
+        11
+      ],
+      "level": "A2",
+      "band": "Determiners & nouns",
+      "requires": [
+        "definite-article-uses"
+      ]
+    },
+    {
+      "id": "demonstratives",
+      "units": [
+        12
+      ],
+      "level": "A2",
+      "band": "Determiners & nouns",
+      "requires": [
+        "noun-pronominalization"
+      ]
+    },
+    {
+      "id": "adjectives-agreement",
+      "units": [
+        13,
+        14
+      ],
+      "level": "A1",
+      "band": "Adjectives & quantity",
+      "requires": [
+        "articles-agreement"
+      ]
+    },
+    {
+      "id": "comparative-adjectives",
+      "units": [
+        15,
+        16
+      ],
+      "level": "A2",
+      "band": "Adjectives & quantity",
+      "requires": [
+        "adjectives-agreement"
+      ]
+    },
+    {
+      "id": "superlative-adjectives",
+      "units": [
+        17
+      ],
+      "level": "A2",
+      "band": "Adjectives & quantity",
+      "requires": [
+        "comparative-adjectives"
+      ]
+    },
+    {
+      "id": "possessives",
+      "units": [
+        18,
+        19
+      ],
+      "level": "A2",
+      "band": "Adjectives & quantity",
+      "requires": [
+        "superlative-adjectives"
+      ]
+    },
+    {
+      "id": "indefinite-determiners",
+      "units": [
+        20,
+        21
+      ],
+      "level": "A2",
+      "band": "Adjectives & quantity",
+      "requires": [
+        "possessives"
+      ]
+    },
+    {
+      "id": "quantity-words",
+      "units": [
+        22,
+        23
+      ],
+      "level": "A2",
+      "band": "Adjectives & quantity",
+      "requires": [
+        "indefinite-determiners"
+      ]
+    },
+    {
+      "id": "comparison-with-nouns",
+      "units": [
+        24
+      ],
+      "level": "A2",
+      "band": "Adjectives & quantity",
+      "requires": [
+        "quantity-words"
+      ]
+    },
+    {
+      "id": "numbers-cardinals",
+      "units": [
+        25,
+        26
+      ],
+      "level": "A1",
+      "band": "Numbers & questions",
+      "requires": []
+    },
+    {
+      "id": "numbers-ordinals",
+      "units": [
+        27
+      ],
+      "level": "A2",
+      "band": "Numbers & questions",
+      "requires": [
+        "numbers-cardinals"
+      ]
+    },
+    {
+      "id": "interrogatives",
+      "units": [
+        30,
+        31,
+        32
+      ],
+      "level": "A1",
+      "band": "Numbers & questions",
+      "requires": [
+        "subject-pronouns-ser"
+      ]
+    },
+    {
+      "id": "exclamations",
+      "units": [
+        33
+      ],
+      "level": "A2",
+      "band": "Numbers & questions",
+      "requires": [
+        "interrogatives"
+      ]
+    },
+    {
+      "id": "relative-clauses",
+      "units": [
+        28,
+        29
+      ],
+      "level": "B1",
+      "band": "Numbers & questions",
+      "requires": [
+        "interrogatives",
+        "regular-present"
+      ]
+    },
+    {
+      "id": "direct-object-pronouns",
+      "units": [
+        35
+      ],
+      "level": "A2",
+      "band": "Pronouns",
+      "requires": [
+        "articles-agreement",
+        "regular-present"
+      ]
+    },
+    {
+      "id": "indirect-object-pronouns",
+      "units": [
+        36
+      ],
+      "level": "A2",
+      "band": "Pronouns",
+      "requires": [
+        "direct-object-pronouns"
+      ]
+    },
+    {
+      "id": "combined-object-pronouns",
+      "units": [
+        37,
+        38
+      ],
+      "level": "A2",
+      "band": "Pronouns",
+      "requires": [
+        "indirect-object-pronouns"
+      ]
+    },
+    {
+      "id": "reflexive-pronouns",
+      "units": [
+        40
+      ],
+      "level": "A2",
+      "band": "Pronouns",
+      "requires": [
+        "combined-object-pronouns"
+      ]
+    },
+    {
+      "id": "prepositional-pronouns",
+      "units": [
+        41
+      ],
+      "level": "A2",
+      "band": "Pronouns",
+      "requires": [
+        "reflexive-pronouns"
+      ]
+    },
+    {
+      "id": "regular-present",
+      "units": [
+        48
+      ],
+      "level": "A1",
+      "band": "Present tense system",
+      "requires": [
+        "subject-pronouns-ser"
+      ]
+    },
+    {
+      "id": "stem-changers",
+      "units": [
+        49
+      ],
+      "level": "A1",
+      "band": "Present tense system",
+      "requires": [
+        "regular-present"
+      ]
+    },
+    {
+      "id": "irregular-yo-present",
+      "units": [
+        50
+      ],
+      "level": "A1",
+      "band": "Present tense system",
+      "requires": [
+        "stem-changers"
+      ]
+    },
+    {
+      "id": "hay-impersonal",
+      "units": [
+        46,
+        47
+      ],
+      "level": "A1",
+      "band": "Present tense system",
+      "requires": [
+        "regular-present"
+      ]
+    },
+    {
+      "id": "present-uses",
+      "units": [
+        51,
+        52
+      ],
+      "level": "A2",
+      "band": "Present tense system",
+      "requires": [
+        "hay-impersonal"
+      ]
+    },
+    {
+      "id": "reflexive-verbs",
+      "units": [
+        53,
+        54
+      ],
+      "level": "A1",
+      "band": "Present tense system",
+      "requires": [
+        "regular-present"
+      ]
+    },
+    {
+      "id": "gustar-verbs",
+      "units": [
+        55
+      ],
+      "level": "A2",
+      "band": "Present tense system",
+      "requires": [
+        "indirect-object-pronouns"
+      ]
+    },
+    {
+      "id": "estar-progressive",
+      "units": [
+        56,
+        57
+      ],
+      "level": "A2",
+      "band": "Present tense system",
+      "requires": [
+        "gustar-verbs"
+      ]
+    },
+    {
+      "id": "preterite-regular",
+      "units": [
+        58
+      ],
+      "level": "A2",
+      "band": "Past tenses",
+      "requires": [
+        "regular-present"
+      ]
+    },
+    {
+      "id": "preterite-irregulars",
+      "units": [
+        59
+      ],
+      "level": "A2",
+      "band": "Past tenses",
+      "requires": [
+        "preterite-regular"
+      ]
+    },
+    {
+      "id": "present-perfect",
+      "units": [
+        60,
+        61
+      ],
+      "level": "A2",
+      "band": "Past tenses",
+      "requires": [
+        "preterite-irregulars"
+      ]
+    },
+    {
+      "id": "perfect-vs-preterite",
+      "units": [
+        62
+      ],
+      "level": "B1",
+      "band": "Past tenses",
+      "requires": [
+        "present-perfect"
+      ]
+    },
+    {
+      "id": "imperfect",
+      "units": [
+        63
+      ],
+      "level": "A2",
+      "band": "Past tenses",
+      "requires": [
+        "preterite-regular"
+      ]
+    },
+    {
+      "id": "preterite-vs-imperfect",
+      "units": [
+        64,
+        65
+      ],
+      "level": "B1",
+      "band": "Past tenses",
+      "requires": [
+        "preterite-irregulars",
+        "imperfect"
+      ]
+    },
+    {
+      "id": "pluscuamperfecto",
+      "units": [
+        66
+      ],
+      "level": "B1",
+      "band": "Past tenses",
+      "requires": [
+        "preterite-vs-imperfect"
+      ]
+    },
+    {
+      "id": "ir-a-future",
+      "units": [
+        69
+      ],
+      "level": "A1",
+      "band": "Future & conditional",
+      "requires": [
+        "basic-power-verbs"
+      ]
+    },
+    {
+      "id": "future-simple",
+      "units": [
+        67,
+        68
+      ],
+      "level": "A2",
+      "band": "Future & conditional",
+      "requires": [
+        "regular-present"
+      ]
+    },
+    {
+      "id": "future-forms-contrast",
+      "units": [
+        70
+      ],
+      "level": "B1",
+      "band": "Future & conditional",
+      "requires": [
+        "future-simple"
+      ]
+    },
+    {
+      "id": "conditional-simple",
+      "units": [
+        71,
+        72
+      ],
+      "level": "A2",
+      "band": "Future & conditional",
+      "requires": [
+        "future-simple"
+      ]
+    },
+    {
+      "id": "tu-commands",
+      "units": [
+        73,
+        74
+      ],
+      "level": "A2",
+      "band": "Imperative",
+      "requires": [
+        "regular-present"
+      ]
+    },
+    {
+      "id": "irregular-commands",
+      "units": [
+        75,
+        76
+      ],
+      "level": "A2",
+      "band": "Imperative",
+      "requires": [
+        "tu-commands"
+      ]
+    },
+    {
+      "id": "reflexive-commands",
+      "units": [
+        77
+      ],
+      "level": "A2",
+      "band": "Imperative",
+      "requires": [
+        "reflexive-verbs"
+      ]
+    },
+    {
+      "id": "commands-pronouns",
+      "units": [
+        39,
+        78
+      ],
+      "level": "A2",
+      "band": "Imperative",
+      "requires": [
+        "combined-object-pronouns"
+      ]
+    },
+    {
+      "id": "subjunctive-regular",
+      "units": [
+        79
+      ],
+      "level": "B1",
+      "band": "Subjunctive",
+      "requires": [
+        "regular-present"
+      ]
+    },
+    {
+      "id": "subjunctive-irregular",
+      "units": [
+        80,
+        81
+      ],
+      "level": "B1",
+      "band": "Subjunctive",
+      "requires": [
+        "subjunctive-regular"
+      ]
+    },
+    {
+      "id": "subjunctive-wishes",
+      "units": [
+        84,
+        86
+      ],
+      "level": "B1",
+      "band": "Subjunctive",
+      "requires": [
+        "subjunctive-irregular"
+      ]
+    },
+    {
+      "id": "subjunctive-probability",
+      "units": [
+        85
+      ],
+      "level": "B1",
+      "band": "Subjunctive",
+      "requires": [
+        "subjunctive-wishes"
+      ]
+    },
+    {
+      "id": "indicative-vs-subjunctive",
+      "units": [
+        87
+      ],
+      "level": "B1",
+      "band": "Subjunctive",
+      "requires": [
+        "subjunctive-probability"
+      ]
+    },
+    {
+      "id": "imperfect-subjunctive",
+      "units": [
+        82,
+        83
+      ],
+      "level": "B2",
+      "band": "Subjunctive",
+      "requires": [
+        "subjunctive-irregular",
+        "imperfect"
+      ]
+    },
+    {
+      "id": "conditionals-real",
+      "units": [
+        91
+      ],
+      "level": "B1",
+      "band": "Subjunctive",
+      "requires": [
+        "future-simple"
+      ]
+    },
+    {
+      "id": "conditionals-unreal",
+      "units": [
+        92
+      ],
+      "level": "B2",
+      "band": "Subjunctive",
+      "requires": [
+        "imperfect-subjunctive",
+        "conditional-simple"
+      ]
+    },
+    {
+      "id": "infinitive-vs-subjunctive",
+      "units": [
+        97
+      ],
+      "level": "B1",
+      "band": "Subjunctive",
+      "requires": [
+        "conditionals-unreal"
+      ]
+    },
+    {
+      "id": "reported-speech",
+      "units": [
+        88,
+        89
+      ],
+      "level": "B2",
+      "band": "Subjunctive",
+      "requires": [
+        "infinitive-vs-subjunctive"
+      ]
+    },
+    {
+      "id": "reported-requests",
+      "units": [
+        90
+      ],
+      "level": "B2",
+      "band": "Subjunctive",
+      "requires": [
+        "reported-speech"
+      ]
+    },
+    {
+      "id": "infinitive-uses",
+      "units": [
+        93,
+        94,
+        95,
+        96
+      ],
+      "level": "B1",
+      "band": "Non-finite forms",
+      "requires": [
+        "regular-present"
+      ]
+    },
+    {
+      "id": "gerund-uses",
+      "units": [
+        98
+      ],
+      "level": "B1",
+      "band": "Non-finite forms",
+      "requires": [
+        "infinitive-uses"
+      ]
+    },
+    {
+      "id": "participle-uses",
+      "units": [
+        99
+      ],
+      "level": "B1",
+      "band": "Non-finite forms",
+      "requires": [
+        "gerund-uses"
+      ]
+    },
+    {
+      "id": "adverbs-place-time",
+      "units": [
+        100,
+        101,
+        102
+      ],
+      "level": "A2",
+      "band": "Adverbs",
+      "requires": []
+    },
+    {
+      "id": "frequency-adverbs",
+      "units": [
+        103
+      ],
+      "level": "A2",
+      "band": "Adverbs",
+      "requires": [
+        "adverbs-place-time"
+      ]
+    },
+    {
+      "id": "quantity-adverbs",
+      "units": [
+        104,
+        105
+      ],
+      "level": "A2",
+      "band": "Adverbs",
+      "requires": [
+        "frequency-adverbs"
+      ]
+    },
+    {
+      "id": "manner-adverbs",
+      "units": [
+        106,
+        107
+      ],
+      "level": "A2",
+      "band": "Adverbs",
+      "requires": [
+        "quantity-adverbs"
+      ]
+    },
+    {
+      "id": "negation-words",
+      "units": [
+        108,
+        109
+      ],
+      "level": "A1",
+      "band": "Adverbs",
+      "requires": [
+        "regular-present"
+      ]
+    },
+    {
+      "id": "core-prepositions",
+      "units": [
+        110,
+        111,
+        113
+      ],
+      "level": "A1",
+      "band": "Prepositions & connectors",
+      "requires": [
+        "articles-agreement"
+      ]
+    },
+    {
+      "id": "place-prepositions",
+      "units": [
+        112
+      ],
+      "level": "A2",
+      "band": "Prepositions & connectors",
+      "requires": [
+        "core-prepositions"
+      ]
+    },
+    {
+      "id": "por-vs-para",
+      "units": [
+        114
+      ],
+      "level": "B1",
+      "band": "Prepositions & connectors",
+      "requires": [
+        "core-prepositions"
+      ]
+    },
+    {
+      "id": "verb-prepositions",
+      "units": [
+        115
+      ],
+      "level": "B1",
+      "band": "Prepositions & connectors",
+      "requires": [
+        "por-vs-para"
+      ]
+    },
+    {
+      "id": "connectors",
+      "units": [
+        116
+      ],
+      "level": "A2",
+      "band": "Prepositions & connectors",
+      "requires": [
+        "verb-prepositions"
+      ]
+    },
+    {
+      "id": "purpose-clauses",
+      "units": [
+        117
+      ],
+      "level": "B1",
+      "band": "Subordinate clauses",
+      "requires": [
+        "subjunctive-regular",
+        "connectors"
+      ]
+    },
+    {
+      "id": "time-clauses",
+      "units": [
+        118
+      ],
+      "level": "B1",
+      "band": "Subordinate clauses",
+      "requires": [
+        "subjunctive-regular"
+      ]
+    },
+    {
+      "id": "cause-clauses",
+      "units": [
+        119
+      ],
+      "level": "B1",
+      "band": "Subordinate clauses",
+      "requires": [
+        "time-clauses"
+      ]
+    },
+    {
+      "id": "concession-clauses",
+      "units": [
+        120
+      ],
+      "level": "B2",
+      "band": "Subordinate clauses",
+      "requires": [
+        "cause-clauses"
+      ]
+    },
+    {
+      "id": "consequence-clauses",
+      "units": [
+        121
+      ],
+      "level": "B1",
+      "band": "Subordinate clauses",
+      "requires": [
+        "concession-clauses"
+      ]
+    },
+    {
+      "id": "impersonal-sentences",
+      "units": [
+        122
+      ],
+      "level": "B1",
+      "band": "Subordinate clauses",
+      "requires": [
+        "consequence-clauses"
+      ]
+    },
+    {
+      "id": "accent-rules",
+      "units": [
+        123,
+        124
+      ],
+      "level": "A1",
+      "band": "Orthography",
+      "requires": [
+        "pronunciation-stress"
+      ]
+    },
+    {
+      "id": "capitalization",
+      "units": [
+        125
+      ],
+      "level": "A1",
+      "band": "Orthography",
+      "requires": [
+        "accent-rules"
+      ]
+    },
+    {
+      "id": "vos-forms",
+      "units": [
+        126
+      ],
+      "level": "B2",
+      "band": "Orthography",
+      "requires": [
+        "capitalization"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "cognates-gender",
+      "to": "noun-gender-basics"
+    },
+    {
+      "from": "noun-gender-basics",
+      "to": "indefinite-article"
+    },
+    {
+      "from": "indefinite-article",
+      "to": "article-absence-contrast"
+    },
+    {
+      "from": "article-absence-contrast",
+      "to": "definite-article-uses"
+    },
+    {
+      "from": "definite-article-uses",
+      "to": "noun-pronominalization"
+    },
+    {
+      "from": "noun-pronominalization",
+      "to": "demonstratives"
+    },
+    {
+      "from": "articles-agreement",
+      "to": "adjectives-agreement"
+    },
+    {
+      "from": "adjectives-agreement",
+      "to": "comparative-adjectives"
+    },
+    {
+      "from": "comparative-adjectives",
+      "to": "superlative-adjectives"
+    },
+    {
+      "from": "superlative-adjectives",
+      "to": "possessives"
+    },
+    {
+      "from": "possessives",
+      "to": "indefinite-determiners"
+    },
+    {
+      "from": "indefinite-determiners",
+      "to": "quantity-words"
+    },
+    {
+      "from": "quantity-words",
+      "to": "comparison-with-nouns"
+    },
+    {
+      "from": "numbers-cardinals",
+      "to": "numbers-ordinals"
+    },
+    {
+      "from": "subject-pronouns-ser",
+      "to": "interrogatives"
+    },
+    {
+      "from": "interrogatives",
+      "to": "exclamations"
+    },
+    {
+      "from": "interrogatives",
+      "to": "relative-clauses"
+    },
+    {
+      "from": "regular-present",
+      "to": "relative-clauses"
+    },
+    {
+      "from": "articles-agreement",
+      "to": "direct-object-pronouns"
+    },
+    {
+      "from": "regular-present",
+      "to": "direct-object-pronouns"
+    },
+    {
+      "from": "direct-object-pronouns",
+      "to": "indirect-object-pronouns"
+    },
+    {
+      "from": "indirect-object-pronouns",
+      "to": "combined-object-pronouns"
+    },
+    {
+      "from": "combined-object-pronouns",
+      "to": "reflexive-pronouns"
+    },
+    {
+      "from": "reflexive-pronouns",
+      "to": "prepositional-pronouns"
+    },
+    {
+      "from": "subject-pronouns-ser",
+      "to": "regular-present"
+    },
+    {
+      "from": "regular-present",
+      "to": "stem-changers"
+    },
+    {
+      "from": "stem-changers",
+      "to": "irregular-yo-present"
+    },
+    {
+      "from": "regular-present",
+      "to": "hay-impersonal"
+    },
+    {
+      "from": "hay-impersonal",
+      "to": "present-uses"
+    },
+    {
+      "from": "regular-present",
+      "to": "reflexive-verbs"
+    },
+    {
+      "from": "indirect-object-pronouns",
+      "to": "gustar-verbs"
+    },
+    {
+      "from": "gustar-verbs",
+      "to": "estar-progressive"
+    },
+    {
+      "from": "regular-present",
+      "to": "preterite-regular"
+    },
+    {
+      "from": "preterite-regular",
+      "to": "preterite-irregulars"
+    },
+    {
+      "from": "preterite-irregulars",
+      "to": "present-perfect"
+    },
+    {
+      "from": "present-perfect",
+      "to": "perfect-vs-preterite"
+    },
+    {
+      "from": "preterite-regular",
+      "to": "imperfect"
+    },
+    {
+      "from": "preterite-irregulars",
+      "to": "preterite-vs-imperfect"
+    },
+    {
+      "from": "imperfect",
+      "to": "preterite-vs-imperfect"
+    },
+    {
+      "from": "preterite-vs-imperfect",
+      "to": "pluscuamperfecto"
+    },
+    {
+      "from": "basic-power-verbs",
+      "to": "ir-a-future"
+    },
+    {
+      "from": "regular-present",
+      "to": "future-simple"
+    },
+    {
+      "from": "future-simple",
+      "to": "future-forms-contrast"
+    },
+    {
+      "from": "future-simple",
+      "to": "conditional-simple"
+    },
+    {
+      "from": "regular-present",
+      "to": "tu-commands"
+    },
+    {
+      "from": "tu-commands",
+      "to": "irregular-commands"
+    },
+    {
+      "from": "reflexive-verbs",
+      "to": "reflexive-commands"
+    },
+    {
+      "from": "combined-object-pronouns",
+      "to": "commands-pronouns"
+    },
+    {
+      "from": "regular-present",
+      "to": "subjunctive-regular"
+    },
+    {
+      "from": "subjunctive-regular",
+      "to": "subjunctive-irregular"
+    },
+    {
+      "from": "subjunctive-irregular",
+      "to": "subjunctive-wishes"
+    },
+    {
+      "from": "subjunctive-wishes",
+      "to": "subjunctive-probability"
+    },
+    {
+      "from": "subjunctive-probability",
+      "to": "indicative-vs-subjunctive"
+    },
+    {
+      "from": "subjunctive-irregular",
+      "to": "imperfect-subjunctive"
+    },
+    {
+      "from": "imperfect",
+      "to": "imperfect-subjunctive"
+    },
+    {
+      "from": "future-simple",
+      "to": "conditionals-real"
+    },
+    {
+      "from": "imperfect-subjunctive",
+      "to": "conditionals-unreal"
+    },
+    {
+      "from": "conditional-simple",
+      "to": "conditionals-unreal"
+    },
+    {
+      "from": "conditionals-unreal",
+      "to": "infinitive-vs-subjunctive"
+    },
+    {
+      "from": "infinitive-vs-subjunctive",
+      "to": "reported-speech"
+    },
+    {
+      "from": "reported-speech",
+      "to": "reported-requests"
+    },
+    {
+      "from": "regular-present",
+      "to": "infinitive-uses"
+    },
+    {
+      "from": "infinitive-uses",
+      "to": "gerund-uses"
+    },
+    {
+      "from": "gerund-uses",
+      "to": "participle-uses"
+    },
+    {
+      "from": "adverbs-place-time",
+      "to": "frequency-adverbs"
+    },
+    {
+      "from": "frequency-adverbs",
+      "to": "quantity-adverbs"
+    },
+    {
+      "from": "quantity-adverbs",
+      "to": "manner-adverbs"
+    },
+    {
+      "from": "regular-present",
+      "to": "negation-words"
+    },
+    {
+      "from": "articles-agreement",
+      "to": "core-prepositions"
+    },
+    {
+      "from": "core-prepositions",
+      "to": "place-prepositions"
+    },
+    {
+      "from": "core-prepositions",
+      "to": "por-vs-para"
+    },
+    {
+      "from": "por-vs-para",
+      "to": "verb-prepositions"
+    },
+    {
+      "from": "verb-prepositions",
+      "to": "connectors"
+    },
+    {
+      "from": "subjunctive-regular",
+      "to": "purpose-clauses"
+    },
+    {
+      "from": "connectors",
+      "to": "purpose-clauses"
+    },
+    {
+      "from": "subjunctive-regular",
+      "to": "time-clauses"
+    },
+    {
+      "from": "time-clauses",
+      "to": "cause-clauses"
+    },
+    {
+      "from": "cause-clauses",
+      "to": "concession-clauses"
+    },
+    {
+      "from": "concession-clauses",
+      "to": "consequence-clauses"
+    },
+    {
+      "from": "consequence-clauses",
+      "to": "impersonal-sentences"
+    },
+    {
+      "from": "pronunciation-stress",
+      "to": "accent-rules"
+    },
+    {
+      "from": "accent-rules",
+      "to": "capitalization"
+    },
+    {
+      "from": "capitalization",
+      "to": "vos-forms"
+    }
+  ],
+  "unitToConcept": {
+    "1": "noun-gender-basics",
+    "2": "noun-gender-basics",
+    "3": "articles-agreement",
+    "4": "indefinite-article",
+    "5": "article-absence-contrast",
+    "6": "articles-agreement",
+    "7": "article-absence-contrast",
+    "8": "definite-article-uses",
+    "9": "definite-article-uses",
+    "10": "definite-article-uses",
+    "11": "noun-pronominalization",
+    "12": "demonstratives",
+    "13": "adjectives-agreement",
+    "14": "adjectives-agreement",
+    "15": "comparative-adjectives",
+    "16": "comparative-adjectives",
+    "17": "superlative-adjectives",
+    "18": "possessives",
+    "19": "possessives",
+    "20": "indefinite-determiners",
+    "21": "indefinite-determiners",
+    "22": "quantity-words",
+    "23": "quantity-words",
+    "24": "comparison-with-nouns",
+    "25": "numbers-cardinals",
+    "26": "numbers-cardinals",
+    "27": "numbers-ordinals",
+    "28": "relative-clauses",
+    "29": "relative-clauses",
+    "30": "interrogatives",
+    "31": "interrogatives",
+    "32": "interrogatives",
+    "33": "exclamations",
+    "34": "subject-pronouns-ser",
+    "35": "direct-object-pronouns",
+    "36": "indirect-object-pronouns",
+    "37": "combined-object-pronouns",
+    "38": "combined-object-pronouns",
+    "39": "commands-pronouns",
+    "40": "reflexive-pronouns",
+    "41": "prepositional-pronouns",
+    "42": "subject-pronouns-ser",
+    "43": "estar-vs-ser",
+    "44": "estar-vs-ser",
+    "45": "basic-power-verbs",
+    "46": "hay-impersonal",
+    "47": "hay-impersonal",
+    "48": "regular-present",
+    "49": "stem-changers",
+    "50": "irregular-yo-present",
+    "51": "present-uses",
+    "52": "present-uses",
+    "53": "reflexive-verbs",
+    "54": "reflexive-verbs",
+    "55": "gustar-verbs",
+    "56": "estar-progressive",
+    "57": "estar-progressive",
+    "58": "preterite-regular",
+    "59": "preterite-irregulars",
+    "60": "present-perfect",
+    "61": "present-perfect",
+    "62": "perfect-vs-preterite",
+    "63": "imperfect",
+    "64": "preterite-vs-imperfect",
+    "65": "preterite-vs-imperfect",
+    "66": "pluscuamperfecto",
+    "67": "future-simple",
+    "68": "future-simple",
+    "69": "ir-a-future",
+    "70": "future-forms-contrast",
+    "71": "conditional-simple",
+    "72": "conditional-simple",
+    "73": "tu-commands",
+    "74": "tu-commands",
+    "75": "irregular-commands",
+    "76": "irregular-commands",
+    "77": "reflexive-commands",
+    "78": "commands-pronouns",
+    "79": "subjunctive-regular",
+    "80": "subjunctive-irregular",
+    "81": "subjunctive-irregular",
+    "82": "imperfect-subjunctive",
+    "83": "imperfect-subjunctive",
+    "84": "subjunctive-wishes",
+    "85": "subjunctive-probability",
+    "86": "subjunctive-wishes",
+    "87": "indicative-vs-subjunctive",
+    "88": "reported-speech",
+    "89": "reported-speech",
+    "90": "reported-requests",
+    "91": "conditionals-real",
+    "92": "conditionals-unreal",
+    "93": "infinitive-uses",
+    "94": "infinitive-uses",
+    "95": "infinitive-uses",
+    "96": "infinitive-uses",
+    "97": "infinitive-vs-subjunctive",
+    "98": "gerund-uses",
+    "99": "participle-uses",
+    "100": "adverbs-place-time",
+    "101": "adverbs-place-time",
+    "102": "adverbs-place-time",
+    "103": "frequency-adverbs",
+    "104": "quantity-adverbs",
+    "105": "quantity-adverbs",
+    "106": "manner-adverbs",
+    "107": "manner-adverbs",
+    "108": "negation-words",
+    "109": "negation-words",
+    "110": "core-prepositions",
+    "111": "core-prepositions",
+    "112": "place-prepositions",
+    "113": "core-prepositions",
+    "114": "por-vs-para",
+    "115": "verb-prepositions",
+    "116": "connectors",
+    "117": "purpose-clauses",
+    "118": "time-clauses",
+    "119": "cause-clauses",
+    "120": "concession-clauses",
+    "121": "consequence-clauses",
+    "122": "impersonal-sentences",
+    "123": "accent-rules",
+    "124": "accent-rules",
+    "125": "capitalization",
+    "126": "vos-forms"
+  }
+}

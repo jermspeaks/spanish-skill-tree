@@ -40,6 +40,17 @@ for (const m of opf.matchAll(/<item\s+[^>]*>/g)) {
 }
 const spine = [...opf.matchAll(/<itemref\s+[^>]*idref="([^"]+)"/g)].map((m) => m[1]);
 
+// --- HTML helpers ---
+const decode = (s) =>
+  s
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, n) => String.fromCodePoint(parseInt(n, 16)));
+
 // --- parse the epub's own Contents page for titles + TOC descriptions ---
 // Structure: <div class="toc_chap"><a href="FILE">TITLE</a></div> followed by
 // an optional <p class="toc">DESCRIPTION</p>.
@@ -57,16 +68,6 @@ const tocBySrc = new Map();
 }
 
 // --- HTML → text ---
-const decode = (s) =>
-  s
-    .replace(/&nbsp;/g, " ")
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
-    .replace(/&#x([0-9a-fA-F]+);/g, (_, n) => String.fromCodePoint(parseInt(n, 16)));
-
 const htmlToText = (html) => {
   let s = html
     .replace(/<(script|style)[\s\S]*?<\/\1>/gi, "")
@@ -99,7 +100,7 @@ for (const id of spine) {
 
   const tocEntry = tocBySrc.get(key);
   const title = tocEntry?.title ?? (text.split("\n")[0] || key).slice(0, 80);
-  const isLesson = /^c\d/.test(key); // chapter files: c01..c45 + "Test Your Progress"
+  const isLesson = /_c\d\d_r1\.htm$/.test(key); // chapter files: c01..c45
   lessons.push({
     order: lessons.length + 1,
     src: key,

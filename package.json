@@ -14,10 +14,17 @@
     "db:migrate:local": "wrangler d1 migrations apply spanish-db --local",
     "db:migrate:remote": "wrangler d1 migrations apply spanish-db --remote",
     "typecheck": "tsc -b",
-    "test": "vitest run"
+    "test": "vitest run",
+    "extract:madrigal": "node scripts/extract/extract-madrigal.mjs",
+    "extract:a1b2": "node scripts/extract/extract-gramatica-a1b2.mjs",
+    "extract:c1c2": "sh scripts/extract/ocr-gramatica-c1c2.sh && node scripts/extract/extract-gramatica-c1c2.mjs",
+    "harvest:vocab": "node scripts/extract/harvest-madrigal-vocab.mjs",
+    "extract:all": "npm run extract:madrigal && npm run extract:a1b2 && npm run harvest:vocab && npm run content:drafts",
+    "content:drafts": "node scripts/extract/build-source-map.mjs && node scripts/extract/build-draft-lessons.mjs"
   },
   "dependencies": {
     "hono": "^4.11.1",
+    "marked": "^18.4.0",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
     "zod": "^4.1.13"
@@ -27,6 +34,7 @@
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.1.1",
+    "playwright-core": "^1.65.2",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
     "vite": "^7.0.0",

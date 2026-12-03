@@ -1,6 +1,7 @@
 import { Hono } from "hono";
 import { z } from "zod";
 import type { AppEnv } from "../middleware/access";
+import type { GraphNode, GraphNodeStatus } from "../../shared/graph";
 
 export const graphRoutes = new Hono<AppEnv>();
 
@@ -22,23 +23,6 @@ const progressRowSchema = z.object({
   status: z.string(),
   mastery: z.number(),
 });
-
-export type GraphNodeStatus =
-  | "locked"
-  | "available"
-  | "in_progress"
-  | "mastered";
-
-export type GraphNode = {
-  id: string;
-  title: string;
-  summary: string;
-  kind: string;
-  sortKey: number;
-  prereqs: string[];
-  status: GraphNodeStatus;
-  mastery: number;
-};
 
 /**
  * The star path payload: nodes + prerequisite edges + computed status.
@@ -103,5 +87,8 @@ graphRoutes.get("/api/graph", async (c) => {
     };
   });
 
-  return c.json({ nodes, edges });
+  return c.json({
+    nodes,
+    edges: edges.map((e) => ({ from: e.from_concept, to: e.to_concept })),
+  });
 });

@@ -1,0 +1,130 @@
+.lesson {
+  max-width: 46rem;
+}
+
+.back {
+  color: #6b7385;
+  text-decoration: none;
+  font-size: 0.85rem;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.back:hover {
+  color: #9ec9ff;
+}
+
+.lesson header {
+  margin-bottom: 1.5rem;
+}
+
+.kind {
+  display: inline-block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid #2c3547;
+  color: #8b93a7;
+  margin-bottom: 0.5rem;
+}
+
+.lesson h1 {
+  margin: 0 0 0.4rem;
+  color: #ffd75e;
+}
+
+.lesson .summary {
+  color: #9aa2b5;
+  margin: 0;
+}
+
+.lesson-body {
+  line-height: 1.65;
+  font-size: 0.95rem;
+}
+
+.lesson-body h2 {
+  color: #e8ecf5;
+  margin-top: 1.8rem;
+}
+
+.lesson-body code {
+  background: #1a2030;
+  padding: 0.1em 0.35em;
+  border-radius: 5px;
+  font-size: 0.88em;
+}
+
+.lesson-body table {
+  border-collapse: collapse;
+  margin: 0.8rem 0;
+  font-size: 0.9rem;
+}
+
+.lesson-body th,
+.lesson-body td {
+  border: 1px solid #232a38;
+  padding: 0.35rem 0.7rem;
+  text-align: left;
+}
+
+.lesson-body th {
+  background: #131826;
+}
+
+.examples .es {
+  display: block;
+  color: #ffd75e;
+}
+
+.examples .en {
+  display: block;
+  color: #8b93a7;
+  font-size: 0.88rem;
+}
+
+.examples ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.lesson section {
+  margin-top: 1.8rem;
+}
+
+.lesson section h2 {
+  font-size: 1rem;
+  color: #8b93a7;
+}
+
+.vocab table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.vocab th,
+.vocab td {
+  border: 1px solid #232a38;
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+
+.vocab th {
+  background: #131826;
+  color: #8b93a7;
+  font-weight: 500;
+}
+
+.vocab .term {
+  color: #ffd75e;
+}
+
+.vocab .example {
+  color: #9aa2b5;
+}

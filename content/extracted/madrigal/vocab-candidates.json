@@ -1,0 +1,10931 @@
+{
+  "count": 1159,
+  "candidates": [
+    {
+      "term": "el mono",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el actor",
+      "article": "el",
+      "category": "I",
+      "englishHint": "actor",
+      "lessons": [
+        1,
+        2,
+        6,
+        15
+      ]
+    },
+    {
+      "term": "un actor",
+      "article": "un",
+      "category": "I",
+      "englishHint": "actor",
+      "lessons": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "term": "el doctor",
+      "article": "el",
+      "category": "I",
+      "englishHint": null,
+      "lessons": [
+        1,
+        2,
+        6,
+        7,
+        9,
+        0,
+        12,
+        14,
+        15,
+        17,
+        20,
+        32,
+        33,
+        38
+      ]
+    },
+    {
+      "term": "un tractor",
+      "article": "un",
+      "category": "I",
+      "englishHint": null,
+      "lessons": [
+        1,
+        35
+      ]
+    },
+    {
+      "term": "el color",
+      "article": "el",
+      "category": "I",
+      "englishHint": null,
+      "lessons": [
+        1,
+        14
+      ]
+    },
+    {
+      "term": "el error",
+      "article": "el",
+      "category": "I",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "un profesor",
+      "article": "un",
+      "category": "I",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el conducto",
+      "article": "el",
+      "category": "I",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el favor",
+      "article": "el",
+      "category": "I",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "un inventor",
+      "article": "un",
+      "category": "I",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el animal",
+      "article": "el",
+      "category": "II",
+      "englishHint": "animal",
+      "lessons": [
+        1,
+        2,
+        14
+      ]
+    },
+    {
+      "term": "el criminal",
+      "article": "el",
+      "category": "II",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el canal",
+      "article": "el",
+      "category": "II",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el cable",
+      "article": "el",
+      "category": "III",
+      "englishHint": "cable",
+      "lessons": [
+        1,
+        2,
+        13,
+        18,
+        27,
+        34
+      ]
+    },
+    {
+      "term": "el público",
+      "article": "el",
+      "category": "IV",
+      "englishHint": "public",
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el atlántico",
+      "article": "el",
+      "category": "IV",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el presidente",
+      "article": "el",
+      "category": "V",
+      "englishHint": "president",
+      "lessons": [
+        1,
+        2,
+        6,
+        9,
+        23
+      ]
+    },
+    {
+      "term": "el accidente",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1,
+        13,
+        18
+      ]
+    },
+    {
+      "term": "el elefante",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el cliente",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el tenor",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el conductor",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1,
+        2,
+        9,
+        11,
+        32
+      ]
+    },
+    {
+      "term": "el restaurante",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1,
+        2,
+        9,
+        28
+      ]
+    },
+    {
+      "term": "el hotel",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1,
+        2,
+        26
+      ]
+    },
+    {
+      "term": "el estudiante",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1,
+        2,
+        13
+      ]
+    },
+    {
+      "term": "el profesor",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1,
+        6,
+        7,
+        9,
+        12
+      ]
+    },
+    {
+      "term": "el inventor",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el general",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1,
+        6,
+        7
+      ]
+    },
+    {
+      "term": "el agente",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1,
+        13
+      ]
+    },
+    {
+      "term": "el paciente",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1,
+        9
+      ]
+    },
+    {
+      "term": "el permanente",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el tractor",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1,
+        0,
+        14
+      ]
+    },
+    {
+      "term": "el hospital",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1,
+        2,
+        9
+      ]
+    },
+    {
+      "term": "el senador",
+      "article": "el",
+      "category": "I",
+      "englishHint": "senator",
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el instrumento",
+      "article": "el",
+      "category": "V",
+      "englishHint": "instrument",
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el implemento",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el linimento",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el temperamento",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el monumento",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1,
+        8
+      ]
+    },
+    {
+      "term": "el fragmento",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el suplemento",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el armamento",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el testamento",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el sacramento",
+      "article": "el",
+      "category": "V",
+      "englishHint": null,
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "term": "el pianista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": "pianist",
+      "lessons": [
+        2,
+        6
+      ]
+    },
+    {
+      "term": "el oculista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2,
+        7
+      ]
+    },
+    {
+      "term": "un artista",
+      "article": "un",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el violinista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el capitalista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "un novelista",
+      "article": "un",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el dentista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "term": "el comunista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "un optimista",
+      "article": "un",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la acción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": "action",
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la descripción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la civilización",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la cooperación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la admiración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la circulación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la distribución",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la anticipación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la constitución",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "una invitación",
+      "article": "una",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la exageración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la generación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la institución",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el programa",
+      "article": "el",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        5,
+        14,
+        27
+      ]
+    },
+    {
+      "term": "el rosbif",
+      "article": "el",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el biftec",
+      "article": "el",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el artista",
+      "article": "el",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el novelista",
+      "article": "el",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el capitalists",
+      "article": "el",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "un pesimista",
+      "article": "un",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "un animal",
+      "article": "un",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el socialista",
+      "article": "el",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el optimista",
+      "article": "el",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "un doctor",
+      "article": "un",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "un dentista",
+      "article": "un",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "un cable",
+      "article": "un",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        14,
+        34,
+        35
+      ]
+    },
+    {
+      "term": "la conversación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        3,
+        8,
+        13,
+        18,
+        19,
+        23,
+        24
+      ]
+    },
+    {
+      "term": "una conversación",
+      "article": "una",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        25
+      ]
+    },
+    {
+      "term": "la opinión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "una opinión",
+      "article": "una",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la celebración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "term": "una celebración",
+      "article": "una",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la nación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": "nation",
+      "lessons": [
+        2,
+        14
+      ]
+    },
+    {
+      "term": "la información",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "una institución",
+      "article": "una",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la operación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "una indicación",
+      "article": "una",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la preparación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "term": "una composición",
+      "article": "una",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        13,
+        14,
+        17
+      ]
+    },
+    {
+      "term": "la producción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "una acción",
+      "article": "una",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la construcción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "una reacción",
+      "article": "una",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la confusión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "una comisión",
+      "article": "una",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la conclusión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "una discusión",
+      "article": "una",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la confesión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "una decisión",
+      "article": "una",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el idealista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la lista",
+      "article": "la",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el materialista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el metodista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el economista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el evangelista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el modernista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el naturalista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el moralista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el guitarrista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la florista",
+      "article": "la",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el publicista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el pugilista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el oportunista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el reservista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el organista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el telegrafista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el pacifista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el turista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "el pesimista",
+      "article": "el",
+      "category": "VI",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la combinación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": "combination",
+      "lessons": [
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "term": "la abreviación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la complexión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la abstención",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la composición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8,
+        27
+      ]
+    },
+    {
+      "term": "la abstracción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la compresión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la compulsión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la adhesión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la comunicación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la administración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la concentración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la concepción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la adopción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la concesión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la adulación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la ambición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la condición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la amputación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la confirmación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la asociación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la atención",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la congesción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la automación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la conglomeración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la aversión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la congregación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la aviación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la conjugación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la capitulación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la consideración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la consolación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la constelación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la clasificación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la coagulación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la contagión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la colaboración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la continuación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la colección",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la contradicción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la comisión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la contribución",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la compasión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la conversión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la compensación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la convicción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la convulsión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la diversión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la división",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la coordinación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la duplicación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la corrupción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la edición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la creación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la elección",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la cultivación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la elevación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la decisión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la eliminación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la declaración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la emoción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la decoración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la evaporación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la dedicación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la evasión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la deducción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la definición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la excavación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la degeneración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la excepción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la degradación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la exclamación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la deliberación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la exhibición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la depresión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la expansión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la expedición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la desolación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la explosión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        19
+      ]
+    },
+    {
+      "term": "la determinación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la exportación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la devoción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la exposición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la dicción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la expresión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la digesción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la extensión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la dimensión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la federación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la dirección",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        30
+      ]
+    },
+    {
+      "term": "la formación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la discreción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la discusión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la ilusión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la distinción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la ilustración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la distracción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la imaginación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la imitación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la implicación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la meditación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la impresión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la mención",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la inauguración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la misión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la inclinación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la moderación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la indicación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la multiplicación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la indigesción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la munición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la indiscreción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la infección",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la navegación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la inflamación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la nutrición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la obligación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la initiación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la observación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la inoculación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la obsesión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la inscripción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la obstrucción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la insinuación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la ocasión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la inspección",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la ocupación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la inspiración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la instalación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la oposición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la instrucción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la opresión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la intención",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la organización",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la intervención",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la ovación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la introducción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la participación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la intuición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la pasión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la invasión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la penetración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la invención",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la pensión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la investigación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la perfección",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la invitación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        3,
+        8,
+        12
+      ]
+    },
+    {
+      "term": "la persecución",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la irrigación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la persuasión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la irritación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la petición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la legión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la posesión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la liberación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la posición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la limitación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la precisión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la lubricación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la preocupación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la manipulación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la mansión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la preposición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la presentación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "term": "la reservación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la preservación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la resolución",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la pretensión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la reunión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la prevención",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la revelación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la procesión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la revolución",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la proclamación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la rotación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la satisfacción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la profesión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la saturación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la pronunciación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la sección",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la propagación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la seducción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la proporción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la selección",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la proposición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la sensación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la propulsión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la separación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la protección",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la sesión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la provisión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la situación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8,
+        0,
+        34
+      ]
+    },
+    {
+      "term": "la publicación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la solución",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la radiación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la subscripción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la reacción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la superstición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la rebelión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la suposición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la recepción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la tensión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la recomendación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la tracción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la recreación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la tradición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la reducción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la transacción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la reelección",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la transcripción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la reflexión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la transformación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la ref",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la transportación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la región",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la vacación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la relación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la variación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la religión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la vegetación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la remuneración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la veneración",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la repetición",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la ventilación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la representación",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2,
+        8
+      ]
+    },
+    {
+      "term": "la versión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la reproducción",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la visión",
+      "article": "la",
+      "category": "VIII",
+      "englishHint": null,
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "term": "la casa",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        3,
+        0,
+        13,
+        14,
+        15,
+        17,
+        24,
+        25,
+        27,
+        28,
+        31,
+        34,
+        37,
+        39,
+        41,
+        42,
+        45
+      ]
+    },
+    {
+      "term": "la lección",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        3,
+        8,
+        11,
+        12,
+        13,
+        17,
+        18,
+        0,
+        23,
+        24,
+        30,
+        31,
+        34
+      ]
+    },
+    {
+      "term": "la clase",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        3,
+        11,
+        14,
+        27
+      ]
+    },
+    {
+      "term": "la cena",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        3,
+        0,
+        8,
+        11,
+        12,
+        17,
+        21,
+        24,
+        25,
+        27,
+        31,
+        39
+      ]
+    },
+    {
+      "term": "el avión",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0,
+        11
+      ]
+    },
+    {
+      "term": "la capacidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": "capacity",
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la curiosidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la electricidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la prosperidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la comunidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la humanidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la publicidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la dignidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la personalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la variedad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el tren",
+      "article": "el",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0,
+        9,
+        11,
+        26,
+        28
+      ]
+    },
+    {
+      "term": "una ensalada",
+      "article": "una",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0,
+        8
+      ]
+    },
+    {
+      "term": "el aeropuerto",
+      "article": "el",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "una aspirina",
+      "article": "una",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la estación",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0,
+        9
+      ]
+    },
+    {
+      "term": "el taxi",
+      "article": "el",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "una pepsi",
+      "article": "una",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "un sandwich",
+      "article": "un",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "un taxi",
+      "article": "un",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0,
+        11,
+        12,
+        17,
+        18,
+        25
+      ]
+    },
+    {
+      "term": "la universidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": "university",
+      "lessons": [
+        0,
+        12,
+        14
+      ]
+    },
+    {
+      "term": "la actividad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la debilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la generalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la adversidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la hospitalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la afinidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la hostilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la agilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la diversidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la atrocidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la divinidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la identidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la austeridad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la elasticidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la imparcialidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la autoridad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la inferioridad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la eternidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la imposibilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la brutalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la extremidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la individualidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la calamidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la facilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la infidelidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la inmensidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la caridad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la familiaridad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la fatalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la inmoralidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la castidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la felicidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la inmortalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la cavidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la fertilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la celebridad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la festividad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la integridad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la ciudad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0,
+        14,
+        23
+      ]
+    },
+    {
+      "term": "la fidelidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la intensidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la finalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la localidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la claridad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la flexibilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la maternidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la compatibilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la formalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la moralidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la fraternidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la infinidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la cordialidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la mortalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la crueldad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la futilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la municipalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la frugalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la nacionalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la necesidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la unanimidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la realidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la unidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la obesidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la regularidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la obscenidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la responsabilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la utilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la obscuridad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la serenidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la severidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la velocidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la originalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la simplicidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la sinceridad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la veracidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la perversidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la sociabilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la versatilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la popularidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la sociedad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la virilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la posibilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la susceptibilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la visibilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la profanidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la tenacidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la vitalidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la tranquilidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la vivacidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la proximidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la trinidad",
+      "article": "la",
+      "category": "IX",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el canario",
+      "article": "el",
+      "category": "X",
+      "englishHint": "canary",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "term": "el cablegrama",
+      "article": "el",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "term": "el poema",
+      "article": "el",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5,
+        30,
+        41
+      ]
+    },
+    {
+      "term": "el telegrama",
+      "article": "el",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5,
+        13
+      ]
+    },
+    {
+      "term": "el problema",
+      "article": "el",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5,
+        0
+      ]
+    },
+    {
+      "term": "el sistema",
+      "article": "el",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "term": "un amigo",
+      "article": "un",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "term": "la fiesta",
+      "article": "la",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5,
+        32
+      ]
+    },
+    {
+      "term": "el cine",
+      "article": "el",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "term": "el teatro",
+      "article": "el",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "term": "el secretario",
+      "article": "el",
+      "category": "X",
+      "englishHint": null,
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "term": "el diagrama",
+      "article": "el",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "term": "el emblema",
+      "article": "el",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "term": "el epigrama",
+      "article": "el",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "term": "el idioma",
+      "article": "el",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "term": "el monograma",
+      "article": "el",
+      "category": "XI",
+      "englishHint": null,
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "term": "el teléfono",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        6,
+        9,
+        27,
+        31
+      ]
+    },
+    {
+      "term": "el rancho",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        6
+      ]
+    },
+    {
+      "term": "el grupo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        6
+      ]
+    },
+    {
+      "term": "el dinero",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        6,
+        8,
+        9,
+        27,
+        0,
+        39,
+        40,
+        41,
+        42,
+        45
+      ]
+    },
+    {
+      "term": "el drama",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        6
+      ]
+    },
+    {
+      "term": "el banco",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        6,
+        9,
+        14
+      ]
+    },
+    {
+      "term": "el pan",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        6,
+        0
+      ]
+    },
+    {
+      "term": "el vocabulario",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        6,
+        8,
+        23,
+        27,
+        30
+      ]
+    },
+    {
+      "term": "el automóvil",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        6,
+        0
+      ]
+    },
+    {
+      "term": "el radio",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        6,
+        12,
+        13,
+        14,
+        20,
+        28
+      ]
+    },
+    {
+      "term": "los sombreros",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        7,
+        14,
+        15,
+        24,
+        45
+      ]
+    },
+    {
+      "term": "la distancia",
+      "article": "la",
+      "category": "XII",
+      "englishHint": "distance",
+      "lessons": [
+        7,
+        0
+      ]
+    },
+    {
+      "term": "la conveniencia",
+      "article": "la",
+      "category": "XII",
+      "englishHint": null,
+      "lessons": [
+        7,
+        0
+      ]
+    },
+    {
+      "term": "la justicia",
+      "article": "la",
+      "category": "XII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "la experiencia",
+      "article": "la",
+      "category": "XII",
+      "englishHint": null,
+      "lessons": [
+        7,
+        0
+      ]
+    },
+    {
+      "term": "la significancia",
+      "article": "la",
+      "category": "XII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "la importancia",
+      "article": "la",
+      "category": "XII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "la independencia",
+      "article": "la",
+      "category": "XII",
+      "englishHint": null,
+      "lessons": [
+        7,
+        0
+      ]
+    },
+    {
+      "term": "la agencia",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": "agency",
+      "lessons": [
+        7,
+        0
+      ]
+    },
+    {
+      "term": "la aristocracia",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7,
+        0
+      ]
+    },
+    {
+      "term": "la emergencia",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7,
+        0
+      ]
+    },
+    {
+      "term": "la democracia",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7,
+        0
+      ]
+    },
+    {
+      "term": "la tendencia",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "la diplomacia",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "la urgencia",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "el sombrero",
+      "article": "el",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7,
+        0,
+        14,
+        15,
+        24,
+        37,
+        38,
+        45
+      ]
+    },
+    {
+      "term": "la crema",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7,
+        9
+      ]
+    },
+    {
+      "term": "la carne",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7,
+        0,
+        37
+      ]
+    },
+    {
+      "term": "el servicio",
+      "article": "el",
+      "category": "XII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "el edificio",
+      "article": "el",
+      "category": "XII",
+      "englishHint": null,
+      "lessons": [
+        7,
+        14,
+        42
+      ]
+    },
+    {
+      "term": "el vicio",
+      "article": "el",
+      "category": "XII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "el prefacio",
+      "article": "el",
+      "category": "XII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "el divorcio",
+      "article": "el",
+      "category": "XII",
+      "englishHint": null,
+      "lessons": [
+        7,
+        25
+      ]
+    },
+    {
+      "term": "el palacio",
+      "article": "el",
+      "category": "XII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "la discrepancia",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "la burocracia",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "la eficacia",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "la decencia",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "la farmacia",
+      "article": "la",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7,
+        0,
+        14
+      ]
+    },
+    {
+      "term": "el español",
+      "article": "el",
+      "category": "XIII",
+      "englishHint": null,
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "term": "el fonógrafo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8,
+        13,
+        14,
+        25
+      ]
+    },
+    {
+      "term": "la acumulación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la acusación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la adoración",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la afirmación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la agitación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la animación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la apreciación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la aproximación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la aspiración",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la calculación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la compilación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la condensación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la congratulación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la conservación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la consolidación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la contaminación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la contemplación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la culminación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la denunciación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la deterioración",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la detestación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la dominación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la estimulación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la estrangulación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la exasperación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la excitación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la experimentación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la exploración",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la exterminación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la fascinación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la fermentación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la fluctuación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la formulación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la graduación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la imploración",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la improvisación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la inflación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la interpretación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la laceración",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la lamentación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la manifestación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la matriculación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la orientación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la perforación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la precipitación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la predominación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la premeditación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la protestación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la recitación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la reclamación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la recuperación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la reformación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la regeneración",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la registración",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la reparación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la salvación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la toleración",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la vacilación",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la vibración",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "la antena",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "una fortuna",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "term": "el auto",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        8,
+        9,
+        0,
+        12,
+        14,
+        26,
+        28,
+        31,
+        41,
+        42
+      ]
+    },
+    {
+      "term": "el diablo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "term": "el infierno",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "term": "la oficina",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "term": "un hombre",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        9,
+        27
+      ]
+    },
+    {
+      "term": "una mujer",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        9,
+        27
+      ]
+    },
+    {
+      "term": "el club",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "term": "el mecánico",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "term": "las frutas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la ambulancia",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la coincidencia",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la diferencia",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la sardina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": "sardine",
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la gasolina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la gabardina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la mediana",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la quinina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "una blusa",
+      "article": "una",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0,
+        18,
+        23,
+        34,
+        35
+      ]
+    },
+    {
+      "term": "un suéter",
+      "article": "un",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0,
+        17,
+        35
+      ]
+    },
+    {
+      "term": "una tienda",
+      "article": "una",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la agenda",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la semana",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0,
+        14,
+        15,
+        19,
+        25,
+        26,
+        28,
+        30,
+        32
+      ]
+    },
+    {
+      "term": "un sombrero",
+      "article": "un",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0,
+        23,
+        41
+      ]
+    },
+    {
+      "term": "el suéter",
+      "article": "el",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0,
+        35
+      ]
+    },
+    {
+      "term": "la blusa",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0,
+        15,
+        24,
+        37,
+        45
+      ]
+    },
+    {
+      "term": "la medicina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": "medicine",
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la vaselina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la vitamina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0,
+        14
+      ]
+    },
+    {
+      "term": "la gelatina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la aspirina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la penicilina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la parafina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la cafeína",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la cocaína",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la glicerina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la nicotina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la aureomicina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la doctrina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la disciplina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la rutina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la heroína",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la marina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la mina",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el abogado",
+      "article": "el",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el ingeniero",
+      "article": "el",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el precio",
+      "article": "el",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la bolsa",
+      "article": "la",
+      "category": "XIV",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "un boleto",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        11
+      ]
+    },
+    {
+      "term": "el explosivo",
+      "article": "el",
+      "category": "XV",
+      "englishHint": "explosive",
+      "lessons": [
+        11
+      ]
+    },
+    {
+      "term": "una casa",
+      "article": "una",
+      "category": "XV",
+      "englishHint": null,
+      "lessons": [
+        11,
+        12,
+        17,
+        18,
+        26,
+        31,
+        34,
+        45
+      ]
+    },
+    {
+      "term": "la fábrica",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        12,
+        14,
+        25
+      ]
+    },
+    {
+      "term": "la leccion",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        12,
+        17
+      ]
+    },
+    {
+      "term": "un poema",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        12,
+        13,
+        14,
+        0
+      ]
+    },
+    {
+      "term": "el sábado",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        12,
+        25,
+        26,
+        31,
+        32,
+        33,
+        0,
+        39
+      ]
+    },
+    {
+      "term": "el domingo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        12,
+        31,
+        32,
+        0
+      ]
+    },
+    {
+      "term": "el lunes",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        12
+      ]
+    },
+    {
+      "term": "el martes",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        12
+      ]
+    },
+    {
+      "term": "el miércoles",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        12
+      ]
+    },
+    {
+      "term": "el jueves",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        12
+      ]
+    },
+    {
+      "term": "el viernes",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        12
+      ]
+    },
+    {
+      "term": "el calendario",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "el diccionario",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "un diario",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "el dormitorio",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "una carta",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13,
+        14,
+        21,
+        31,
+        34
+      ]
+    },
+    {
+      "term": "la secretaria",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "el notario",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "el obituario",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "el directorio",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "el despacho",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "la carta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13,
+        0,
+        19,
+        25,
+        27,
+        31,
+        34,
+        41
+      ]
+    },
+    {
+      "term": "la pluma",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "el escritorio",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "el lápiz",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "el correo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "la tinta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "el paquete",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13,
+        34,
+        35,
+        40,
+        41
+      ]
+    },
+    {
+      "term": "la estampilla",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "el sobre",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "el buzón",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "el papel",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13,
+        15,
+        27
+      ]
+    },
+    {
+      "term": "el cartero",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        13
+      ]
+    },
+    {
+      "term": "la guitarra",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14,
+        28,
+        42
+      ]
+    },
+    {
+      "term": "la música",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14,
+        19
+      ]
+    },
+    {
+      "term": "la persona",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "el parque",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "las tiendas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "un telegrama",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14,
+        18,
+        34,
+        35
+      ]
+    },
+    {
+      "term": "un paquete",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14,
+        44
+      ]
+    },
+    {
+      "term": "un rancho",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "un diccionario",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "las casas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14,
+        15,
+        24
+      ]
+    },
+    {
+      "term": "las guitarras",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "las fábricas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "la planta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "las plantas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "las vitaminas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "los autos",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "los radios",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "el artículo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14,
+        0,
+        18,
+        41
+      ]
+    },
+    {
+      "term": "los artículos",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "los doctores",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14,
+        15,
+        17
+      ]
+    },
+    {
+      "term": "los tractores",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "el motor",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "los motores",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "los colores",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "los animales",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "el metal",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "los metales",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "las universidades",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "las ciudades",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "las naciones",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "el río",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "un restaurante",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "la escuela",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14,
+        38
+      ]
+    },
+    {
+      "term": "el país",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14,
+        38
+      ]
+    },
+    {
+      "term": "la maestra",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "el museo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14,
+        38
+      ]
+    },
+    {
+      "term": "la biblioteca",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "la cárcel",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14,
+        38
+      ]
+    },
+    {
+      "term": "la librería",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14
+      ]
+    },
+    {
+      "term": "la botica",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        14,
+        38
+      ]
+    },
+    {
+      "term": "un programa",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        15
+      ]
+    },
+    {
+      "term": "una comedia",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        15,
+        19
+      ]
+    },
+    {
+      "term": "un poco",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        15
+      ]
+    },
+    {
+      "term": "los hombres",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        15,
+        24,
+        27
+      ]
+    },
+    {
+      "term": "los actores",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        15,
+        17,
+        18
+      ]
+    },
+    {
+      "term": "el hombre",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        15,
+        24
+      ]
+    },
+    {
+      "term": "la mujer",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        15,
+        24
+      ]
+    },
+    {
+      "term": "las mujeres",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        15,
+        24
+      ]
+    },
+    {
+      "term": "las blusas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        15,
+        24,
+        31,
+        45
+      ]
+    },
+    {
+      "term": "una flor",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la geometría",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la biografía",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la geología",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la filosofía",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la melodía",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la anatomía",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la energía",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la ironía",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "una novela",
+      "article": "una",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0,
+        19,
+        21,
+        35
+      ]
+    },
+    {
+      "term": "la columna",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el periódico",
+      "article": "el",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0,
+        19,
+        23,
+        25
+      ]
+    },
+    {
+      "term": "la frase",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0,
+        21
+      ]
+    },
+    {
+      "term": "el periodista",
+      "article": "el",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la revista",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0,
+        19,
+        25
+      ]
+    },
+    {
+      "term": "un artículo",
+      "article": "un",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0,
+        19,
+        21,
+        23
+      ]
+    },
+    {
+      "term": "el libro",
+      "article": "el",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0,
+        25,
+        27,
+        35,
+        37,
+        45
+      ]
+    },
+    {
+      "term": "la flor",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "las flores",
+      "article": "las",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0,
+        35,
+        37
+      ]
+    },
+    {
+      "term": "la fotografía",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "las fotografías",
+      "article": "las",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0,
+        19
+      ]
+    },
+    {
+      "term": "un periodista",
+      "article": "un",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "un editorial",
+      "article": "un",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "las frases",
+      "article": "las",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0,
+        17,
+        19,
+        21,
+        23,
+        25
+      ]
+    },
+    {
+      "term": "una columna",
+      "article": "una",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "un libro",
+      "article": "un",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0,
+        34
+      ]
+    },
+    {
+      "term": "las camelias",
+      "article": "las",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la economía",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la vista",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0,
+        26
+      ]
+    },
+    {
+      "term": "la entrevista",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0,
+        25
+      ]
+    },
+    {
+      "term": "la palabra",
+      "article": "la",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0,
+        23
+      ]
+    },
+    {
+      "term": "el argumento",
+      "article": "el",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el estilo",
+      "article": "el",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el semicírculo",
+      "article": "el",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el obstáculo",
+      "article": "el",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el músculo",
+      "article": "el",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el vehículo",
+      "article": "el",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el espectáculo",
+      "article": "el",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el círculo",
+      "article": "el",
+      "category": "XVI",
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el tomate",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "una semana",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "el jardín",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "el fin",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17,
+        19,
+        32
+      ]
+    },
+    {
+      "term": "las papas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17,
+        37
+      ]
+    },
+    {
+      "term": "el campo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17,
+        33
+      ]
+    },
+    {
+      "term": "las mentas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "la coliflor",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "el éxito",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "un coctel",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17,
+        37
+      ]
+    },
+    {
+      "term": "la noche",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "un auto",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17,
+        18,
+        25,
+        31,
+        39
+      ]
+    },
+    {
+      "term": "los estudiantes",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17,
+        18,
+        24
+      ]
+    },
+    {
+      "term": "el comedor",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17,
+        20
+      ]
+    },
+    {
+      "term": "las cortinas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "la sala",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17,
+        20
+      ]
+    },
+    {
+      "term": "la cocina",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17,
+        20
+      ]
+    },
+    {
+      "term": "las sábanas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "la cocinera",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "la silla",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "la criada",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "la cama",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17,
+        31
+      ]
+    },
+    {
+      "term": "la escalera",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "la lámpara",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "la almohada",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "la alfombra",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "la mesa",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        17
+      ]
+    },
+    {
+      "term": "el mes",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18,
+        32
+      ]
+    },
+    {
+      "term": "el mercado",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18,
+        24
+      ]
+    },
+    {
+      "term": "la playa",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18,
+        26
+      ]
+    },
+    {
+      "term": "las tarjetas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18
+      ]
+    },
+    {
+      "term": "las playas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18
+      ]
+    },
+    {
+      "term": "el efecto",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18
+      ]
+    },
+    {
+      "term": "una película",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18,
+        19
+      ]
+    },
+    {
+      "term": "los mexicanos",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18,
+        24
+      ]
+    },
+    {
+      "term": "el cinco",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18
+      ]
+    },
+    {
+      "term": "el diez",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18
+      ]
+    },
+    {
+      "term": "el cuatro",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18
+      ]
+    },
+    {
+      "term": "el primero",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18
+      ]
+    },
+    {
+      "term": "el dos",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18
+      ]
+    },
+    {
+      "term": "el tres",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18
+      ]
+    },
+    {
+      "term": "una tarjeta",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        18
+      ]
+    },
+    {
+      "term": "la luz",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "el producto",
+      "article": "el",
+      "category": "XVII",
+      "englishHint": "product",
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "el conflicto",
+      "article": "el",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "el insecto",
+      "article": "el",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "el acto",
+      "article": "el",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "el defecto",
+      "article": "el",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "las noticias",
+      "article": "las",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "la luna",
+      "article": "la",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "el noticiario",
+      "article": "el",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "la terraza",
+      "article": "la",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "el concierto",
+      "article": "el",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "la canción",
+      "article": "la",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "el discurso",
+      "article": "el",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "una canción",
+      "article": "una",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19,
+        34
+      ]
+    },
+    {
+      "term": "un tango",
+      "article": "un",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "un noticiario",
+      "article": "un",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "un programma",
+      "article": "un",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "las canciones",
+      "article": "las",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "el distrito",
+      "article": "el",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "el contrato",
+      "article": "el",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "el proyecto",
+      "article": "el",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "la inyección",
+      "article": "la",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "el mayor",
+      "article": "el",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "la mayoría",
+      "article": "la",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "la pantalla",
+      "article": "la",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "la actriz",
+      "article": "la",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "el talón",
+      "article": "el",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "la taquilla",
+      "article": "la",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19
+      ]
+    },
+    {
+      "term": "la película",
+      "article": "la",
+      "category": "XVII",
+      "englishHint": null,
+      "lessons": [
+        19,
+        37
+      ]
+    },
+    {
+      "term": "el baño",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        20,
+        26
+      ]
+    },
+    {
+      "term": "el corredor",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "el cuarto",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        20,
+        26
+      ]
+    },
+    {
+      "term": "la literatura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": "literature",
+      "lessons": [
+        20,
+        24
+      ]
+    },
+    {
+      "term": "la agricultura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la escultura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la arquitectura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la manufactura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la aventura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la estatura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la miniatura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la caricatura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20,
+        0
+      ]
+    },
+    {
+      "term": "la estructura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la criatura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la figura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la fractura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la cultura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la tortura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la temperatura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "la horticultura",
+      "article": "la",
+      "category": "XVIII",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "el minuto",
+      "article": "el",
+      "category": "XIX",
+      "englishHint": "minute",
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "el substituto",
+      "article": "el",
+      "category": "XIX",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "el instituto",
+      "article": "el",
+      "category": "XIX",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "el tributo",
+      "article": "el",
+      "category": "XIX",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "el atributo",
+      "article": "el",
+      "category": "XIX",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "el bruto",
+      "article": "el",
+      "category": "XIX",
+      "englishHint": null,
+      "lessons": [
+        20
+      ]
+    },
+    {
+      "term": "las pipas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        21
+      ]
+    },
+    {
+      "term": "un cigarrillo",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        21
+      ]
+    },
+    {
+      "term": "un puro",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        21
+      ]
+    },
+    {
+      "term": "una pipa",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        21,
+        0,
+        34
+      ]
+    },
+    {
+      "term": "un cigarro",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        21
+      ]
+    },
+    {
+      "term": "la familia",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        21,
+        23,
+        27
+      ]
+    },
+    {
+      "term": "la gente",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        21
+      ]
+    },
+    {
+      "term": "el desayuno",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0,
+        24
+      ]
+    },
+    {
+      "term": "el almuerzo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0,
+        24
+      ]
+    },
+    {
+      "term": "el jugo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la leche",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0,
+        27
+      ]
+    },
+    {
+      "term": "el té",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0,
+        37
+      ]
+    },
+    {
+      "term": "un huevo",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0,
+        44
+      ]
+    },
+    {
+      "term": "las revistas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el tango",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "una vez",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "un vaso",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0,
+        37,
+        40
+      ]
+    },
+    {
+      "term": "una servilleta",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "una taza",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0,
+        31
+      ]
+    },
+    {
+      "term": "un mantel",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el plato",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "los platos",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el vaso",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "una propina",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la máquina",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "la avenida",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "un departamento",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "los estádos",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "el día",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "el otro",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23,
+        32
+      ]
+    },
+    {
+      "term": "un día",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "la calle",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23,
+        26
+      ]
+    },
+    {
+      "term": "la esquina",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "el chofer",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "el ómnibus",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "el camión",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "el elevador",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "la primera",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "la segunda",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "la tercera",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "la cuarta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "la quinta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "la acera",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        23
+      ]
+    },
+    {
+      "term": "las canastas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        24
+      ]
+    },
+    {
+      "term": "la política",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        24
+      ]
+    },
+    {
+      "term": "los pantalones",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        24,
+        38
+      ]
+    },
+    {
+      "term": "la cortesía",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        24
+      ]
+    },
+    {
+      "term": "la falda",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        24,
+        38
+      ]
+    },
+    {
+      "term": "la camisa",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        24,
+        38
+      ]
+    },
+    {
+      "term": "las señoritas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        24
+      ]
+    },
+    {
+      "term": "las secretarias",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        24
+      ]
+    },
+    {
+      "term": "los mercados",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        24
+      ]
+    },
+    {
+      "term": "el reloj",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        24
+      ]
+    },
+    {
+      "term": "el voto",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el uso",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el canto",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25,
+        30
+      ]
+    },
+    {
+      "term": "el progreso",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el robo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el estudio",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el beso",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el insulto",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el peso",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el odio",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el refresco",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el triunfo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el trabajo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25,
+        26,
+        27,
+        0,
+        30,
+        31,
+        41
+      ]
+    },
+    {
+      "term": "el anuncio",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el archivo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el cepillo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25,
+        30
+      ]
+    },
+    {
+      "term": "el dibujo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25,
+        30
+      ]
+    },
+    {
+      "term": "el fracaso",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el grito",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el saludo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el cambio",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el camino",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el abrazo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el arreglo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "una cita",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "las visitas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la primavera",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el verano",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25,
+        26
+      ]
+    },
+    {
+      "term": "una fiesta",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25,
+        26
+      ]
+    },
+    {
+      "term": "un accidente",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25,
+        26,
+        31
+      ]
+    },
+    {
+      "term": "las palabras",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "un refrigerador",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "un avión",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la nota",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la duda",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la envidia",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la firma",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la visita",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la renuncia",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la pregunta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la copia",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la culpa",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la compra",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la carga",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la causa",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la crítica",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el más",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el mejor",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "el peor",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        25
+      ]
+    },
+    {
+      "term": "la cosa",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "las palmeras",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26,
+        0
+      ]
+    },
+    {
+      "term": "el cielo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "una curva",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "la orquesta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "los jardines",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "la lancha",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "el barco",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "un plan",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "una cosa",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26,
+        31
+      ]
+    },
+    {
+      "term": "un cine",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "la novela",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26,
+        37
+      ]
+    },
+    {
+      "term": "el tercer",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "la llave",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "la cuenta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26,
+        28,
+        30,
+        31
+      ]
+    },
+    {
+      "term": "el quinto",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "un cuarto",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "el sexto",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "el séptimo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "el octavo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "el primer",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "el noveno",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "el segundo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "el décimo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        26
+      ]
+    },
+    {
+      "term": "el viaje",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        27
+      ]
+    },
+    {
+      "term": "el viajero",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        27
+      ]
+    },
+    {
+      "term": "la américa",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        27,
+        30
+      ]
+    },
+    {
+      "term": "la comedia",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        27,
+        37
+      ]
+    },
+    {
+      "term": "la tierra",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        27
+      ]
+    },
+    {
+      "term": "una colonia",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        27
+      ]
+    },
+    {
+      "term": "los cuartos",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        27
+      ]
+    },
+    {
+      "term": "la bicicleta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28
+      ]
+    },
+    {
+      "term": "el vestido",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28,
+        38
+      ]
+    },
+    {
+      "term": "la tienda",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28
+      ]
+    },
+    {
+      "term": "la renta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28
+      ]
+    },
+    {
+      "term": "el cumpleaños",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28,
+        34
+      ]
+    },
+    {
+      "term": "el piano",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28,
+        31
+      ]
+    },
+    {
+      "term": "el violín",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28
+      ]
+    },
+    {
+      "term": "el órgano",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28
+      ]
+    },
+    {
+      "term": "la flauta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28
+      ]
+    },
+    {
+      "term": "el acordeón",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28
+      ]
+    },
+    {
+      "term": "la puerta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28,
+        30,
+        33,
+        44
+      ]
+    },
+    {
+      "term": "el timbre",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28
+      ]
+    },
+    {
+      "term": "las cuentas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28
+      ]
+    },
+    {
+      "term": "los números",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        28
+      ]
+    },
+    {
+      "term": "el chiste",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30,
+        0
+      ]
+    },
+    {
+      "term": "el cuento",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "la ventana",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el nombre",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el nümero",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "las ventanas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "las puertas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30,
+        44
+      ]
+    },
+    {
+      "term": "el número",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el diseño",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el gobierno",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el hielo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el vuelo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el consuelo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el descuento",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el suelto",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el sueño",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el trueno",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el encuentro",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el recuerdo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "el juego",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "un aprieto",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "la apuesta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "la muestra",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "la prueba",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "la rueda",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        30
+      ]
+    },
+    {
+      "term": "un perro",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        31,
+        39
+      ]
+    },
+    {
+      "term": "un caballo",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        31,
+        39
+      ]
+    },
+    {
+      "term": "un gato",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        31,
+        39,
+        45
+      ]
+    },
+    {
+      "term": "la ropa",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        31,
+        38
+      ]
+    },
+    {
+      "term": "una limonada",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        31
+      ]
+    },
+    {
+      "term": "un refresco",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        31
+      ]
+    },
+    {
+      "term": "la visité",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        32
+      ]
+    },
+    {
+      "term": "la recomendé",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        32
+      ]
+    },
+    {
+      "term": "la ví",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        32,
+        0
+      ]
+    },
+    {
+      "term": "los ví",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        32
+      ]
+    },
+    {
+      "term": "los invité",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        32
+      ]
+    },
+    {
+      "term": "el vals",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        32
+      ]
+    },
+    {
+      "term": "las ví",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        32
+      ]
+    },
+    {
+      "term": "la invitó",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        32,
+        33
+      ]
+    },
+    {
+      "term": "las invité",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        32
+      ]
+    },
+    {
+      "term": "la cuid",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        32
+      ]
+    },
+    {
+      "term": "la besé",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        32
+      ]
+    },
+    {
+      "term": "el año",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        32,
+        37,
+        38
+      ]
+    },
+    {
+      "term": "la vió",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        33
+      ]
+    },
+    {
+      "term": "la visitó",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        33
+      ]
+    },
+    {
+      "term": "la llevé",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        33
+      ]
+    },
+    {
+      "term": "los he",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        33
+      ]
+    },
+    {
+      "term": "los estoy",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        33
+      ]
+    },
+    {
+      "term": "la voy",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        33
+      ]
+    },
+    {
+      "term": "la he",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        33
+      ]
+    },
+    {
+      "term": "la means",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        33
+      ]
+    },
+    {
+      "term": "las means",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        33
+      ]
+    },
+    {
+      "term": "los means",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        33
+      ]
+    },
+    {
+      "term": "la invité",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        34,
+        45
+      ]
+    },
+    {
+      "term": "la navidad",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        34,
+        35
+      ]
+    },
+    {
+      "term": "un disco",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        34,
+        35
+      ]
+    },
+    {
+      "term": "un regalo",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        34,
+        35,
+        40
+      ]
+    },
+    {
+      "term": "la pipa",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        35,
+        37
+      ]
+    },
+    {
+      "term": "la cámara",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        35
+      ]
+    },
+    {
+      "term": "la caja",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        35,
+        40
+      ]
+    },
+    {
+      "term": "la lechem",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        35
+      ]
+    },
+    {
+      "term": "el sofá",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        35
+      ]
+    },
+    {
+      "term": "una botella",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        35
+      ]
+    },
+    {
+      "term": "la botella",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        35
+      ]
+    },
+    {
+      "term": "una caja",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        35
+      ]
+    },
+    {
+      "term": "una corbata",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        35,
+        0
+      ]
+    },
+    {
+      "term": "un radio",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        35
+      ]
+    },
+    {
+      "term": "una cámara",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        35
+      ]
+    },
+    {
+      "term": "una guitarra",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        35
+      ]
+    },
+    {
+      "term": "un sofá",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        35
+      ]
+    },
+    {
+      "term": "los libros",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0,
+        40,
+        42,
+        45
+      ]
+    },
+    {
+      "term": "un muchacho",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "una muchacha",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el sol",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el muchacho",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "un reloj",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la rumba",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la conozco",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "la lechuga",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "el arroz",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "el postre",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "el pollo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "las legumbres",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "las zanahorias",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "el señor",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "una chuleta",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "el disco",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "el café",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "el chocolate",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "el tocino",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "el jamón",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "el ajo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "los tomates",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "los espárragos",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "los rábanos",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "los frijoles",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "los discos",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "las cebollas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "las aceitunas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "la ensalada",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "la compadezco",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "el nacimiento",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "el renacimiento",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "la sal",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "la pimienta",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "el azúcar",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "una cuchara",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "un cuchillo",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "un tenedor",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "un plato",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        37
+      ]
+    },
+    {
+      "term": "la cara",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el jabón",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el pelo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el peine",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "las manos",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "la toalla",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "los calcetines",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "la corbata",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el saco",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "las medias",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el fondo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el traje",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el abrigo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "los guantes",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38,
+        40
+      ]
+    },
+    {
+      "term": "los zapatos",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "la bufanda",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el chaleco",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el cinturón",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el impermeable",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "la compañia",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "la iglesia",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "la lavandería",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el ferrocarril",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "la joyería",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "la carnicería",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "la zapatería",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el colegio",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "la planchaduría",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el paraguas",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "la tintorería",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        38
+      ]
+    },
+    {
+      "term": "el caballo",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        39
+      ]
+    },
+    {
+      "term": "una vaca",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        39
+      ]
+    },
+    {
+      "term": "una criada",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        39
+      ]
+    },
+    {
+      "term": "una secretaria",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        39
+      ]
+    },
+    {
+      "term": "los boletos",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        39
+      ]
+    },
+    {
+      "term": "una docena",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        40
+      ]
+    },
+    {
+      "term": "el boleto",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        40
+      ]
+    },
+    {
+      "term": "el nene",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la tela",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "las tablas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el olán",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la seda",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "la lana",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        0
+      ]
+    },
+    {
+      "term": "el sombrerito",
+      "article": "el",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        45
+      ]
+    },
+    {
+      "term": "la casita",
+      "article": "la",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        45
+      ]
+    },
+    {
+      "term": "los sombreritos",
+      "article": "los",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        45
+      ]
+    },
+    {
+      "term": "las mesas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        45
+      ]
+    },
+    {
+      "term": "las mesitas",
+      "article": "las",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        45
+      ]
+    },
+    {
+      "term": "un gatito",
+      "article": "un",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        45
+      ]
+    },
+    {
+      "term": "una casita",
+      "article": "una",
+      "category": null,
+      "englishHint": null,
+      "lessons": [
+        45
+      ]
+    }
+  ]
+}

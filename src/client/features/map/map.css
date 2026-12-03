@@ -1,0 +1,91 @@
+.star-map {
+  display: block;
+  width: 100%;
+  height: min(62vh, 560px);
+  border-radius: 14px;
+  border: 1px solid #232a38;
+  touch-action: none;
+  user-select: none;
+}
+
+.node text {
+  pointer-events: none;
+  font-family: system-ui, sans-serif;
+}
+
+.node--available rect {
+  filter: drop-shadow(0 0 6px rgba(87, 215, 139, 0.45));
+}
+
+.node--mastered rect {
+  filter: drop-shadow(0 0 8px rgba(255, 215, 94, 0.5));
+}
+
+.topbar {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.subtitle {
+  color: #6b7385;
+  font-size: 0.85rem;
+}
+
+.suggested {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.suggested h2 {
+  font-size: 0.95rem;
+  color: #8b93a7;
+  margin: 0 0 0.25rem;
+}
+
+.suggested-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.75rem;
+  background: #131826;
+  border: 1px solid #232a38;
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.suggested-item .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.suggested-item--available .dot {
+  background: #57d78b;
+}
+
+.suggested-item--in_progress .dot {
+  background: #4c9aff;
+}
+
+.suggested-item .state {
+  margin-left: auto;
+  color: #6b7385;
+  font-size: 0.78rem;
+}
+
+.hint {
+  color: #6b7385;
+  font-size: 0.85rem;
+}

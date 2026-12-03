@@ -26,8 +26,8 @@ statements.push("DELETE FROM concept_edge;");
 
 for (const c of bundle.concepts) {
   statements.push(
-    `INSERT INTO concept (id, title, summary, kind, content, sort_key) VALUES ('${esc(c.id)}', '${esc(c.title)}', '${esc(c.summary)}', '${esc(c.kind)}', '${esc(c.body)}', ${c.sortKey}) ` +
-      `ON CONFLICT(id) DO UPDATE SET title = excluded.title, summary = excluded.summary, kind = excluded.kind, content = excluded.content, sort_key = excluded.sort_key;`,
+    `INSERT INTO concept (id, title, summary, kind, content, sort_key, introduces_vocab, examples) VALUES ('${esc(c.id)}', '${esc(c.title)}', '${esc(c.summary)}', '${esc(c.kind)}', '${esc(c.body)}', ${c.sortKey}, '${esc(JSON.stringify(c.introducesVocab))}', '${esc(JSON.stringify(c.examples))}') ` +
+      `ON CONFLICT(id) DO UPDATE SET title = excluded.title, summary = excluded.summary, kind = excluded.kind, content = excluded.content, sort_key = excluded.sort_key, introduces_vocab = excluded.introduces_vocab, examples = excluded.examples;`,
   );
 }
 

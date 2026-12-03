@@ -1,51 +1,110 @@
 import { useEffect, useState } from "react";
+import { api } from "./api";
+import { StarMap } from "./features/map/StarMap";
+import { LessonPage } from "./features/lesson/LessonPage";
+import { useRoute } from "./useRoute";
+import type { GraphPayload, LessonPayload } from "../shared/graph";
+import "./features/map/map.css";
+import "./features/lesson/lesson.css";
 
-type Health = { ok: boolean; service: string; ts: number };
-type Me = { email: string };
+const STATUS_LABEL: Record<string, string> = {
+  available: "ready to learn",
+  in_progress: "in progress",
+};
 
 export default function App() {
-  const [health, setHealth] = useState<Health | null>(null);
-  const [me, setMe] = useState<Me | null>(null);
+  const route = useRoute();
+  const [graph, setGraph] = useState<GraphPayload | null>(null);
+  const [lesson, setLesson] = useState<LessonPayload | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    async function get(path: string) {
-      const r = await fetch(path);
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
-      return r.json() as Promise<unknown>;
-    }
-    (async () => {
-      try {
-        const [h, m] = await Promise.all([
-          get("/api/health") as Promise<Health>,
-          get("/api/me") as Promise<Me>,
-        ]);
-        setHealth(h);
-        setMe(m);
-      } catch (e) {
-        setError((e as Error).message);
-      }
-    })();
+    api
+      .graph()
+      .then(setGraph)
+      .catch((e) => setError((e as Error).message));
   }, []);
 
-  return (
-    <main className="app">
-      <h1>Spanish Star Path</h1>
-      <p>Lessons · Dictionary · Exercises — scaffolded and running.</p>
-      <p>
-        Signed in via Cloudflare Access:{" "}
-        {me ? <code className="ok">{me.email}</code> : <code className="err">not authenticated</code>}
-      </p>
-      <p>
-        API health:{" "}
-        {health ? (
-          <code className="ok">ok ({health.service})</code>
-        ) : error ? (
-          <code className="err">{error}</code>
+  useEffect(() => {
+    if (route.name !== "lesson") {
+      setLesson(null);
+      return;
+    }
+    let cancelled = false;
+    setLesson(null);
+    api
+      .lesson(route.id)
+      .then((l) => {
+        if (!cancelled) {
+          setLesson(l);
+          // Opening a lesson may flip it to in_progress; refresh the map data.
+          api.graph().then(setGraph).catch(() => {});
+        }
+      })
+      .catch((e) => {
+        if (!cancelled) setError((e as Error).message);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [route]);
+
+  if (error) {
+    return (
+      <main className="app">
+        <h1>Spanish Star Path</h1>
+        <p className="error">{error}</p>
+      </main>
+    );
+  }
+
+  if (route.name === "lesson") {
+    return (
+      <main className="app">
+        {lesson ? (
+          <LessonPage lesson={lesson} />
         ) : (
-          "checking…"
+          <p className="loading">loading lesson…</p>
         )}
-      </p>
+      </main>
+    );
+  }
+
+  const suggested = (graph?.nodes ?? [])
+    .filter((n) => n.status === "available" || n.status === "in_progress")
+    .sort((a, b) => a.sortKey - b.sortKey);
+
+  return (
+    <main className="app app--map">
+      <header className="topbar">
+        <h1>Spanish Star Path</h1>
+        <span className="subtitle">master a node to unlock the next</span>
+      </header>
+
+      {graph ? (
+        <StarMap
+          graph={graph}
+          onSelect={(n) => {
+            if (n.status !== "locked") {
+              window.location.hash = `#/lesson/${n.id}`;
+            }
+          }}
+        />
+      ) : (
+        <p className="loading">loading star path…</p>
+      )}
+
+      <aside className="suggested">
+        <h2>Suggested next</h2>
+        {suggested.length === 0 && <p className="hint">Nothing unlocked yet — start at the top of the path.</p>}
+        {suggested.map((n) => (
+          <a key={n.id} href={`#/lesson/${n.id}`} className={`suggested-item suggested-item--${n.status}`}>
+            <span className="dot" />
+            <span className="title">{n.title}</span>
+            <span className="state">{STATUS_LABEL[n.status]}</span>
+          </a>
+        ))}
+      </aside>
     </main>
   );
 }
