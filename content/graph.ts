@@ -211,6 +211,41 @@ export const concepts = [
     kind: "conjugation",
     sortKey: 263,
   },
+  {
+    id: "combined-object-pronouns",
+    title: "Two Pronouns: se lo, te lo",
+    summary: "IO + DO stacked, le → se before lo/la, and the fixed order of pronoun clusters.",
+    kind: "grammar",
+    sortKey: 264,
+  },
+  {
+    id: "preterite-regular",
+    title: "Preterite Regular: what happened",
+    summary: "The completed-past endings for -ar/-er/-ir — one moment, finished, with accent-marked yo/él forms.",
+    kind: "conjugation",
+    sortKey: 270,
+  },
+  {
+    id: "preterite-irregulars",
+    title: "Preterite Irregulars: the big seven",
+    summary: "ser/ir → fui, the uv-family (tuve, pude, puse...), boot verbs, and the y-change.",
+    kind: "conjugation",
+    sortKey: 271,
+  },
+  {
+    id: "imperfect",
+    title: "Imperfect: the background past",
+    summary: "Habitual actions and descriptions — -aba/-ía endings and just three irregular verbs.",
+    kind: "conjugation",
+    sortKey: 272,
+  },
+  {
+    id: "preterite-vs-imperfect",
+    title: "Preterite vs Imperfect: the big junction",
+    summary: "Event or background — the choice Spanish forces on every sentence about the past.",
+    kind: "conjugation",
+    sortKey: 273,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -249,4 +284,12 @@ export const edges: Edge[] = [
   { from: "direct-object-pronouns", to: "indirect-object-pronouns" },
   { from: "indirect-object-pronouns", to: "gustar-verbs" },
   { from: "gustar-verbs", to: "estar-progressive" },
+  // Completing the pronoun chain
+  { from: "indirect-object-pronouns", to: "combined-object-pronouns" },
+  // Past tenses spine
+  { from: "regular-present", to: "preterite-regular" },
+  { from: "preterite-regular", to: "preterite-irregulars" },
+  { from: "preterite-regular", to: "imperfect" },
+  { from: "preterite-irregulars", to: "preterite-vs-imperfect" },
+  { from: "imperfect", to: "preterite-vs-imperfect" },
 ];

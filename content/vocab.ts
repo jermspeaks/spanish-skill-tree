@@ -234,4 +234,17 @@ export const vocab: Vocab[] = [
   // estar-progressive
   { term: "ahora", translation: "right now / now", partOfSpeech: "adverb", exampleSentence: "Estoy trabajando ahora.", tags: ["time", "core"] },
   { term: "estar", translation: "to be (state / location)", partOfSpeech: "verb", exampleSentence: "Estoy en casa.", tags: ["verbs", "power"] },
+
+  // combined-object-pronouns
+  { term: "dar", translation: "to give", partOfSpeech: "verb", exampleSentence: "Mi madre me da un café.", tags: ["verbs", "power"] },
+  { term: "se", translation: "to him/her/you/them (before lo/la)", partOfSpeech: "pronoun", exampleSentence: "Se lo doy a mi hijo.", tags: ["pronouns", "core"] },
+
+  // preterite-regular / past time markers
+  { term: "ayer", translation: "yesterday", partOfSpeech: "adverb", exampleSentence: "Ayer trabajé en la escuela.", tags: ["time", "past"] },
+  { term: "anoche", translation: "last night", partOfSpeech: "adverb", exampleSentence: "Anoche estuve en casa.", tags: ["time", "past"] },
+  { term: "la semana pasada", translation: "last week", partOfSpeech: "phrase", exampleSentence: "Estudié español la semana pasada.", tags: ["time", "past"] },
+
+  // imperfect
+  { term: "antes", translation: "before / in the past", partOfSpeech: "adverb", exampleSentence: "Antes vivía en California.", tags: ["time", "past"] },
+  { term: "siempre", translation: "always", partOfSpeech: "adverb", exampleSentence: "Siempre comía sopa.", tags: ["time", "core"] },
 ];

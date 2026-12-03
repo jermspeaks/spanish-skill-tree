@@ -289,4 +289,37 @@ export const sentences: Sentence[] = [
   { text: "Estamos comiendo en el restaurante.", translation: "We're eating at the restaurant.", requiresVocab: ["estar", "comer", "el restaurante"], requiresConcepts: ["estar-progressive"] },
   { text: "Estoy leyendo una novela.", translation: "I'm reading a novel.", requiresVocab: ["estar", "leer", "la novela"], requiresConcepts: ["estar-progressive"] },
   { text: "Mi madre está escribiendo a mi padre.", translation: "My mother is writing to my father.", requiresVocab: ["estar", "la madre", "escribir", "el padre"], requiresConcepts: ["estar-progressive", "core-prepositions"] },
+
+  // combined-object-pronouns
+  { text: "¿El libro? Se lo doy a mi hijo.", translation: "The book? I give it to my son.", requiresVocab: ["el libro", "dar", "se", "el hijo"], requiresConcepts: ["combined-object-pronouns"] },
+  { text: "Mi madre me da un café por la mañana.", translation: "My mother gives me a coffee in the morning.", requiresVocab: ["la madre", "dar", "me", "el café"], requiresConcepts: ["combined-object-pronouns"] },
+  { text: "Te lo escribo en español.", translation: "I'm writing it to you in Spanish.", requiresVocab: ["te", "escribir"], requiresConcepts: ["combined-object-pronouns"] },
+  { text: "Las flores? Se las doy a mi madre.", translation: "The flowers? I give them to my mother.", requiresVocab: ["la flor", "dar", "la madre"], requiresConcepts: ["combined-object-pronouns"] },
+
+  // preterite-regular
+  { text: "Ayer trabajé en la escuela.", translation: "Yesterday I worked at the school.", requiresVocab: ["ayer", "trabajar", "la escuela"], requiresConcepts: ["preterite-regular"] },
+  { text: "Comí sopa y pan en la noche.", translation: "I ate soup and bread at night.", requiresVocab: ["comer", "la sopa", "el pan", "la noche"], requiresConcepts: ["preterite-regular"] },
+  { text: "Viví dos años en California.", translation: "I lived in California for two years.", requiresVocab: ["vivir", "dos", "el año"], requiresConcepts: ["preterite-regular"] },
+  { text: "Estudié español la semana pasada.", translation: "I studied Spanish last week.", requiresVocab: ["estudiar", "la semana pasada"], requiresConcepts: ["preterite-regular"] },
+  { text: "Mi hermana bebió agua fría.", translation: "My sister drank cold water.", requiresVocab: ["la hermana", "beber", "el agua", "frío"], requiresConcepts: ["preterite-regular"] },
+
+  // preterite-irregulars
+  { text: "Ayer fue mi cumpleaños.", translation: "Yesterday was my birthday.", requiresVocab: ["ayer", "el cumpleaños"], requiresConcepts: ["preterite-irregulars"] },
+  { text: "Fui a la escuela ayer.", translation: "I went to school yesterday.", requiresVocab: ["ir", "la escuela", "ayer"], requiresConcepts: ["preterite-irregulars"] },
+  { text: "Hice la comida en casa.", translation: "I made the food at home.", requiresVocab: ["hacer", "la comida", "en casa"], requiresConcepts: ["preterite-irregulars"] },
+  { text: "Tuve un problema con el coche.", translation: "I had a problem with the car.", requiresVocab: ["tener", "el problema", "el coche"], requiresConcepts: ["preterite-irregulars"] },
+  { text: "Anoche estuve en casa.", translation: "Last night I was at home.", requiresVocab: ["anoche", "estar", "en casa"], requiresConcepts: ["preterite-irregulars"] },
+
+  // imperfect
+  { text: "Antes, mi familia vivía en California.", translation: "Before, my family used to live in California.", requiresVocab: ["antes", "la familia", "vivir"], requiresConcepts: ["imperfect"] },
+  { text: "Siempre comía sopa.", translation: "I always used to eat soup.", requiresVocab: ["siempre", "comer", "la sopa"], requiresConcepts: ["imperfect"] },
+  { text: "Mi madre leía novelas en la noche.", translation: "My mother used to read novels at night.", requiresVocab: ["la madre", "leer", "la novela", "la noche"], requiresConcepts: ["imperfect"] },
+  { text: "La escuela era pequeña.", translation: "The school was small.", requiresVocab: ["la escuela", "pequeño"], requiresConcepts: ["imperfect"] },
+  { text: "Mi padre trabajaba mucho.", translation: "My father used to work a lot.", requiresVocab: ["el padre", "trabajar"], requiresConcepts: ["imperfect"] },
+
+  // preterite-vs-imperfect
+  { text: "Antes vivía en California; ahora vivo en la ciudad.", translation: "I used to live in California; now I live in the city.", requiresVocab: ["antes", "vivir", "ahora", "la ciudad"], requiresConcepts: ["preterite-vs-imperfect"] },
+  { text: "Ayer fui al cine.", translation: "Yesterday I went to the cinema.", requiresVocab: ["ayer", "ir", "el cine"], requiresConcepts: ["preterite-vs-imperfect"] },
+  { text: "Siempre comía sopa; ayer comí pan.", translation: "I always ate soup; yesterday I ate bread.", requiresVocab: ["siempre", "comer", "la sopa", "ayer", "el pan"], requiresConcepts: ["preterite-vs-imperfect"] },
+  { text: "Anoche hice la comida.", translation: "Last night I made the food.", requiresVocab: ["anoche", "hacer", "la comida"], requiresConcepts: ["preterite-vs-imperfect", "preterite-irregulars"] },
 ];

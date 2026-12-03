@@ -1027,4 +1027,199 @@ Don't use the progressive with state verbs — *tener, querer, saber, conocer* j
     ],
     introducesVocab: ["ahora", "estar"],
   },
+
+  "combined-object-pronouns": {
+    body: `# Two Pronouns: se lo, te lo...
+
+## The order is fixed: indirect first, direct second
+
+When a sentence has both — *I give it to him* — the pronouns stack, IO before DO:
+
+- *Le doy el libro a mi hijo.* → *Se **lo** doy.* — IO (le) + DO (lo).
+
+| IO | + | DO | → |
+|---|---|---|---|
+| me, te, le, nos, os, les | | lo / la / los / las | me lo, te la, nos los... |
+
+## le becomes se
+
+*Le lo* and *les lo* don't exist — Spanish can't have two pronouns starting with l. So le/les turn into **se** before lo/la/los/las:
+
+- *Le he dado tu teléfono.* → *Se lo he dado.*
+
+**se** = to/for him, her, you (formal), them — context or an *a + person* phrase says who:
+
+- *Se lo doy **a mi hijo**.*
+
+## Everything still parks before the verb
+
+*Me la regaló Andrea.* (Andrea gave it to me.) After an infinitive: *Quiero dárselo* (give him it).
+
+## One more wrinkle: lo vs le for people
+
+For male people as direct objects, Spain often uses **le** where Latin America uses **lo** (*Le amo* / *Lo amo*). Both are understood; the app teaches **lo**.`,
+    examples: [
+      { es: "¿El libro? Se lo doy a mi hijo.", en: "The book? I give it to my son." },
+      { es: "Mi madre me da un café por la mañana.", en: "My mother gives me a coffee in the morning." },
+      { es: "Te lo escribo en español.", en: "I'm writing it to you in Spanish." },
+    ],
+    introducesVocab: ["dar", "se"],
+  },
+
+  "preterite-regular": {
+    body: `# Preterite Regular: what happened
+
+## The endings — a completed past event
+
+| person | -ar (trabajar) | -er (comer) | -ir (vivir) |
+|---|---|---|---|
+| yo | trabaj**é** | com**í** | viv**í** |
+| tú | trabaj**aste** | com**iste** | viv**iste** |
+| él/ella/usted | trabaj**ó** | com**ió** | viv**ió** |
+| nosotros | trabaj**amos** | com**imos** | viv**imos** |
+| vosotros | trabaj**asteis** | com**isteis** | viv**isteis** |
+| ellos/ustedes | trabaj**aron** | com**ieron** | viv**ieron** |
+
+Note the accents: **-é** and **-ó** carry one (they're rule-breakers — see the accent node). The -er and -ir tables are identical.
+
+## When to use it
+
+One moment, finished: *ayer, anoche, la semana pasada, en 1995, hace dos meses*.
+
+- *Ayer trabajé en la escuela.* — Yesterday I worked at the school.
+- *Viví dos años en California.* — I lived in California for two years (it ended).
+
+## The yo-form spelling fixes
+
+-car → -qué (*saqué*), -gar → -gué (*llegué*), -zar → -cé (*empecé*) — just to keep the sound.`,
+    examples: [
+      { es: "Ayer trabajé en la escuela.", en: "Yesterday I worked at the school." },
+      { es: "Comí sopa y pan en la noche.", en: "I ate soup and bread at night." },
+      { es: "Viví dos años en California.", en: "I lived in California for two years." },
+    ],
+    introducesVocab: ["ayer", "anoche", "la semana pasada"],
+  },
+
+  "preterite-irregulars": {
+    body: `# Preterite Irregulars: the big seven
+
+## ser and ir are identical in the preterite
+
+| person | ser / ir |
+|---|---|
+| yo | **fui** |
+| tú | fuiste |
+| él/ella/usted | **fue** |
+| nosotros | fuimos |
+| vosotros | fuisteis |
+| ellos/ustedes | **fueron** |
+
+- *Ayer **fue** mi cumpleaños.* (ser) — *Ayer **fui** a la escuela.* (ir) — context decides.
+
+## The uv/u-pattern family — all singular-shaped, no accents
+
+| verb | yo | él |
+|---|---|---|
+| estar | estuv**e** | estuv**o** |
+| tener | tuv**e** | tuv**o** |
+| poder | pud**e** | pud**o** |
+| poner | pus**e** | pus**o** |
+| saber | sup**e** | sup**o** |
+| hacer | **hice** | **hizo** (z keeps the s-sound) |
+| querer | quise | quiso (⚠ = "I tried / I refused to") |
+
+Same stems take the same endings: -e, -iste, -o, -imos, -isteis, -ieron — **no accents anywhere**.
+
+## Boot verbs and the y-change
+
+- *pedir → pidió, pidieron* (e→i) and *dormir → durmió, durmieron* (o→u) — only in the boot.
+- *leer → leyó, leyeron* (the i+y rule you met in the gerund).`,
+    examples: [
+      { es: "Ayer fue mi cumpleaños. Fui a la escuela.", en: "Yesterday was my birthday. I went to school." },
+      { es: "Hice la comida en casa.", en: "I made the food at home." },
+      { es: "Tuve un problema con el coche.", en: "I had a problem with the car." },
+    ],
+    introducesVocab: [],
+  },
+
+  "imperfect": {
+    body: `# Imperfect: the background past
+
+## The endings — only three irregular verbs in the whole tense
+
+| person | -ar (trabajar) | -er (comer) / -ir (vivir) |
+|---|---|---|
+| yo | trabaj**aba** | com**ía** / viv**ía** |
+| tú | trabajabas | comías / vivías |
+| él/ella/usted | trabajaba | comía / vivía |
+| nosotros | trabaj**ábamos** | comíamos / vivíamos |
+| vosotros | trabajabais | comíais / vivíais |
+| ellos/ustedes | trabajaban | comían / vivían |
+
+The irregular trio, worth memorizing whole:
+
+| ser | ir | ver |
+|---|---|---|
+| era, eras, era... | iba, ibas, iba... | veía, veías, veía... |
+
+## What it's for
+
+The imperfect paints: **habitual actions, descriptions, ongoing states** — what *used to be* or *was going on*:
+
+- *Antes, mi familia **vivía** en California.* — used to live.
+- *Siempre **comía** sopa.* — always ate (habit).
+- *Mi madre **leía** novelas en la noche.* — would read (repeatedly).
+
+Time markers: *antes, siempre, todos los días, cuando era niño*.
+
+## The one-line split
+
+Preterite = **events** (it happened, then it stopped). Imperfect = **background** (what things were like, what usually happened).`,
+    examples: [
+      { es: "Antes, mi familia vivía en California.", en: "Before, my family used to live in California." },
+      { es: "Siempre comía sopa.", en: "I always used to eat soup." },
+      { es: "Mi madre leía novelas en la noche.", en: "My mother used to read novels at night." },
+    ],
+    introducesVocab: ["antes", "siempre"],
+  },
+
+  "preterite-vs-imperfect": {
+    body: `# Preterite vs Imperfect: the big junction
+
+## Two cameras on the same past
+
+- **Preterite** = the camera on the *action*: what happened, once, finished. (*Ayer fui al cine.*)
+- **Imperfect** = the camera on the *scene*: what things were like, what usually happened. (*Antes vivía en California; ahora vivo en la ciudad.*)
+
+## The classic pair in one sentence
+
+- *Siempre **comía** sopa; ayer **comí** pan.* — the habit (imperfect) meets the one-time event (preterite).
+- *Cuando **era** pequeño, mi familia **vivía** en California.* — description and ongoing state, both imperfect.
+- *Anoche **estuve** en casa.* — one finished evening, preterite.
+
+## When they collide
+
+The imperfect sets the scene, the preterite is the event inside it:
+
+- *Estaba durmiendo cuando **llegó** mi hermano.* — was sleeping (background) ... arrived (event).
+
+## The past progressive
+
+**estaba + gerund** = was in the middle of it: *estaba trabajando, estaba comiendo* — same gerund forms you already own, just *estaba* in front.
+
+## Time markers as your compass
+
+| preterite territory | imperfect territory |
+|---|---|
+| ayer, anoche, la semana pasada | antes, siempre, todos los días |
+| en 1995, hace dos meses | cuando era pequeño |
+
+Ask yourself: **event or background?** That's the whole fork.`,
+    examples: [
+      { es: "Antes vivía en California; ahora vivo en la ciudad.", en: "I used to live in California; now I live in the city." },
+      { es: "Ayer fui al cine.", en: "Yesterday I went to the cinema." },
+      { es: "Siempre comía sopa; ayer comí pan.", en: "I always ate soup; yesterday I ate bread." },
+    ],
+    introducesVocab: [],
+  },
 };
