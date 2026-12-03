@@ -2,7 +2,7 @@
 
 Phased plan for v1. Each phase ends with something deployed and usable. Estimate in days of evenings, not sprints.
 
-Status: Phases 0–7 done. Phase 7 shipped writing exercises: translate prompts from mastered lessons' examples plus guided production from known vocab's example sentences, word-level diff grading with accept/edit, server-authoritative re-grading, `uses_count` bumps for correctly used words, and the "I wanted to say X" add-word flow. Phase 6 shipped reading exercises from the known dictionary (180-sentence bank, ≤1 glossed unknown, tap-to-gloss, "I knew it" into FSRS). Deployed at spanish.05152024.xyz. Next up: Phase 8 (stats & polish).
+Status: **v1 complete (Phases 0–8 done), deployed.** Phase 8 shipped the stats dashboard (streak, due forecast, dictionary growth, per-branch mastery, most/least-used words) and PWA installability (manifest, icons, service worker, mobile meta). Phases 6–7 shipped reading/writing exercises from the known dictionary. Next: actually use it; follow-up ideas live in `docs/follow-up-ideas.md`.
 
 ## Phase 0 — Scaffold & deploy pipeline (0.5 day)
 - Vite + React + TS scaffold with `@cloudflare/vite-plugin`, Hono server in `src/server`, empty SPA shell.
@@ -57,6 +57,7 @@ Status: Phases 0–7 done. Phase 7 shipped writing exercises: translate prompts 
 - Dashboard: streak, due forecast, dictionary growth, per-branch mastery, most/least-used words.
 - PWA manifest + mobile-friendly layout (reviews on phone matter).
 - **Done when:** v1 complete; deploy; start actually learning.
+- **Shipped (2026-12):** pure streak/forecast helpers in `src/server/stats.ts`; `GET /api/stats`; `#/stats` dashboard in `src/client/features/stats/`; PWA manifest + rasterized star-path icons + cache-less passthrough service worker + `viewport-fit=cover` / theme-color / apple meta.
 
 ## Explicit non-goals for v1
 - Speaking/listening/TTS, LLM grading or passage generation, multi-user anything, Anki import/export (follow-up doc), gamification beyond streak.
