@@ -607,4 +607,24 @@ export const sentences: Sentence[] = [
   { text: "¿De dónde sos?", translation: "Where are you from? (vos)", requiresVocab: ["dónde"], requiresConcepts: ["vos-forms"] },
   { text: "¿Vos podés venir?", translation: "Can you come? (vos)", requiresVocab: ["venir"], requiresConcepts: ["vos-forms"] },
   { text: "Vos tenés razón.", translation: "You're right. (vos)", requiresVocab: ["tener"], requiresConcepts: ["vos-forms"] },
+
+  // c1-nouns-atypical
+  { text: "El músico toca la música.", translation: "The musician plays the music.", requiresVocab: ["el músico", "la música", "tocar"], requiresConcepts: ["c1-nouns-atypical"] },
+  { text: "La fruta está en la mesa.", translation: "The fruit is on the table.", requiresVocab: ["la fruta"], requiresConcepts: ["c1-nouns-atypical"] },
+  { text: "Como dos kiwis.", translation: "I eat two kiwis.", requiresVocab: ["comer", "dos"], requiresConcepts: ["c1-nouns-atypical"] },
+
+  // c1-article-uses
+  { text: "Quiero patatas y huevos.", translation: "I want potatoes and eggs.", requiresVocab: ["querer", "la patata", "el huevo"], requiresConcepts: ["c1-article-uses"] },
+  { text: "La han hecho directora.", translation: "They've made her director.", requiresVocab: ["la"], requiresConcepts: ["c1-article-uses", "direct-object-pronouns"] },
+  { text: "El presidente está preocupado.", translation: "The President is worried.", requiresVocab: ["el presidente", "estar"], requiresConcepts: ["c1-article-uses"] },
+
+  // c1-article-value
+  { text: "En el museo hay un Picasso.", translation: "There's a Picasso in the museum.", requiresVocab: ["hay"], requiresConcepts: ["c1-article-value", "hay-impersonal"] },
+  { text: "Mi madre es una santa.", translation: "My mother is a saint.", requiresVocab: ["mi", "la madre"], requiresConcepts: ["c1-article-value", "possessives"] },
+  { text: "Los Garcías viven en la ciudad.", translation: "The Garcías live in the city.", requiresVocab: ["vivir", "la ciudad"], requiresConcepts: ["c1-article-value"] },
+
+  // c1-article-lo
+  { text: "¡El frío que hacía ayer!", translation: "How cold it was yesterday!", requiresVocab: ["frío", "ayer"], requiresConcepts: ["c1-article-lo"] },
+  { text: "Lo importante es estudiar.", translation: "What matters is studying.", requiresVocab: ["importante", "estudiar"], requiresConcepts: ["c1-article-lo"] },
+  { text: "¡La de libros que tiene!", translation: "What a lot of books he has!", requiresVocab: ["el libro"], requiresConcepts: ["c1-article-lo"] },
 ];

@@ -574,4 +574,14 @@ export const vocab: Vocab[] = [
   { term: "la justicia", translation: "the justice", partOfSpeech: "noun", exampleSentence: "La justicia es importante.", tags: ["madrigal", "cognates"] },
   { term: "la tendencia", translation: "the tendency", partOfSpeech: "noun", exampleSentence: "Es una tendencia nueva.", tags: ["madrigal", "cognates"] },
   { term: "la agencia", translation: "the agency", partOfSpeech: "noun", exampleSentence: "La agencia está en la ciudad.", tags: ["madrigal", "cognates"] },
+
+  // c1-nouns-atypical
+  { term: "el músico", translation: "the musician", partOfSpeech: "noun", exampleSentence: "El músico toca la música.", tags: ["people"] },
+  { term: "la música", translation: "the music", partOfSpeech: "noun", exampleSentence: "La música es buena.", tags: ["culture"] },
+  { term: "el fruto", translation: "the fruit (botanical)", partOfSpeech: "noun", exampleSentence: "El fruto del árbol es bueno.", tags: ["nature"] },
+  { term: "la fruta", translation: "the fruit (to eat)", partOfSpeech: "noun", exampleSentence: "La fruta está en la mesa.", tags: ["food"] },
+
+  // c1-article-uses
+  { term: "la patata", translation: "the potato", partOfSpeech: "noun", exampleSentence: "Necesitamos patatas.", tags: ["food"] },
+  { term: "el huevo", translation: "the egg", partOfSpeech: "noun", exampleSentence: "Como dos huevos.", tags: ["food"] },
 ];

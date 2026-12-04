@@ -2711,4 +2711,118 @@ If you travel to Buenos Aires, *¿De dónde sos?* is the first sentence you'll h
     ],
     introducesVocab: [],
   },
+
+  "c1-nouns-atypical": {
+    body: `# Gender Pairs & Foreign Plurals
+
+## Same word, two genders, two meanings
+
+Many noun pairs differ only in gender — and the meaning splits systematically:
+
+- **tree vs fruit:** el cerezo (cherry tree) / la cereza (cherry) — manzano/manzana, naranjo/naranja
+- **person vs discipline:** el músico (musician) / la música (music) — el físico/la física
+- **one vs the set:** el leño (a log) / la leña (firewood, the pile)
+- **size or shape:** el barco (ship) / la barca (boat)
+
+The lesson: **learn the article with the meaning**, not with the spelling. *La música* isn't "a female musician" — that's *la músico*? No — it's *el músico*. The article carries the sense.
+
+## Plurals of borrowed words
+
+Foreign endings adapt before pluralizing:
+
+- vowel endings just take -s: *carné → carnés, kiwi → kiwis, boutique → boutiques*
+- -y endings become **-í**: *penalti → penaltis, poni → ponis, samurái → samuráis*
+- most consonant endings keep their form and add -s: *airbag → airbags*
+
+English loans are everywhere in modern Spanish — they pluralize by Spanish rules, not English ones (*los tailandeses food trucks*... no: *los food trucks* — the s rides at the end).`,
+    examples: [
+      { es: "El músico toca la música.", en: "The musician plays the music." },
+      { es: "La cereza es el fruto del cerezo.", en: "The cherry is the fruit of the cherry tree." },
+      { es: "Como dos kiwis.", en: "I eat two kiwis." },
+    ],
+    introducesVocab: ["el músico", "la música", "el fruto", "la fruta"],
+  },
+
+  "c1-article-uses": {
+    body: `# Articles at C1: the edge cases
+
+## Category objects stay bare — but concrete ones don't
+
+You know the rule from the article-absence node. At C1 the contrast sharpens:
+
+- *Necesitamos patatas y huevos.* — the category (any potatoes)
+- *¿Dónde están **las** llaves?* — the specific ones I lost
+
+## Designation verbs drop the article
+
+With verbs that assign a role — **hacer, nombrar, declarar, elegir, proclamar** — the role complement takes no article:
+
+- *La **han hecho** directora.* — They've made her director.
+- *Nos **nombraron** representantes.*
+
+## The unique one keeps its article
+
+*El Presidente está preocupado.* — there's exactly one President; the article marks uniqueness, not just gender. Same for *la luna, el sol* — you own *la luna* already.`,
+    examples: [
+      { es: "Necesitamos patatas y huevos.", en: "We need potatoes and eggs." },
+      { es: "La han hecho directora.", en: "They've made her director." },
+      { es: "El Presidente está preocupado.", en: "The President is worried." },
+    ],
+    introducesVocab: ["la patata", "el huevo"],
+  },
+
+  "c1-article-value": {
+    body: `# Articles on Names: un Picasso, los Garcías
+
+## Names usually go bare — with four exceptions
+
+1. **With titles:** *El agente Serrano está enfermo.* — but drop it when addressing: *Agente Serrano, un trabajo para usted.*
+2. **To single one out:** *El Julión que llamó no es mi primo.* — that Julión, not the other one.
+3. **Family-style plurals:** *Los Garcías son muy numerosos en España.* — the Garcías (family/extended).
+4. **As a model or work:** *En el museo hay **un** Picasso.* — one Picasso (a painting by him).
+
+## un/una as an intensifier
+
+The indefinite article can mean "a real/total...":
+
+- *Mi madre es **una** santa.* — a total saint.
+- *Están hechos **unos** hombres.* — they're proper men now.
+- Colloquial boosters: ***todo** un hombre* · ***un señor** problema* (= a hell of a problem).
+
+English almost never says "a" here — this is a Spanish-ear drill: hear *es una santa* as praise, not as a count.`,
+    examples: [
+      { es: "En el museo hay un Picasso.", en: "There's a Picasso in the museum." },
+      { es: "Mi madre es una santa.", en: "My mother is a saint." },
+      { es: "Los Garcías viven en la ciudad.", en: "The Garcías live in the city." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-article-lo": {
+    body: `# El and Lo with Punch: ¡El frío que hacía!
+
+## el/la + noun + que — the amount exclamation
+
+*¡**El frío que** hacía ayer!* — the cold we had yesterday (= it was SO cold). The article measures the amount:
+
+- *¡La sed que tengo!* — how thirsty I am.
+- *No te imaginas los dolores que tengo.*
+
+**La de + noun** multiplies: *¡La de libros que tiene!* — what a heap of books he owns.
+
+## lo + adjective/adverb — the quality exclamation
+
+- *¡**Lo mal** que conduce!* — how badly he drives!
+- *No sabes **lo lista** que es.* — you have no idea how smart she is.
+
+## lo alone — "the thing that is"
+
+You've met *lo que* (the relative). Standalone **lo + adjective** names the abstract quality: ***Lo importante** es estudiar.* — the important thing is to study. One little article, three jobs — all of them very Spanish.`,
+    examples: [
+      { es: "¡El frío que hacía ayer!", en: "How cold it was yesterday!" },
+      { es: "Lo importante es estudiar.", en: "What matters is studying." },
+      { es: "¡La de libros que tiene!", en: "What a lot of books he has!" },
+    ],
+    introducesVocab: [],
+  },
 };

@@ -603,6 +603,34 @@ export const concepts = [
     kind: "conjugation",
     sortKey: 322,
   },
+  {
+    id: "c1-nouns-atypical",
+    title: "Gender Pairs & Foreign Plurals",
+    summary: "el cerezo/la cereza meaning splits, and borrowed words that pluralize Spanish-style.",
+    kind: "grammar",
+    sortKey: 330,
+  },
+  {
+    id: "c1-article-uses",
+    title: "Articles at C1: the edge cases",
+    summary: "Bare category objects vs concrete ones, designation verbs without article.",
+    kind: "grammar",
+    sortKey: 331,
+  },
+  {
+    id: "c1-article-value",
+    title: "Articles on Names: un Picasso, los Garcías",
+    summary: "Four exceptions for proper names, and un/una as an intensifier.",
+    kind: "grammar",
+    sortKey: 332,
+  },
+  {
+    id: "c1-article-lo",
+    title: "El and Lo with Punch: ¡El frío que hacía!",
+    summary: "Amount exclamations with el + noun + que, and lo + adjective naming the quality.",
+    kind: "grammar",
+    sortKey: 333,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -711,4 +739,9 @@ export const edges: Edge[] = [
   { from: "concession-clauses", to: "consequence-clauses" },
   { from: "consequence-clauses", to: "impersonal-sentences" },
   { from: "capitalization", to: "vos-forms" },
+  // C1-C2 book — nouns & articles band (from source-map-c1c2.json)
+  { from: "possessives", to: "c1-nouns-atypical" },
+  { from: "c1-nouns-atypical", to: "c1-article-uses" },
+  { from: "c1-article-uses", to: "c1-article-value" },
+  { from: "c1-article-value", to: "c1-article-lo" },
 ];

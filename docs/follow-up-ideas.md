@@ -31,11 +31,26 @@ Proficiency tier proposal: *new → learned (review state) → used (produced co
 
 ## Mechanics & motivation
 
+- **Vocabulary builder (Anki-style daily intake).** A dedicated flow that introduces ~30 new words a day (from the dictionary's unlearned pool, themed sets, or harvested from reading/writing), separate from the FSRS review queue: preview word → meaning → first examples, then the words enter FSRS tomorrow. The dictionary is already FSRS-ready; this is the intake surface it lacks.
+- **Timing on the review buttons.** Show how long the answer took on the flip (and optionally per grade), feeding a speed signal into grading suggestions or stats — Anki shows card time; cheap and useful.
 - **Knowledge graph as heat map.** Color nodes by *time since last use* — the star map doubles as your forgetting curve.
 - **Uses-based proficiency tiers.** Promote a word to "owned" only after N correct productions across different exercise types, not just reviews.
 - **Streaks-lite.** Single streak counter + daily goal (reviews + one exercise), no Duolingo-style manipulation.
 - **Weekly digest.** Self-emailed (or cron-generated) summary: words owned, nodes mastered, due forecast. Via a Workers cron trigger.
 - **Anki export/import.** Dump your dictionary + FSRS state into Anki format as a safety net; possibly import existing decks.
+
+## Exercises backlog (brainstorm)
+
+- **Conjugation practice.** Given a pronoun + verb + tense in English ("tú / to speak / preterite"), produce the Spanish form. Needs a tense picker (present, preterite, imperfect, future, conditional, present subjunctive…); feeds both the verb's vocab entry and the owning concept's mastery. See the related Anki conjugation-deck idea.
+- **Graded readers.** Short curated texts per level; each reader shows the grammar lessons it exercises and tracks unknown words into the dictionary. Sits at rung 2 of the reading ladder.
+- **Video ear-training.** Watch a clip with a transcript; unknown key words get one-tap added to vocab; after, comprehension questions. Transcript → vocab pipeline could reuse the sentence-mining idea.
+- **Key phrases & idioms.** A phrase bank (idioms, collocations, conversational chunks) as first-class dictionary entries with usage notes; practice via fill-in and translation like vocab.
+- **Open question — what other exercise types?** Cloze/dictation, listening-first flashcards, sentence rebuilding, error correction (spot the mistake in a generated sentence), dialogue completion. Worth a pass over the follow-up doc when adding any new surface.
+
+## Home & navigation ideas
+
+- **Dashboard home.** The home page becomes a dashboard: today's suggested next lesson, due reviews, reading/writing suggestion, streak — and the star path gets its own full-height page (`#/map`). The map is beautiful but eats the whole screen; daily planning shouldn't require panning a graph.
+- (Nav/dropdown hamburger already shipped.)
 
 ## Platform
 
