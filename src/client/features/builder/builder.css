@@ -1,0 +1,33 @@
+.builder {
+  max-width: 34rem;
+}
+
+.builder-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.builder h1 {
+  color: #ffd75e;
+  margin: 0 0 1rem;
+}
+
+.builder .count {
+  color: #6b7385;
+  font-size: 0.85rem;
+}
+
+.builder-actions {
+  margin-top: 1rem;
+}
+
+.builder-actions .grade {
+  width: 100%;
+}
+
+.builder .back {
+  color: #6b7385;
+  text-decoration: none;
+  font-size: 0.85rem;
+}

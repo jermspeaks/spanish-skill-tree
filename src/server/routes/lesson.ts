@@ -101,10 +101,11 @@ lessonRoutes.get("/api/lesson/:id", async (c) => {
     const terms = vocab.map((v) => v.term);
     const placeholders = terms.map(() => "?").join(", ");
     const card = newCard();
+    const now = Date.now();
     await db
       .prepare(
-        `INSERT INTO vocab_card_state (vocab_id, due, stability, difficulty, elapsed_days, scheduled_days, reps, lapses, state, last_review, uses_count, learning_steps)
-         SELECT id, ?, ?, ?, ?, ?, ?, ?, ?, NULL, 0, ? FROM vocabulary WHERE term IN (${placeholders})
+        `INSERT INTO vocab_card_state (vocab_id, due, stability, difficulty, elapsed_days, scheduled_days, reps, lapses, state, last_review, uses_count, learning_steps, source, created_at)
+         SELECT id, ?, ?, ?, ?, ?, ?, ?, ?, NULL, 0, ?, 'lesson', ? FROM vocabulary WHERE term IN (${placeholders})
          ON CONFLICT(vocab_id) DO NOTHING`,
       )
       .bind(
@@ -117,6 +118,7 @@ lessonRoutes.get("/api/lesson/:id", async (c) => {
         card.lapses,
         card.state,
         card.learning_steps,
+        now,
         ...terms,
       )
       .run();

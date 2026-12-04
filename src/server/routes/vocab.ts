@@ -118,9 +118,10 @@ vocabRoutes.post("/api/vocabulary", async (c) => {
 
   const id = inserted.meta.last_row_id;
   const card = newCard();
+  const now = Date.now();
   await db
     .prepare(
-      "INSERT INTO vocab_card_state (vocab_id, due, stability, difficulty, elapsed_days, scheduled_days, reps, lapses, state, last_review, uses_count, learning_steps) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?)",
+      "INSERT INTO vocab_card_state (vocab_id, due, stability, difficulty, elapsed_days, scheduled_days, reps, lapses, state, last_review, uses_count, learning_steps, source, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?, 'user', ?)",
     )
     .bind(
       id,
@@ -134,6 +135,7 @@ vocabRoutes.post("/api/vocabulary", async (c) => {
       card.state,
       null,
       card.learning_steps,
+      now,
     )
     .run();
 

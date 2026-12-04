@@ -3,6 +3,7 @@ import type { VocabEntry } from "../shared/vocab";
 import type { ReadingItem } from "../server/reading";
 import type { WritingItem, WritingResult } from "../server/writing";
 import type { DueBucket } from "../server/stats";
+import type { BuilderCandidate } from "../server/builder";
 
 async function request<T>(method: string, path: string, body?: unknown): Promise<T> {
   const r = await fetch(path, {
@@ -59,6 +60,19 @@ export const api = {
       { results },
     ),
   stats: () => request<StatsPayload>("GET", "/api/stats"),
+  builderQueue: () =>
+    request<{
+      items: BuilderCandidate[];
+      learnedToday: number;
+      dailyLimit: number;
+      remaining: number;
+    }>("GET", "/api/builder/queue"),
+  builderLearn: (vocabId: number) =>
+    request<{ learned: number; due: number; dailyLimit: number }>(
+      "POST",
+      "/api/builder/learn",
+      { vocabId },
+    ),
 };
 
 export type StatsPayload = {

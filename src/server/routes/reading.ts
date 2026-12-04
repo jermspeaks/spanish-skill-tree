@@ -149,10 +149,10 @@ readingRoutes.post("/api/reading/complete", async (c) => {
       await db
         .prepare(
           `INSERT INTO vocab_card_state (vocab_id, due, stability, difficulty, elapsed_days,
-             scheduled_days, reps, lapses, state, last_review, uses_count, learning_steps)
-           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?)`,
+             scheduled_days, reps, lapses, state, last_review, uses_count, learning_steps, source, created_at)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?, 'reading', ?)`,
         )
-        .bind(row.id, f.due, f.stability, f.difficulty, f.elapsed_days, f.scheduled_days, f.reps, f.lapses, f.state, f.last_review, f.learning_steps)
+        .bind(row.id, f.due, f.stability, f.difficulty, f.elapsed_days, f.scheduled_days, f.reps, f.lapses, f.state, f.last_review, f.learning_steps, now.getTime())
         .run();
     }
   }

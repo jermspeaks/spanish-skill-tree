@@ -22,6 +22,7 @@ export function Nav({
     { href: "#/reading", label: "reading", active: route.name === "reading" },
     { href: "#/writing", label: "writing", active: route.name === "writing" },
     { href: "#/stats", label: "stats", active: route.name === "stats" },
+    { href: "#/build", label: "build", active: route.name === "builder" },
   ];
 
   const onNavigate = () => setOpen(false);
