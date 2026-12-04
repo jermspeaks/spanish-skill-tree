@@ -599,4 +599,10 @@ export const vocab: Vocab[] = [
 
   // c1-opinion-moods
   { term: "más", translation: "more", partOfSpeech: "adverb", exampleSentence: "Quiero más café, por favor.", tags: ["quantity", "core"] },
+
+  // c1-object-pronouns-values
+  { term: "caer bien", translation: "to be liked (of a person)", partOfSpeech: "phrase", exampleSentence: "¿Os caen bien mis amigos?", tags: ["idioms"] },
+
+  // c1-relative-clauses
+  { term: "cuyo", translation: "whose", partOfSpeech: "determiner", exampleSentence: "Tengo un amigo cuyo padre es fotógrafo.", tags: ["pronouns", "core"] },
 ];

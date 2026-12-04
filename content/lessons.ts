@@ -3366,4 +3366,228 @@ Same logic in time: *Ven **cuando quieras**.* — whenever it suits you (no mome
     ],
     introducesVocab: [],
   },
+
+  "c1-pronoun-values": {
+    body: `# Subject Pronouns at C1: mostly silent
+
+## The verb ending already says it
+
+Spanish drops *yo, tú, él...* unless they add something — contrast, emphasis, clarification:
+
+- *Tú vives con tus padres, ¿verdad? **Nosotros** no tenemos móvil.* — the contrast forces the pronoun in.
+- *¿Cuándo acabaste **tú** la carrera?* — clarifying who exactly.
+
+## Never ellos/ellas for an unknown subject
+
+"Their calling me" isn't ***Ellos** me han llamado* — unknown agents use **se** or a noun: *Se me ha llamado.* / *Unos vecinos me han llamado.*
+
+## él mismo, ello
+
+- ***Él mismo** lo hizo.* — HE did it himself (emphasis on identity).
+- ***Ello** explains why...* — neuter *ello* refers to a whole idea, not a thing: *No quiero hablar más de **ello**.*
+
+The C1 ear-skill: when a Spanish speaker says *yo/tú/él* out loud, they're signaling something — listen for what.`,
+    examples: [
+      { es: "Nosotros no tenemos móvil.", en: "WE don't have a phone." },
+      { es: "Lo hizo él mismo.", en: "He did it himself." },
+      { es: "No quiero hablar de ello.", en: "I don't want to talk about it." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-object-pronouns-values": {
+    body: `# Object Pronouns at C1: register and idioms
+
+## leísmo — the accepted blur
+
+For male people as direct objects, Spain prefers **le** (*Le han elegido Presidente*), Latin America **lo** — and inside impersonal *se* constructions, le/les is the polite standard everywhere:
+
+- *A esta chica **la** conozco.* (Spain too) vs ***Se le** ve muy bien.* — impersonal se + le.
+
+## le/les doubles with the name
+
+*Le + name* stays normal at C1: ***Le** han regalado unas entradas **a mis padres**.*
+
+## The idioms that ride on IO pronouns
+
+- ***caer bien/mal**: *¿Os **caen bien** mis amigos?* — do my friends land well with you? (= do you like them?)
+- ***hacer caso**: *No **les** hace caso nadie.* — nobody pays them any attention.
+
+These verb+IO pairs are fixed vocabulary — learn them as chunks, exactly like *gustar*.`,
+    examples: [
+      { es: "Esa señora nos está mirando.", en: "That lady is watching us." },
+      { es: "Me han regalado unas entradas.", en: "They've given me some tickets." },
+      { es: "¿Os caen bien mis amigos?", en: "Do you like my friends?" },
+    ],
+    introducesVocab: ["caer bien"],
+  },
+
+  "c1-reflexive-values": {
+    body: `# Me/Te/Se at C1: interest and accidents
+
+## The reflexive you own — plus who actually does it
+
+*Me, te, se* cover self-directed actions (*Se afeita ya*) — but also actions done **for the person's benefit**, even by someone else:
+
+- *Los Virizuela **se han hecho** un chalé en la sierra.* — the builder built it; the se marks whose.
+- *Tengo que **cortarme** el pelo.* — the hairdresser will do the cutting.
+- *Me **bebí** un café.* — I drank a coffee (for myself, with relish).
+
+## The accidental se — Spanish's best trick
+
+Things that "happen to you" get *se + IO + verb*:
+
+- ***Se me olvidó** el libro.* — the book forgot itself on me.
+- *Se nos cayó el vaso.* — the glass fell (from us).
+
+No blame, no agency — the event just happened to land on you. English can't say this; Spanish uses it a dozen times a day.
+
+## para sí, consigo
+
+*Preposiciones + sí* = third-person self: *Lo hizo **para sí**.* — for himself. **consigo** = with him/her/themselves: *Se llevó las llaves **consigo**.*`,
+    examples: [
+      { es: "Se han hecho un chalé en la sierra.", en: "They've had a chalet built in the mountains." },
+      { es: "Se me olvidó el libro.", en: "I forgot the book." },
+      { es: "Lo hizo para sí.", en: "He did it for himself." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-se-constructions": {
+    body: `# Se Constructions at C1: impersonal and passive
+
+## Impersonal se — with a subjunctive too
+
+*se + third singular* for "people in general" — and it can pull a clause into the subjunctive:
+
+- *Cada vez **se trabaja** más y **se gana** menos.*
+- ***Se esperaba que lloviera.*** — it was expected that it would rain (impersonal se + imperfect subjunctive — two machineries in one verb).
+
+## The one prohibition
+
+Verbs that already carry *se* can't go impersonal: ~se ducha mucho aquí is wrong — say ***La gente** se ducha...* — *la gente* is the escape hatch.
+
+## Passive se — the agent disappears
+
+*se + verb + a + person* (or just the object) when the doer doesn't matter:
+
+- ***Se acusó** a los detenidos de robo.* — the detained were accused (who accused them? irrelevant).
+- ***Se necesitan** extras.* — extras are needed.
+- Compare the named version: *La policía acusó a los detenidos...* — same fact, agent visible.
+
+This is how newspapers and instructions say everything without blaming anyone.`,
+    examples: [
+      { es: "Cada vez se trabaja más.", en: "People work more and more." },
+      { es: "Se esperaba que lloviera.", en: "It was expected that it would rain." },
+      { es: "Se necesitan extras.", en: "Extras are needed." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-relative-clauses": {
+    body: `# Relative Clauses at C1: commas and cuyo
+
+## Restrictive vs explicative — the comma decides
+
+**Restrictive** (identifies which one — no comma): *¿Habéis visto los documentos **que estaban** en mi mesa?* — only those documents count.
+
+**Explicative** (extra info — commas): *Mi madre, **que vive** en California, habla español.* — she's already identified; the clause just adds color. Remove it and the sentence still points at the same person.
+
+## With prepositions: que grows an article
+
+*con/para/de + que* needs the article: *la chica **con la que** trabajo* — or the heavier *el cual/la cual* in writing.
+
+## cuyo — the possessive relative
+
+*Tengo un amigo **cuyo** padre es fotógrafo.* — whose father is a photographer. *Cuyo* agrees with the thing possessed (cuyo padre, cuya casa, cuyos libros) and sounds formal — in speech people often dodge it: *un amigo que tiene un padre fotógrafo.*`,
+    examples: [
+      { es: "¿Habéis visto los documentos que estaban en mi mesa?", en: "Have you seen the documents that were on my desk?" },
+      { es: "Tengo un amigo cuyo padre es fotógrafo.", en: "I have a friend whose father is a photographer." },
+      { es: "La chica con la que trabajo es de California.", en: "The girl I work with is from California." },
+    ],
+    introducesVocab: ["cuyo"],
+  },
+
+  "c1-interrogatives-values": {
+    body: `# Questions at C1: general vs specific, and the temper
+
+## quién/qué/cuál — pick by what you're asking
+
+- **General**: *¿**Quién** ha llamado?* · *¿**Qué** es un samurái?*
+- **Specific, among options**: *¿**Cuál** es tu profesor?* · *¿**Con qué** arquitecto trabajas?* (or *¿Con quién trabajas?* — person vs thing decides quién/qué)
+
+## ¿Por qué no...? — the suggestion
+
+*¿Por qué no llamamos a Lola?* — why don't we call her? Indicative inside; it's an invitation, not a real question about reasons.
+
+## Interrogative + diablos/demonios — the temper
+
+- *¿**Quién diablos** te ha vendido este coche?* — who the devil sold you this car?
+- *¿**Dónde demonios** vive Mónica?* — where on earth...?
+- Softer register: *¿Cómo es que...?* — how come...?
+
+The exclamation marks and the tone do half the work — the interrogative just stands in front and lets you vent.`,
+    examples: [
+      { es: "¿Quién ha llamado?", en: "Who called?" },
+      { es: "¿Por qué no llamamos a Lola?", en: "Why don't we call Lola?" },
+      { es: "¿Qué demonios haces aquí?", en: "What the devil are you doing here?" },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-exclamatives": {
+    body: `# Exclamatives at C1: surprise, quantity, manner
+
+## ¡Quién iba a pensar...! — the surprise formula
+
+*Quién + iba a / podría + infinitive* = "who would have thought":
+
+- *¡**Quién iba a pensar** que Ana se iba a divorciar!*
+- *¡**Quién pudiera** estar allí!* — if only one could be there (wish flavor).
+
+## ¡Qué de...! ¡Cuánta...! — quantity outbursts
+
+- *¡**Qué de** niños!* — what a lot of kids!
+- *¡**Cuánta** gente!* — so many people!
+
+## ¡Cómo + verbo! — the manner outburst
+
+*¡**Cómo come**!* — how he eats! (context and tone decide praise or complaint: *¡Cómo canta!... preciosa* vs *...desafinado*).
+
+## ¡Vaya...! — the all-purpose exclaimer
+
+*¡**Vaya** casa!* — what a house! *¡Vaya día!* — what a day! *Vaya* sticks before the noun and means "some...!" — admiration or disgust, tone decides.`,
+    examples: [
+      { es: "¡Quién iba a pensar eso!", en: "Who'd have thought it!" },
+      { es: "¡Qué de niños!", en: "What a lot of children!" },
+      { es: "¡Vaya casa!", en: "What a house!" },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-mente-adverbs": {
+    body: `# -mente at C1: stacking and shading
+
+## The formation you own — plus the tilde rule
+
+Feminine adjective + *mente*, keeping any written accent: *fácil → fácil**mente***, *clara → clara**mente***, *instintivamente, evidentemente*.
+
+## Stacked adverbs: only the last one dresses up
+
+Two -mente adverbs in a row share the tail: *Habla **lenta y claramente**.* — slowly and clearly (not ~lentamente y claramente). One of Spanish's tidier rules.
+
+## Beyond manner: degree
+
+-mente also scales adjectives and participles: ***locamente** enamorados* — madly in love, ***cuidadosamente** tallada* — carefully carved, ***profundamente** interesado*.
+
+## The C1 ear-skill
+
+English often prefers a different shape — *claramente que no* = "clearly, no"; *evidentemente* = "obviously". These sentence-adverbs open and frame whole statements rather than describing one verb.`,
+    examples: [
+      { es: "Me lo dijo claramente.", en: "He told me clearly." },
+      { es: "Están locamente enamorados.", en: "They're madly in love." },
+      { es: "Habla lenta y claramente.", en: "He speaks slowly and clearly." },
+    ],
+    introducesVocab: [],
+  },
 };

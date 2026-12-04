@@ -764,6 +764,62 @@ export const concepts = [
     kind: "grammar",
     sortKey: 355,
   },
+  {
+    id: "c1-pronoun-values",
+    title: "Subject Pronouns at C1: mostly silent",
+    summary: "Drop unless emphasizing, never ellos for unknown agents, él mismo and ello.",
+    kind: "grammar",
+    sortKey: 360,
+  },
+  {
+    id: "c1-object-pronouns-values",
+    title: "Object Pronouns at C1: register and idioms",
+    summary: "leísmo in impersonal se, le + name doubling, caer bien and hacer caso.",
+    kind: "grammar",
+    sortKey: 361,
+  },
+  {
+    id: "c1-reflexive-values",
+    title: "Me/Te/Se at C1: interest and accidents",
+    summary: "Benefit reflexives (se han hecho un chalé) and the accidental se (se me olvidó).",
+    kind: "grammar",
+    sortKey: 362,
+  },
+  {
+    id: "c1-se-constructions",
+    title: "Se Constructions at C1",
+    summary: "Impersonal se with a subjunctive, the la-gente escape hatch, and passive se.",
+    kind: "grammar",
+    sortKey: 363,
+  },
+  {
+    id: "c1-relative-clauses",
+    title: "Relative Clauses at C1: commas and cuyo",
+    summary: "Restrictive vs explicative by comma, preposition + article + que, and cuyo.",
+    kind: "grammar",
+    sortKey: 364,
+  },
+  {
+    id: "c1-interrogatives-values",
+    title: "Questions at C1: general vs specific, and the temper",
+    summary: "quién/qué/cuál by ask-type, ¿por qué no...? suggestions, diablos/demonios.",
+    kind: "grammar",
+    sortKey: 365,
+  },
+  {
+    id: "c1-exclamatives",
+    title: "Exclamatives at C1",
+    summary: "¡Quién iba a pensar...!, ¡Qué de niños!, ¡Cómo come!, ¡Vaya casa!",
+    kind: "grammar",
+    sortKey: 366,
+  },
+  {
+    id: "c1-mente-adverbs",
+    title: "-mente at C1: stacking and shading",
+    summary: "Tildes kept, only the last adverb dressed, degree adverbs on adjectives.",
+    kind: "grammar",
+    sortKey: 367,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -904,4 +960,13 @@ export const edges: Edge[] = [
   { from: "present-perfect", to: "c1-compound-subjunctive" },
   { from: "imperfect-subjunctive", to: "c1-compound-subjunctive" },
   { from: "time-clauses", to: "c1-subjunctive-future-value" },
+  // Pronouns / relatives / adverbs (C1) bands — parent-anchored
+  { from: "prepositional-pronouns", to: "c1-pronoun-values" },
+  { from: "combined-object-pronouns", to: "c1-object-pronouns-values" },
+  { from: "reflexive-pronouns", to: "c1-reflexive-values" },
+  { from: "impersonal-sentences", to: "c1-se-constructions" },
+  { from: "relative-clauses", to: "c1-relative-clauses" },
+  { from: "interrogatives", to: "c1-interrogatives-values" },
+  { from: "exclamations", to: "c1-exclamatives" },
+  { from: "manner-adverbs", to: "c1-mente-adverbs" },
 ];

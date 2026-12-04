@@ -721,4 +721,44 @@ export const sentences: Sentence[] = [
   { text: "Necesitan alguien que hable español.", translation: "They need someone who speaks Spanish.", requiresVocab: ["hablar"], requiresConcepts: ["c1-subjunctive-future-value"] },
   { text: "Compra todo el pan que necesites.", translation: "Buy all the bread you need.", requiresVocab: ["todo", "el pan"], requiresConcepts: ["c1-subjunctive-future-value", "indefinite-determiners"] },
   { text: "Ven cuando quieras.", translation: "Come whenever you want.", requiresVocab: ["querer"], requiresConcepts: ["c1-subjunctive-future-value", "time-clauses"] },
+
+  // c1-pronoun-values
+  { text: "Nosotros no tenemos móvil.", translation: "WE don't have a phone.", requiresVocab: ["tener", "no"], requiresConcepts: ["c1-pronoun-values"] },
+  { text: "Lo hizo él mismo.", translation: "He did it himself.", requiresVocab: ["lo", "hacer"], requiresConcepts: ["c1-pronoun-values"] },
+  { text: "No quiero hablar de ello.", translation: "I don't want to talk about it.", requiresVocab: ["hablar", "no"], requiresConcepts: ["c1-pronoun-values"] },
+
+  // c1-object-pronouns-values
+  { text: "Esa señora nos está mirando.", translation: "That lady is watching us.", requiresVocab: ["nos", "estar"], requiresConcepts: ["c1-object-pronouns-values"] },
+  { text: "Me han regalado unas entradas.", translation: "They've given me some tickets.", requiresVocab: ["me", "haber"], requiresConcepts: ["c1-object-pronouns-values", "present-perfect"] },
+  { text: "¿Os caen bien mis amigos?", translation: "Do you like my friends?", requiresVocab: ["caer bien", "mi"], requiresConcepts: ["c1-object-pronouns-values"] },
+
+  // c1-reflexive-values
+  { text: "Se han hecho un chalé en la sierra.", translation: "They've had a chalet built in the mountains.", requiresVocab: [], requiresConcepts: ["c1-reflexive-values"] },
+  { text: "Se me olvidó el libro.", translation: "I forgot the book.", requiresVocab: ["el libro"], requiresConcepts: ["c1-reflexive-values"] },
+  { text: "Lo hizo para sí.", translation: "He did it for himself.", requiresVocab: ["lo", "hacer", "para"], requiresConcepts: ["c1-reflexive-values", "por-vs-para"] },
+
+  // c1-se-constructions
+  { text: "Cada vez se trabaja más.", translation: "People work more and more.", requiresVocab: ["trabajar", "más"], requiresConcepts: ["c1-se-constructions"] },
+  { text: "Se esperaba que lloviera.", translation: "It was expected that it would rain.", requiresVocab: [], requiresConcepts: ["c1-se-constructions", "imperfect-subjunctive"] },
+  { text: "Se necesitan extras.", translation: "Extras are needed.", requiresVocab: [], requiresConcepts: ["c1-se-constructions"] },
+
+  // c1-relative-clauses
+  { text: "¿Habéis visto los documentos que estaban en mi mesa?", translation: "Have you seen the documents that were on my desk?", requiresVocab: ["mi", "ver"], requiresConcepts: ["c1-relative-clauses", "present-perfect"] },
+  { text: "Tengo un amigo cuyo padre es fotógrafo.", translation: "I have a friend whose father is a photographer.", requiresVocab: ["cuyo"], requiresConcepts: ["c1-relative-clauses"] },
+  { text: "La chica con la que trabajo es de California.", translation: "The girl I work with is from California.", requiresVocab: ["trabajar"], requiresConcepts: ["c1-relative-clauses"] },
+
+  // c1-interrogatives-values
+  { text: "¿Quién ha llamado?", translation: "Who called?", requiresVocab: ["quién", "haber"], requiresConcepts: ["c1-interrogatives-values", "present-perfect"] },
+  { text: "¿Por qué no llamamos a Lola?", translation: "Why don't we call Lola?", requiresVocab: ["porque"], requiresConcepts: ["c1-interrogatives-values"] },
+  { text: "¿Qué demonios haces aquí?", translation: "What the devil are you doing here?", requiresVocab: ["hacer", "aquí"], requiresConcepts: ["c1-interrogatives-values"] },
+
+  // c1-exclamatives
+  { text: "¡Quién iba a pensar eso!", translation: "Who'd have thought it!", requiresVocab: ["pensar"], requiresConcepts: ["c1-exclamatives"] },
+  { text: "¡Qué de niños!", translation: "What a lot of children!", requiresVocab: [], requiresConcepts: ["c1-exclamatives"] },
+  { text: "¡Vaya casa!", translation: "What a house!", requiresVocab: ["la casa"], requiresConcepts: ["c1-exclamatives"] },
+
+  // c1-mente-adverbs
+  { text: "Me lo dijo claramente.", translation: "He told me clearly.", requiresVocab: ["lo", "decir"], requiresConcepts: ["c1-mente-adverbs", "combined-object-pronouns"] },
+  { text: "Están locamente enamorados.", translation: "They're madly in love.", requiresVocab: [], requiresConcepts: ["c1-mente-adverbs"] },
+  { text: "Habla lenta y claramente.", translation: "He speaks slowly and clearly.", requiresVocab: ["hablar"], requiresConcepts: ["c1-mente-adverbs"] },
 ];
