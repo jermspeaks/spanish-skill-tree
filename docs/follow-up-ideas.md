@@ -42,7 +42,7 @@ Proficiency tier proposal: *new → learned (review state) → used (produced co
 ## Exercises backlog (brainstorm)
 
 - **Conjugation practice.** Given a pronoun + verb + tense in English ("tú / to speak / preterite"), produce the Spanish form. Needs a tense picker (present, preterite, imperfect, future, conditional, present subjunctive…); feeds both the verb's vocab entry and the owning concept's mastery. See the related Anki conjugation-deck idea.
-- **Graded readers.** Short curated texts per level; each reader shows the grammar lessons it exercises and tracks unknown words into the dictionary. Sits at rung 2 of the reading ladder.
+- ~~**Graded readers.**~~ **Shipped 2026-12:** library + in-app chapter reader over the 26 Paco Ardit novellas, coverage-fit signal, tap-to-gloss, inline add-word, per-chapter progress. Deferred parts: linking readers to the grammar lessons they exercise, and harvesting the ~32k Spanish-only sentence candidates into the drill bank (still needs translations — author or generate).
 - **Video ear-training.** Watch a clip with a transcript; unknown key words get one-tap added to vocab; after, comprehension questions. Transcript → vocab pipeline could reuse the sentence-mining idea.
 - **Key phrases & idioms.** A phrase bank (idioms, collocations, conversational chunks) as first-class dictionary entries with usage notes; practice via fill-in and translation like vocab.
 - **Open question — what other exercise types?** Cloze/dictation, listening-first flashcards, sentence rebuilding, error correction (spot the mistake in a generated sentence), dialogue completion. Worth a pass over the follow-up doc when adding any new surface.
