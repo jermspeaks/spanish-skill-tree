@@ -2,7 +2,7 @@
 
 Phased plan for v1. Each phase ends with something deployed and usable. Estimate in days of evenings, not sprints.
 
-Status: **v1 complete (Phases 0–8 done), deployed.** Phase 8 shipped the stats dashboard (streak, due forecast, dictionary growth, per-branch mastery, most/least-used words) and PWA installability (manifest, icons, service worker, mobile meta). Phases 6–7 shipped reading/writing exercises from the known dictionary. Content pipeline: **all 132 concepts authored (A1→C2)** — both *Gramática de uso* books fully mapped and promoted — with 443 seed vocab and 566 tagged reading sentences; remaining content work is Madrigal vocab curation (see `docs/content-sources.md`). Deployed at spanish.05152024.xyz.
+Status: **v1 complete (Phases 0–8 done), deployed.** Phase 8 shipped the stats dashboard (streak, due forecast, dictionary growth, per-branch mastery, most/least-used words) and PWA installability (manifest, icons, service worker, mobile meta). Phases 6–7 shipped reading/writing exercises from the known dictionary. Content pipeline: **complete (2026-12)** — all 132 concepts authored (A1→C2, both *Gramática de uso* books) and the full Madrigal harvest curated, for 1,118 seed vocab and 566 tagged reading sentences (see `docs/content-sources.md`). Deployed at spanish.05152024.xyz.
 
 ## Phase 0 — Scaffold & deploy pipeline (0.5 day)
 - Vite + React + TS scaffold with `@cloudflare/vite-plugin`, Hono server in `src/server`, empty SPA shell.

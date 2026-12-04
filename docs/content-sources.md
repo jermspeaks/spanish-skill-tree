@@ -62,7 +62,7 @@ Promotion workflow (per concept):
 
 Do **not** auto-promote drafts. The extracted text is OCR raw material; lesson bodies must be rewritten, and `introducesVocab` must reference vocab that exists in the seed.
 
-Status: **132 of 132 concepts authored (2026-12)** — the complete mapped corpus: all 85 A1-B2 concepts live in the star path plus all 47 C1-C2 concepts (parent-anchored off the B1/B2 nodes they deepen). 443 seed vocab, 566 tagged reading sentences. Remaining pipeline work: finish Madrigal vocab curation (~400 rule-ready terms in `content/drafts/madrigal-curated.json`).
+Status: **132 of 132 concepts authored (2026-12)** — the complete mapped corpus: all 85 A1-B2 concepts live in the star path plus all 47 C1-C2 concepts (parent-anchored off the B1/B2 nodes they deepen). **Madrigal vocab fully curated (2026-12):** the whole 1,159-candidate harvest is in the seed — 443 hand-authored + 675 script-curated (`content/vocab-madrigal-generated.ts`) — for **1,118 seed vocab** and 566 tagged reading sentences. The content pipeline is complete.
 
 ## Extraction quality caveats
 
@@ -74,7 +74,7 @@ Status: **132 of 132 concepts authored (2026-12)** — the complete mapped corpu
 
 1. ~~**Promote the A1-B2 tranches**~~ — done: all 85 A1-B2 concepts authored (2026-12).
 2. ~~**C1-C2 source map and promotion**~~ — done: all 106 units mapped to 47 draft concepts in `content/drafts/source-map-c1c2.json`, and all 47 authored (2026-12). The complete star path spans A1→C2: 132 concepts, 140 edges.
-3. **Madrigal vocab curation** — in progress (2026-12): `npm run vocab:curate` dedupes the 1,159 candidates against the seed and derives English from Madrigal's word-formation categories into `content/drafts/madrigal-curated.json`. Three curated tranches shipped (~170 terms); remaining ready-list tranches get thinner as the tail turns abstract, and irregular cognates always need hand fixes (traducción, experiencia, sistema…).
+3. ~~**Madrigal vocab curation**~~ — done (2026-12): the full harvest is curated into the seed (1,118 terms). `npm run vocab:curate` regenerates `content/vocab-madrigal-generated.ts` from the candidates (ending-inferred categories, hand-translation map, junk filter, template examples); `content/vocab.ts` imports it.
 4. **Madrigal lesson mapping**: lessons 1–5 word-formation categories map naturally onto `cognates-gender`; later lessons (irregular verb groups, pronouns, past tenses) provide examples + vocab for existing nodes.
 
 ## Non-goals
