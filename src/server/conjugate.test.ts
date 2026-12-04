@@ -80,6 +80,104 @@ describe("irregular verbs", () => {
   });
 });
 
+describe("imperfect subjunctive (derived from the preterite)", () => {
+  it("conjugates -ra forms for regulars and irregulars", () => {
+    expect(conjugate("hablar", "imperfectSubjunctiveRa", "yo")).toBe("hablara");
+    expect(conjugate("hablar", "imperfectSubjunctiveRa", "nosotros")).toBe("habláramos");
+    expect(conjugate("hablar", "imperfectSubjunctiveRa", "ellos")).toBe("hablaran");
+    expect(conjugate("tener", "imperfectSubjunctiveRa", "tu")).toBe("tuvieras");
+    expect(conjugate("tener", "imperfectSubjunctiveRa", "nosotros")).toBe("tuviéramos");
+    expect(conjugate("hacer", "imperfectSubjunctiveRa", "el")).toBe("hiciera");
+    expect(conjugate("dormir", "imperfectSubjunctiveRa", "el")).toBe("durmiera");
+    expect(conjugate("pedir", "imperfectSubjunctiveRa", "ellos")).toBe("pidieran");
+    expect(conjugate("decir", "imperfectSubjunctiveRa", "nosotros")).toBe("dijéramos");  });
+
+  it("conjugates -se forms with the same stems", () => {
+    expect(conjugate("hablar", "imperfectSubjunctiveSe", "el")).toBe("hablase");
+    expect(conjugate("hablar", "imperfectSubjunctiveSe", "nosotros")).toBe("hablásemos");
+    expect(conjugate("tener", "imperfectSubjunctiveSe", "tu")).toBe("tuvieses");
+    expect(conjugate("ser", "imperfectSubjunctiveSe", "vosotros")).toBe("fueseis");
+    expect(conjugate("estar", "imperfectSubjunctiveSe", "yo")).toBe("estuviese");
+  });
+
+  it("keeps the reflexive pronoun", () => {
+    expect(conjugate("levantarse", "imperfectSubjunctiveRa", "yo")).toBe("me levantara");
+  });
+});
+
+describe("imperatives", () => {
+  it("uses the eight irregular tú forms and 3rd-person present otherwise", () => {
+    expect(conjugate("hablar", "imperative", "tu")).toBe("habla");
+    expect(conjugate("tener", "imperative", "tu")).toBe("ten");
+    expect(conjugate("decir", "imperative", "tu")).toBe("di");
+    expect(conjugate("hacer", "imperative", "tu")).toBe("haz");
+    expect(conjugate("poner", "imperative", "tu")).toBe("pon");
+    expect(conjugate("salir", "imperative", "tu")).toBe("sal");
+    expect(conjugate("ser", "imperative", "tu")).toBe("sé");
+    expect(conjugate("ir", "imperative", "tu")).toBe("ve");
+    expect(conjugate("venir", "imperative", "tu")).toBe("ven");
+    expect(conjugate("dormir", "imperative", "tu")).toBe("duerme"); // boot kept
+    expect(conjugate("tocar", "imperative", "tu")).toBe("toca");
+  });
+
+  it("derives usted/ustedes from the subjunctive and vosotros mechanically", () => {
+    expect(conjugate("hablar", "imperative", "el")).toBe("hable");
+    expect(conjugate("hablar", "imperative", "el" === "el" ? "ellos" : "ellos")).toBe("hablen");
+    expect(conjugate("comer", "imperative", "nosotros")).toBe("comamos");
+    expect(conjugate("hablar", "imperative", "vosotros")).toBe("hablad");
+    expect(conjugate("comer", "imperative", "vosotros")).toBe("comed");
+    expect(conjugate("escribir", "imperative", "vosotros")).toBe("escribid");
+    expect(conjugate("tener", "imperative", "vosotros")).toBe("tened");
+    expect(conjugate("ser", "imperative", "vosotros")).toBe("sed");
+    expect(conjugate("ir", "imperative", "vosotros")).toBe("id");
+    expect(conjugate("estar", "imperative", "nosotros")).toBe("estemos");
+    expect(conjugate("poner", "imperative", "el")).toBe("ponga");
+  });
+
+  it("negatives are no + subjunctive, reflexive pronouns first", () => {
+    expect(conjugate("hablar", "negativeImperative", "tu")).toBe("no hables");
+    expect(conjugate("tener", "negativeImperative", "el")).toBe("no tenga");
+    expect(conjugate("levantarse", "negativeImperative", "tu")).toBe("no te levantes");
+    expect(conjugate("acostarse", "negativeImperative", "nosotros")).toBe("no nos acostemos");
+  });
+});
+
+describe("perfect tenses", () => {
+  it("builds participles, regular and irregular", () => {
+    expect(conjugate("hablar", "presentPerfect", "yo")).toBe("he hablado");
+    expect(conjugate("comer", "presentPerfect", "vosotros")).toBe("habéis comido");
+    expect(conjugate("hacer", "pastPerfect", "tu")).toBe("habías hecho");
+    expect(conjugate("decir", "pastPerfect", "el")).toBe("había dicho");
+    expect(conjugate("ver", "futurePerfect", "nosotros")).toBe("habremos visto");
+    expect(conjugate("escribir", "conditionalPerfect", "ellos")).toBe("habrían escrito");
+    expect(conjugate("poner", "presentPerfectSubjunctive", "yo")).toBe("haya puesto");
+    expect(conjugate("volver", "pastPerfectSubjunctive", "el")).toBe("hubiera vuelto");
+    expect(conjugate("morir", "presentPerfect", "ellos")).toBe("han muerto");
+  });
+
+  it("accents ído after vowel stems and keeps reflexive pronouns first", () => {
+    expect(conjugate("leer", "presentPerfect", "yo")).toBe("he leído");
+    expect(conjugate("vivir", "presentPerfect", "tu")).toBe("has vivido");
+    expect(conjugate("levantarse", "pastPerfect", "yo")).toBe("me había levantado");
+  });
+});
+
+describe("progressives", () => {
+  it("uses estar + gerund with the -ir boot and y-changes", () => {
+    expect(conjugate("hablar", "presentProgressive", "yo")).toBe("estoy hablando");
+    expect(conjugate("comer", "presentProgressive", "el")).toBe("está comiendo");
+    expect(conjugate("dormir", "presentProgressive", "tu")).toBe("estás durmiendo");
+    expect(conjugate("pedir", "presentProgressive", "el")).toBe("está pidiendo");
+    expect(conjugate("leer", "presentProgressive", "nosotros")).toBe("estamos leyendo");
+    expect(conjugate("seguir", "presentProgressive", "ellos")).toBe("están siguiendo");
+  });
+
+  it("puts reflexive pronouns before estar", () => {
+    expect(conjugate("levantarse", "presentProgressive", "yo")).toBe("me estoy levantando");
+    expect(conjugate("ducharse", "pastProgressive", "el")).toBe("se estaba duchando");
+  });
+});
+
 describe("reflexives", () => {
   it("strips the se and adds the person pronoun", () => {
     expect(reflexiveBase("levantarse")).toBe("levantar");

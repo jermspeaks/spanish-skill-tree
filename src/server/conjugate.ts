@@ -15,7 +15,19 @@ export type Tense =
   | "imperfect"
   | "future"
   | "conditional"
-  | "presentSubjunctive";
+  | "presentSubjunctive"
+  | "imperfectSubjunctiveRa"
+  | "imperfectSubjunctiveSe"
+  | "imperative"
+  | "negativeImperative"
+  | "presentPerfect"
+  | "pastPerfect"
+  | "futurePerfect"
+  | "conditionalPerfect"
+  | "presentPerfectSubjunctive"
+  | "pastPerfectSubjunctive"
+  | "presentProgressive"
+  | "pastProgressive";
 
 export type Stem = { stem: string };
 type PersonMap = Partial<Record<Person, string>>;
@@ -29,8 +41,17 @@ const CONDITIONAL_ENDINGS: Record<Person, string> = {
   yo: "ía", tu: "ías", el: "ía", nosotros: "íamos", vosotros: "íais", ellos: "ían",
 };
 
+/** Tenses conjugated by regular endings (everything else dispatches first). */
+type SimpleTense =
+  | "present"
+  | "preterite"
+  | "imperfect"
+  | "future"
+  | "conditional"
+  | "presentSubjunctive";
+
 const REGULAR_ENDINGS: Record<
-  Tense,
+  SimpleTense,
   Record<"ar" | "er" | "ir", Record<Person, string>>
 > = {
   present: {
@@ -206,6 +227,9 @@ const IRREGULAR: Record<string, VerbIrregular> = {
 
 export const PERSONS: Person[] = ["yo", "tu", "el", "nosotros", "vosotros", "ellos"];
 
+/** Persons that imperative forms exist for (no first person singular). */
+export const IMPERATIVE_PERSONS: Person[] = ["tu", "el", "nosotros", "vosotros", "ellos"];
+
 /** Display pronouns (reflexive verbs get their object pronoun separately). */
 export const PERSON_PRONOUN: Record<Person, string> = {
   yo: "yo",
@@ -243,33 +267,182 @@ function stripInfinitiveEnd(verb: string): string {
 
 /** Conjugate one verb in one tense for one person. */
 export function conjugate(verb: string, tense: Tense, person: Person): string {
+  // Perfect tenses: (reflexive pronoun) + haber + participle.
+  const haberForms = PERFECT_HABER[tense];
+  if (haberForms) {
+    const aux = haberForms[person];
+    const part = participle(verb);
+    const refl = reflexiveBase(verb);
+    return refl ? `${REFLEXIVE_PRONOUN[person]} ${aux} ${part}` : `${aux} ${part}`;
+  }
+
+  // Progressives: (reflexive pronoun) + estar + gerund.
+  if (tense === "presentProgressive" || tense === "pastProgressive") {
+    const estarForm =
+      tense === "presentProgressive"
+        ? conjugate("estar", "present", person)
+        : conjugate("estar", "imperfect", person);
+    const refl = reflexiveBase(verb);
+    const ger = gerund(verb);
+    return refl ? `${REFLEXIVE_PRONOUN[person]} ${estarForm} ${ger}` : `${estarForm} ${ger}`;
+  }
+
+  // Imperatives. Affirmative reflexives are excluded upstream (attached
+  // pronouns need accent handling); negative ones use subjunctive + "no".
+  if (tense === "imperative") {
+    return imperativeForm(verb, person);
+  }
+  if (tense === "negativeImperative") {
+    return `no ${conjugate(verb, "presentSubjunctive", person)}`;
+  }
+
+  // Imperfect subjunctive is derived from the preterite — no data tables.
+  if (tense === "imperfectSubjunctiveRa" || tense === "imperfectSubjunctiveSe") {
+    const base = reflexiveBase(verb) ?? verb;
+    const form = imperfectSubjunctive(
+      base,
+      tense === "imperfectSubjunctiveRa" ? "ra" : "se",
+      person,
+    );
+    const refl = reflexiveBase(verb);
+    return refl ? `${REFLEXIVE_PRONOUN[person]} ${form}` : form;
+  }
+
   const base = reflexiveBase(verb) ?? verb;
-  const irregular = IRREGULAR[base]?.[tense];
+  const simple = tense as SimpleTense;
+  const irregular = IRREGULAR[base]?.[simple];
 
   let form: string;
   if (irregular) {
     if ("stem" in irregular) {
-      const endings = tense === "future" ? FUTURE_ENDINGS : CONDITIONAL_ENDINGS;
+      const endings = simple === "future" ? FUTURE_ENDINGS : CONDITIONAL_ENDINGS;
       form = irregular.stem + endings[person];
     } else if (irregular[person]) {
       form = irregular[person] as string;
     } else {
-      form = regular(base, tense, person);
+      form = regular(base, simple, person);
     }
   } else {
-    form = regular(base, tense, person);
+    form = regular(base, simple, person);
   }
 
   const refl = reflexiveBase(verb);
   return refl ? `${REFLEXIVE_PRONOUN[person]} ${form}` : form;
 }
 
-function regular(verb: string, tense: Tense, person: Person): string {
+function regular(verb: string, tense: SimpleTense, person: Person): string {
   // Future/conditional endings attach to the whole infinitive
   // (hablar-án); every other tense strips it (habl-ando).
   const stem = tense === "future" || tense === "conditional" ? verb : stripInfinitiveEnd(verb);
   return stem + REGULAR_ENDINGS[tense][stemType(verb)][person];
 }
+
+/** Acute-accent a vowel (for imperfect-subjunctive nosotros/vosotros). */
+function acute(v: string): string {
+  return { a: "á", e: "é", i: "í", o: "ó", u: "ú" }[v] ?? v;
+}
+
+function accentLastVowel(s: string): string {
+  const m = /[aeiou](?=[^aeiou]*$)/.exec(s);
+  if (!m || m.index === undefined) return s;
+  return s.slice(0, m.index) + acute(m[0]) + s.slice(m.index + 1);
+}
+
+/**
+ * Imperfect subjunctive, both variants, derived from the preterite:
+ * the stem is the preterite ellos form minus -ron (tuvieron → tuvie-),
+ * which is exactly the special stem for every irregular verb.
+ * -ra: tuviera, tuvieras, tuviera, tuviéramos, tuvierais, tuvieran
+ * -se: tuviese, tuvieses, tuviese, tuviésemos, tuvieseis, tuviesen
+ */
+function imperfectSubjunctive(base: string, variant: "ra" | "se", person: Person): string {
+  const stem = conjugate(base, "preterite", "ellos").replace(/ron$/, "");
+  if (person === "nosotros" || person === "vosotros") {
+    // Only the nosotros form is esdrújula (habláramos/fuésemos); vosotros
+    // forms are llanas — hablarais, fueseis — and take no written accent.
+    if (person === "nosotros") {
+      return accentLastVowel(stem) + (variant === "ra" ? "ramos" : "semos");
+    }
+    return stem + (variant === "ra" ? "rais" : "seis");
+  }
+  const endings = variant === "ra" ? ["ra", "ras", "ra", "", "", "ran"] : ["se", "ses", "se", "", "", "sen"];
+  return stem + endings[PERSONS.indexOf(person)];
+}
+
+/** Irregular tú imperatives (the classic eight); everything else is the 3rd-person present. */
+const TU_IMPERATIVE: Record<string, string> = {
+  tener: "ten", decir: "di", hacer: "haz", poner: "pon",
+  salir: "sal", ser: "sé", ir: "ve", venir: "ven",
+};
+
+function imperativeForm(verb: string, person: Person): string {
+  const base = reflexiveBase(verb) ?? verb;
+  let form: string;
+  if (person === "tu") {
+    form = TU_IMPERATIVE[base] ?? conjugate(base, "present", "el");
+  } else if (person === "el" || person === "ellos" || person === "nosotros") {
+    // usted / ustedes / nosotros come from the present subjunctive.
+    form = conjugate(base, "presentSubjunctive", person);
+  } else {
+    // vosotros: infinitive minus -r plus -d (hablad, tened, sed, id).
+    form = `${base.slice(0, -1)}d`;
+  }
+  const refl = reflexiveBase(verb);
+  // Affirmative reflexives attach the pronoun (accent handling deferred;
+  // they're excluded from sessions) — negative ones keep it separate.
+  return refl ? `${REFLEXIVE_PRONOUN[person]} ${form}` : form;
+}
+
+/** Irregular past participles; everything else is -ado/-ido. */
+const PARTICIPLE_IRREGULAR: Record<string, string> = {
+  hacer: "hecho", decir: "dicho", ver: "visto", escribir: "escrito",
+  poner: "puesto", volver: "vuelto", morir: "muerto",
+};
+
+export function participle(verb: string): string {
+  const base = reflexiveBase(verb) ?? verb;
+  const irregular = PARTICIPLE_IRREGULAR[base];
+  if (irregular) return irregular;
+  const stem = stripInfinitiveEnd(base);
+  // Stem ends in a vowel (leer, oír, creer) → accented ído.
+  return /[aeiouáéíóú]$/.test(stem) ? `${stem}ído` : `${stem}${stemType(base) === "ar" ? "ado" : "ido"}`;
+}
+
+/** Gerunds: regular -ando/-iendo plus the -ir boot and y-changes. */
+const GERUND_OVERRIDE: Record<string, string> = {
+  dormir: "durmiendo", morir: "muriendo", pedir: "pidiendo",
+  sentir: "sintiendo", seguir: "siguiendo", leer: "leyendo",
+};
+
+export function gerund(verb: string): string {
+  const base = reflexiveBase(verb) ?? verb;
+  const override = GERUND_OVERRIDE[base];
+  if (override) return override;
+  const stem = stripInfinitiveEnd(base);
+  return stem + (stemType(base) === "ar" ? "ando" : "iendo");
+}
+
+/** haber in the tenses compounds need (present perfect → past perfect subjunctive). */
+const PERFECT_HABER: Partial<Record<Tense, Record<Person, string>>> = {
+  presentPerfect: {
+    yo: "he", tu: "has", el: "ha", nosotros: "hemos", vosotros: "habéis", ellos: "han",
+  },
+  pastPerfect: {
+    yo: "había", tu: "habías", el: "había", nosotros: "habíamos", vosotros: "habíais", ellos: "habían",
+  },
+  futurePerfect: {
+    yo: "habré", tu: "habrás", el: "habrá", nosotros: "habremos", vosotros: "habréis", ellos: "habrán",
+  },
+  conditionalPerfect: {
+    yo: "habría", tu: "habrías", el: "habría", nosotros: "habríamos", vosotros: "habríais", ellos: "habrían",
+  },
+  presentPerfectSubjunctive: {
+    yo: "haya", tu: "hayas", el: "haya", nosotros: "hayamos", vosotros: "hayáis", ellos: "hayan",
+  },
+  pastPerfectSubjunctive: {
+    yo: "hubiera", tu: "hubieras", el: "hubiera", nosotros: "hubiéramos", vosotros: "hubierais", ellos: "hubieran",
+  },
+};
 
 export const TENSE_CONCEPT: Record<Tense, string> = {
   present: "regular-present",
@@ -278,6 +451,18 @@ export const TENSE_CONCEPT: Record<Tense, string> = {
   future: "future-simple",
   conditional: "conditional-simple",
   presentSubjunctive: "subjunctive-regular",
+  imperfectSubjunctiveRa: "imperfect-subjunctive",
+  imperfectSubjunctiveSe: "imperfect-subjunctive",
+  imperative: "tu-commands",
+  negativeImperative: "tu-commands",
+  presentPerfect: "present-perfect",
+  pastPerfect: "pluscuamperfecto",
+  futurePerfect: "future-simple",
+  conditionalPerfect: "conditional-simple",
+  presentPerfectSubjunctive: "c1-compound-subjunctive",
+  pastPerfectSubjunctive: "c1-pluscuamperfecto-values",
+  presentProgressive: "estar-progressive",
+  pastProgressive: "c1-progressives",
 };
 
 export const TENSE_EN: Record<Tense, string> = {
@@ -287,10 +472,26 @@ export const TENSE_EN: Record<Tense, string> = {
   future: "future",
   conditional: "conditional",
   presentSubjunctive: "present subjunctive",
+  imperfectSubjunctiveRa: "imperfect subjunctive (-ra)",
+  imperfectSubjunctiveSe: "imperfect subjunctive (-se)",
+  imperative: "imperative",
+  negativeImperative: "negative imperative",
+  presentPerfect: "present perfect",
+  pastPerfect: "past perfect",
+  futurePerfect: "future perfect",
+  conditionalPerfect: "conditional perfect",
+  presentPerfectSubjunctive: "present perfect subjunctive",
+  pastPerfectSubjunctive: "past perfect subjunctive",
+  presentProgressive: "present progressive",
+  pastProgressive: "past progressive",
 };
 
 export const TENSES: Tense[] = [
   "present", "preterite", "imperfect", "future", "conditional", "presentSubjunctive",
+  "imperfectSubjunctiveRa", "imperfectSubjunctiveSe", "imperative", "negativeImperative",
+  "presentPerfect", "pastPerfect", "futurePerfect", "conditionalPerfect",
+  "presentPerfectSubjunctive", "pastPerfectSubjunctive",
+  "presentProgressive", "pastProgressive",
 ];
 
 /**

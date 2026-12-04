@@ -5,6 +5,8 @@ import { gradeAnswer } from "../grade";
 import {
   conjugate,
   isThirdPersonOnly,
+  IMPERATIVE_PERSONS,
+  PERSONS,
   PERSON_PRONOUN,
   TENSES,
   TENSE_CONCEPT,
@@ -36,15 +38,6 @@ const verbRowSchema = z.object({
 
 const tenseSchema = z.enum(TENSES as [Tense, ...Tense[]]);
 
-const TENSES_BY_MASTERY = [
-  "present",
-  "preterite",
-  "imperfect",
-  "future",
-  "conditional",
-  "presentSubjunctive",
-] as const;
-
 /** Build a session: learned verbs × mastered tenses, unique verbs. */
 conjugateRoutes.get("/api/conjugate/session", async (c) => {
   const limit = Math.min(Number(c.req.query("limit") ?? 12), 25);
@@ -68,13 +61,15 @@ conjugateRoutes.get("/api/conjugate/session", async (c) => {
   const mastered = new Set(
     masteredRes.results.map((r) => r.concept_id),
   );
-  const availableTenses = TENSES_BY_MASTERY.filter((t) => mastered.has(TENSE_CONCEPT[t]));
+  const availableTenses = TENSES.filter((t) => mastered.has(TENSE_CONCEPT[t]));
 
   if (verbs.length === 0 || availableTenses.length === 0) {
     return c.json({ items: [], availableTenses: [] });
   }
 
-  // Sample without repeating a verb; respect gustar-type person limits.
+  // Sample without repeating a verb; respect gustar-type person limits,
+  // imperative person sets, and imperative reflexive exclusion (attached
+  // pronouns need accent handling we don't do yet).
   const used = new Set<number>();
   const items: {
     id: string;
@@ -88,14 +83,29 @@ conjugateRoutes.get("/api/conjugate/session", async (c) => {
   let seed = Date.now() % 2147483647;
   const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 
+  const isImperative = (t: Tense) => t === "imperative" || t === "negativeImperative";
+  const reflexive = (term: string) => term.toLowerCase().endsWith("se");
+  const personsFor = (tense: Tense, term: string): Person[] => {
+    if (isThirdPersonOnly(term)) return tense === "imperative" ? [] : ["el", "ellos"];
+    if (isImperative(tense)) {
+      if (term === "haber") return [];
+      if (tense === "imperative" && reflexive(term)) return [];
+      return IMPERATIVE_PERSONS;
+    }
+    return PERSONS;
+  };
+
   const shuffled = [...verbs].sort(() => rand() - 0.5);
   for (const v of shuffled) {
     if (items.length >= limit) break;
     if (used.has(v.id)) continue;
     if (isThirdPersonOnly(v.term) && !mastered.has("gustar-verbs")) continue;
 
-    const tense = availableTenses[Math.floor(rand() * availableTenses.length)];
-    const persons: Person[] = isThirdPersonOnly(v.term) ? ["el", "ellos"] : ["yo", "tu", "el", "nosotros", "vosotros", "ellos"];
+    // Pick a tense this verb can actually be drilled in.
+    const usable = availableTenses.filter((t) => personsFor(t, v.term).length > 0);
+    if (usable.length === 0) continue;
+    const tense = usable[Math.floor(rand() * usable.length)];
+    const persons = personsFor(tense, v.term);
     const person = persons[Math.floor(rand() * persons.length)];
     used.add(v.id);
     items.push({
