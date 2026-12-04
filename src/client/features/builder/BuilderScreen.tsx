@@ -30,7 +30,7 @@ export function BuilderScreen() {
   const [dailyLimit, setDailyLimit] = useState(30);
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
-  const [dueLabel, setDueLabel] = useState<string | null>(null);
+  const [lastDue, setLastDue] = useState<string | null>(null);
   const [phase, setPhase] = useState<Phase>("loading");
   const [error, setError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
@@ -55,7 +55,7 @@ export function BuilderScreen() {
     try {
       const r = await api.builderLearn(current.id, grade);
       setLearnedToday((n) => n + 1);
-      setDueLabel(dueLabel(r.due));
+      setLastDue(dueLabel(r.due));
       setRevealed(false);
       if (index + 1 < batch.length) {
         setIndex(index + 1);
@@ -154,7 +154,7 @@ export function BuilderScreen() {
         <p className="hint">tap the card to see the meaning</p>
       )}
 
-      {dueLabel && phase === "building" && <p className="hint">last word: {dueLabel}</p>}
+      {lastDue && phase === "building" && <p className="hint">last word: {lastDue}</p>}
       <p className="hint">
         {remainingToday > 0
           ? `${remainingToday} left in today's batch`
