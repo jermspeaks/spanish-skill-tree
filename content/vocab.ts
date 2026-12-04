@@ -590,4 +590,10 @@ export const vocab: Vocab[] = [
 
   // c1-modifiers
   { term: "mojado", translation: "wet / soaked", partOfSpeech: "adjective", exampleSentence: "Llegué toda mojada.", tags: ["descriptions"] },
+
+  // c1-ser-estar-values
+  { term: "contento", translation: "happy / glad", partOfSpeech: "adjective", exampleSentence: "Mi madre está contenta hoy.", tags: ["emotions"] },
+
+  // c1-pluscuamperfecto-values
+  { term: "perder", translation: "to lose", partOfSpeech: "verb", exampleSentence: "No quiero perder el libro.", tags: ["verbs", "power"] },
 ];

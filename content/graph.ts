@@ -666,6 +666,62 @@ export const concepts = [
     kind: "grammar",
     sortKey: 338,
   },
+  {
+    id: "c1-ser-estar-values",
+    title: "Ser and Estar at C1: the same fact, two cameras",
+    summary: "Estar making the permanent temporary on purpose, and the complaint reading.",
+    kind: "grammar",
+    sortKey: 340,
+  },
+  {
+    id: "c1-present-values",
+    title: "The Present Does History: hace... que",
+    summary: "The historical present and Hace + time + que for how long it hasn't happened.",
+    kind: "grammar",
+    sortKey: 341,
+  },
+  {
+    id: "c1-progressives",
+    title: "Estar + Gerund at C1",
+    summary: "Pronouns in front, fast-action narration in the simple present, the annoyance reading.",
+    kind: "grammar",
+    sortKey: 342,
+  },
+  {
+    id: "c1-past-system",
+    title: "The Four Past Cameras",
+    summary: "hice / hacía / he hecho / estaba haciendo — four tenses, four distances.",
+    kind: "grammar",
+    sortKey: 343,
+  },
+  {
+    id: "c1-pluscuamperfecto-values",
+    title: "Pluscuamperfecto at C1: the explanation tense",
+    summary: "había + participle explaining past states through earlier-past causes.",
+    kind: "grammar",
+    sortKey: 344,
+  },
+  {
+    id: "c1-duration-expressions",
+    title: "Duration: llevar and hacía... que",
+    summary: "Present duration with llevar (+ gerund/participle), past duration with hacía... que.",
+    kind: "grammar",
+    sortKey: 345,
+  },
+  {
+    id: "c1-future-values",
+    title: "Future at C1: conjecture and the compound future",
+    summary: "Estará enfermo probability, ¡Será egoísta! objection, and habrá + participle.",
+    kind: "grammar",
+    sortKey: 346,
+  },
+  {
+    id: "c1-conditional-values",
+    title: "Conditional at C1: past conjecture and the compound",
+    summary: "Estaría en el jardín for the past, habría + participle for unreal pasts.",
+    kind: "grammar",
+    sortKey: 347,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -784,4 +840,13 @@ export const edges: Edge[] = [
   { from: "c1-adjective-values", to: "c1-modifiers" },
   { from: "c1-modifiers", to: "c1-possessives-lo-mio" },
   { from: "c1-possessives-lo-mio", to: "c1-distributives" },
+  // Verb tenses (C1) band
+  { from: "c1-distributives", to: "c1-ser-estar-values" },
+  { from: "c1-ser-estar-values", to: "c1-present-values" },
+  { from: "c1-present-values", to: "c1-progressives" },
+  { from: "c1-progressives", to: "c1-past-system" },
+  { from: "c1-past-system", to: "c1-pluscuamperfecto-values" },
+  { from: "c1-pluscuamperfecto-values", to: "c1-duration-expressions" },
+  { from: "c1-duration-expressions", to: "c1-future-values" },
+  { from: "c1-future-values", to: "c1-conditional-values" },
 ];

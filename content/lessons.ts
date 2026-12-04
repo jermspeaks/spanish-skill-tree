@@ -2967,4 +2967,229 @@ Standalone when context fills the gap: *Os espero **a todos**.* · *Te los puede
     ],
     introducesVocab: [],
   },
+
+  "c1-ser-estar-values": {
+    body: `# Ser and Estar at C1: the same fact, two cameras
+
+## The permanent/temporary split — now with emphasis
+
+You own DOCTOR and PLACE. At C1 the point is that **estar can make a permanent-sounding fact temporary on purpose**:
+
+- *Soy soltera, pero estoy feliz.* — being single is my situation; being happy is right now.
+- *Este año estoy muy ocupado.* — this year only (normally I'm not).
+
+## The complaint reading
+
+*estar + adjective* can highlight that the state deviates from the usual: *Está frío* (the coffee, and that's annoying) vs *es frío* (it's a cold dish by nature).
+
+## Identity stays ser
+
+Identification is always *ser*, even when temporary-sounding: *Esta va a ser nuestra habitación.* · *Este soy yo cuando era pequeño.* — the photo identifies, so ser.`,
+    examples: [
+      { es: "Soy soltera, pero estoy feliz.", en: "I'm single, but I'm happy." },
+      { es: "Mario es muy estudioso.", en: "Mario is very studious." },
+      { es: "Mi madre está contenta hoy.", en: "My mother is happy today (unusually so)." },
+    ],
+    introducesVocab: ["contento"],
+  },
+
+  "c1-present-values": {
+    body: `# The Present Does History: hace... que
+
+## The uses you own, tightened
+
+Permanent situations, habits, in-the-moment actions, scheduled futures, instructions, suggestions — all covered by the present-uses node. Two C1 additions:
+
+## The historical present
+
+Narrative past events told in the present — headlines, biographies, stories:
+
+- *Colón **nace** en 1451.* — Columbus IS BORN in 1451.
+- *En 1492 **llega** a América.* — the past becomes vivid.
+
+## Hace + time + que — how long it hasn't happened
+
+*Hace mucho que no como tacos.* — it's been a long time since I've eaten tacos. English reaches for the present perfect; Spanish stays present with *hace* leading. Negatives are the most common use:
+
+- *Hace dos años que no la veo.* — I haven't seen her in two years.
+
+Pair it with *desde/desde hace* from the present-uses node — same family, negative direction.`,
+    examples: [
+      { es: "Colón nace en 1451.", en: "Columbus is born in 1451." },
+      { es: "Hace mucho que no como tacos.", en: "I haven't eaten tacos in a long time." },
+      { es: "¿Salimos esta noche?", en: "Shall we go out tonight?" },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-progressives": {
+    body: `# Estar + Gerund at C1: with pronouns, and when NOT to
+
+## Pronouns ride in front
+
+The progressive takes object pronouns like any conjugated verb — before *estar*:
+
+- *Le estamos cuidando los gatos a Clara.* — we're looking after her cats (le + a Clara doubling, exactly as the IOP node taught).
+
+## Fast-action narration stays in the simple present
+
+Sports commentary and quick sequences don't use the progressive — too slow:
+
+- *Alberto pasa la pelota. Se adentra por la banda y centra.* — each action already done as it's said.
+
+## The annoyance reading
+
+*estar + gerund + siempre* = a repeated action that irritates:
+
+- *Está **siempre** llegando tarde.* — he's ALWAYS arriving late (and it bothers me).
+
+*Siempre* + simple present is neutral; *siempre* + progressive is a complaint.`,
+    examples: [
+      { es: "Le estamos cuidando los gatos a Clara.", en: "We're looking after Clara's cats." },
+      { es: "Está siempre llegando tarde.", en: "He's always arriving late." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-past-system": {
+    body: `# The Four Past Cameras: hice, hacía, he hecho, estaba haciendo
+
+## Four tenses, four distances
+
+| form | camera |
+|---|---|
+| **hice** (preterite) | the event: one moment, finished — *Anoche vi a Sofía.* |
+| **hacía** (imperfect) | the background: habits, descriptions, in-progress scenes — *Cuando estudiaba ruso, fui dos veces a Rusia.* |
+| **he hecho** (perfect) | the open window: today/this week/life experience — *¿Has hecho alguna vez senderismo?* |
+| **estaba haciendo** (progressive) | the ongoing scene interrupted: *estaba durmiendo cuando llegó* |
+
+## Sequences run in preterite
+
+Chained finished actions: *Llegué a casa, me tomé una aspirina y me acosté.* — one, then the next, then the next.
+
+## The imperfect paints the scene the preterite walks through
+
+*Cuando **llegamos** a Oviedo, las calles **estaban** desiertas.* — arrival = event; empty streets = scene. This is the junction node's rule, exercised everywhere at C1.`,
+    examples: [
+      { es: "Cuando vivíamos en Viena, íbamos a la ópera.", en: "When we lived in Vienna, we went to the opera." },
+      { es: "Llegué a casa y me acosté.", en: "I got home and went to bed." },
+      { es: "¿Qué has hecho hoy?", en: "What have you done today?" },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-pluscuamperfecto-values": {
+    body: `# Pluscuamperfecto at C1: the explanation tense
+
+## The earlier-past rule you own — now with consequences
+
+*había + participle* doesn't just sequence; it **explains** a past state:
+
+- *¿Por qué te detuvieron? **Había robado** en una tienda.* — the robbery (earlier past) explains the arrest (past).
+- *No había luz porque se **había averiado** un enchufe.*
+- *Estaba triste porque **había perdido** su trabajo.*
+
+## The time-line test
+
+Ask which past action finished first — that one takes *había*:
+
+- *Cuando me avisó Alberto (2), ya **había firmado** el contrato (1).*
+
+Every irregular participle you own rides along: *había hecho, visto, vuelto, escrito, dicho.*`,
+    examples: [
+      { es: "Se había gastado todo el dinero.", en: "He had spent all the money." },
+      { es: "Cuando llegué, ya había comido.", en: "When I arrived, I had already eaten." },
+      { es: "Estaba triste porque había perdido su trabajo.", en: "He was sad because he had lost his job." },
+    ],
+    introducesVocab: ["perder"],
+  },
+
+  "c1-duration-expressions": {
+    body: `# Duration: llevar and hacía... que
+
+## Present duration: llevar
+
+*Llevar* (to carry) carries **time** — how long you've been in a state:
+
+- *Llevo dos años en California.* — I've been in California for two years.
+- *Llevo una semana **estudiando** español.* — with the gerund for an ongoing activity.
+- *Llevo dos años **jubilado**.* — with a participle for a settled state.
+
+English uses the present perfect; Spanish uses the **present** of llevar. This is the natural answer to *¿Cuánto tiempo llevas aquí?*
+
+## Past duration: hacía + time + que + imperfect
+
+Between two past points, the imperfect carries the clock:
+
+- ***Hacía dos años que conocía** a Sonia cuando nos casamos.* — I had known Sonia for two years when we married.
+- *¡Hacía un siglo que **no nos veíamos**!* — it had been forever since we'd seen each other.
+- Twin form: *No comíamos en un restaurante **desde hacía** casi un año.*
+
+Same shape as the present's *hace... que* — shifted one tense into the past.`,
+    examples: [
+      { es: "Llevo dos años en California.", en: "I've been in California for two years." },
+      { es: "Llevo una semana estudiando español.", en: "I've been studying Spanish for a week." },
+      { es: "Hacía dos años que conocía a Sonia.", en: "I had known Sonia for two years." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-future-values": {
+    body: `# Future at C1: conjecture and the compound future
+
+## The future of the present — probability
+
+The simple future you own also guesses about **now**:
+
+- *No ha venido. —**Estará** enfermo.* — he's probably sick.
+- *Está todo cerrado. —**Estarán** de vacaciones.*
+- *Ese piso **costará** una barbaridad.* — that flat must cost a fortune.
+
+And objects/rejection with a raised eyebrow: *¡**Será** egoísta!* — he really is selfish! · *¡**Tú verás**!* — we'll see about that.
+
+## New tense: the compound future — habrá + participle
+
+A future action **finished before another future moment**:
+
+- *En diciembre, ya **habrá nacido** el niño.* — by December, the baby will have been born.
+- *Cuando llegues, yo ya **habré comido**.*
+- *Ya te **llamaré*** — I'll call you at some point (no moment pinned) — *ya* does that job in the simple future too.`,
+    examples: [
+      { es: "Estarán de vacaciones.", en: "They're probably on vacation." },
+      { es: "Cuando llegues, ya habré comido.", en: "By the time you arrive, I'll have already eaten." },
+      { es: "Ya te llamaré.", en: "I'll call you at some point." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-conditional-values": {
+    body: `# Conditional at C1: past conjecture and the compound
+
+## The conditional of the past — would have... probably
+
+The simple conditional also guesses about the **past** (same job the future does for the present):
+
+- *¿Dónde está Alberto? —**Estaría** en el jardín.* — he was probably in the garden.
+- *¿Cuántos años tenías? —**Tendría** once.* — I'd guess eleven (you met this in the conditional node).
+
+## New tense: the compound conditional — habría + participle
+
+Unreal **past** results:
+
+- *Yo **habría trabajado** en California.* — I would have worked in California (but didn't).
+- *Con otro entrenador no **habríamos ganado**.* — we wouldn't have won (but we did).
+
+## The pair in one breath
+
+- Present unreality: *Viviríamos en California.* — we'd live there (if things were different now).
+- Past unreality: *Habríamos vivido en California.* — we would have lived there (but it never happened).
+
+These two are the consequence-half of every si-clause — the conditionals band in the subordinate-clause section supplies the *si* halves.`,
+    examples: [
+      { es: "Estaría en el jardín.", en: "He was probably in the garden." },
+      { es: "Yo habría trabajado en California.", en: "I would have worked in California." },
+      { es: "Viviríamos en California.", en: "We would live in California." },
+    ],
+    introducesVocab: [],
+  },
 };

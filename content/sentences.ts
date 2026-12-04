@@ -652,4 +652,43 @@ export const sentences: Sentence[] = [
   { text: "Todas las casas tienen ventanas.", translation: "All the houses have windows.", requiresVocab: ["la casa"], requiresConcepts: ["c1-distributives"] },
   { text: "Todo hombre quiere ser libre.", translation: "Every man wants to be free.", requiresVocab: ["querer"], requiresConcepts: ["c1-distributives"] },
   { text: "Sabe de todo.", translation: "He knows about everything.", requiresVocab: ["saber"], requiresConcepts: ["c1-distributives"] },
+
+  // c1-ser-estar-values
+  { text: "Soy soltera, pero estoy feliz.", translation: "I'm single, but I'm happy.", requiresVocab: ["feliz"], requiresConcepts: ["c1-ser-estar-values"] },
+  { text: "Mario es muy estudioso.", translation: "Mario is very studious.", requiresVocab: ["muy"], requiresConcepts: ["c1-ser-estar-values"] },
+  { text: "Mi madre está contenta hoy.", translation: "My mother is happy today.", requiresVocab: ["la madre", "estar", "contento", "hoy"], requiresConcepts: ["c1-ser-estar-values"] },
+
+  // c1-present-values
+  { text: "Hace mucho que no como tacos.", translation: "I haven't eaten tacos in a long time.", requiresVocab: ["mucho", "comer", "no"], requiresConcepts: ["c1-present-values"] },
+  { text: "¿Salimos esta noche?", translation: "Shall we go out tonight?", requiresVocab: ["salir", "esta noche"], requiresConcepts: ["c1-present-values"] },
+  { text: "Colón nace en 1451.", translation: "Columbus is born in 1451.", requiresVocab: [], requiresConcepts: ["c1-present-values"] },
+
+  // c1-progressives
+  { text: "Le estamos cuidando los gatos a Clara.", translation: "We're looking after Clara's cats.", requiresVocab: ["los"], requiresConcepts: ["c1-progressives", "indirect-object-pronouns"] },
+  { text: "Está siempre llegando tarde.", translation: "He's always arriving late.", requiresVocab: ["siempre"], requiresConcepts: ["c1-progressives", "frequency-adverbs"] },
+
+  // c1-past-system
+  { text: "Cuando vivíamos en Viena, íbamos a la ópera.", translation: "When we lived in Vienna, we went to the opera.", requiresVocab: ["vivir"], requiresConcepts: ["c1-past-system"] },
+  { text: "Llegué a casa y me acosté.", translation: "I got home and went to bed.", requiresVocab: ["en casa"], requiresConcepts: ["c1-past-system", "reflexive-verbs"] },
+  { text: "¿Qué has hecho hoy?", translation: "What have you done today?", requiresVocab: ["hacer", "hoy"], requiresConcepts: ["c1-past-system", "present-perfect"] },
+
+  // c1-pluscuamperfecto-values
+  { text: "Se había gastado todo el dinero.", translation: "He had spent all the money.", requiresVocab: ["todo"], requiresConcepts: ["c1-pluscuamperfecto-values"] },
+  { text: "Cuando llegué, ya había comido.", translation: "When I arrived, I had already eaten.", requiresVocab: ["llegar", "ya", "comer"], requiresConcepts: ["c1-pluscuamperfecto-values"] },
+  { text: "Estaba triste porque había perdido su trabajo.", translation: "He was sad because he had lost his job.", requiresVocab: ["triste", "el trabajo"], requiresConcepts: ["c1-pluscuamperfecto-values"] },
+
+  // c1-duration-expressions
+  { text: "Llevo dos años en California.", translation: "I've been in California for two years.", requiresVocab: ["dos", "el año"], requiresConcepts: ["c1-duration-expressions"] },
+  { text: "Llevo una semana estudiando español.", translation: "I've been studying Spanish for a week.", requiresVocab: ["estudiar"], requiresConcepts: ["c1-duration-expressions", "gerund-uses"] },
+  { text: "Hacía dos años que conocía a Sonia.", translation: "I had known Sonia for two years.", requiresVocab: ["conocer"], requiresConcepts: ["c1-duration-expressions"] },
+
+  // c1-future-values
+  { text: "Estarán de vacaciones.", translation: "They're probably on vacation.", requiresVocab: ["estar"], requiresConcepts: ["c1-future-values"] },
+  { text: "Cuando llegues, ya habré comido.", translation: "By the time you arrive, I'll have already eaten.", requiresVocab: ["llegar", "ya", "comer"], requiresConcepts: ["c1-future-values"] },
+  { text: "Ya te llamaré.", translation: "I'll call you at some point.", requiresVocab: ["llamar", "ya"], requiresConcepts: ["c1-future-values"] },
+
+  // c1-conditional-values
+  { text: "Estaría en el jardín.", translation: "He was probably in the garden.", requiresVocab: ["estar"], requiresConcepts: ["c1-conditional-values"] },
+  { text: "Yo habría trabajado en California.", translation: "I would have worked in California.", requiresVocab: ["trabajar"], requiresConcepts: ["c1-conditional-values"] },
+  { text: "Viviríamos en California.", translation: "We would live in California.", requiresVocab: ["vivir"], requiresConcepts: ["c1-conditional-values"] },
 ];
