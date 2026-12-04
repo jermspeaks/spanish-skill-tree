@@ -1,43 +1,15 @@
 {
-  "generatedAt": "2026-12-04T04:06:29.097Z",
+  "generatedAt": "2026-12-04T04:22:48.478Z",
   "source": "content/extracted/madrigal/vocab-candidates.json",
-  "seedSize": 239,
+  "seedSize": 357,
   "counts": {
     "candidates": 1159,
     "uniqueAfterDedupe": 1071,
-    "alreadyInSeed": 52,
-    "ruleReady": 578,
-    "needsManual": 441
+    "alreadyInSeed": 161,
+    "ruleReady": 472,
+    "needsManual": 438
   },
   "ready": [
-    {
-      "term": "el accidente",
-      "translation": "Accident",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-V"
-      ],
-      "category": "V",
-      "lessons": [
-        1,
-        13,
-        18
-      ]
-    },
-    {
-      "term": "el acto",
-      "translation": "Act",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVII"
-      ],
-      "category": "XVII",
-      "lessons": [
-        19
-      ]
-    },
     {
       "term": "el actor",
       "translation": "Actor",
@@ -68,20 +40,6 @@
       ]
     },
     {
-      "term": "el agente",
-      "translation": "Agent",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-V"
-      ],
-      "category": "V",
-      "lessons": [
-        1,
-        13
-      ]
-    },
-    {
       "term": "el argumento",
       "translation": "Argumento",
       "partOfSpeech": "noun",
@@ -105,19 +63,6 @@
       "category": "V",
       "lessons": [
         1
-      ]
-    },
-    {
-      "term": "el artista",
-      "translation": "Artista",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
       ]
     },
     {
@@ -173,24 +118,6 @@
       ]
     },
     {
-      "term": "el cable",
-      "translation": "Cable",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-III"
-      ],
-      "category": "III",
-      "lessons": [
-        1,
-        2,
-        13,
-        18,
-        27,
-        34
-      ]
-    },
-    {
       "term": "el cablegrama",
       "translation": "Cablegram",
       "partOfSpeech": "noun",
@@ -201,19 +128,6 @@
       "category": "XI",
       "lessons": [
         5
-      ]
-    },
-    {
-      "term": "el canal",
-      "translation": "Canal",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-II"
-      ],
-      "category": "II",
-      "lessons": [
-        1
       ]
     },
     {
@@ -269,33 +183,6 @@
       ]
     },
     {
-      "term": "el cliente",
-      "translation": "Client",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-V"
-      ],
-      "category": "V",
-      "lessons": [
-        1
-      ]
-    },
-    {
-      "term": "el color",
-      "translation": "Color",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-I"
-      ],
-      "category": "I",
-      "lessons": [
-        1,
-        14
-      ]
-    },
-    {
       "term": "el comunista",
       "translation": "Comunist",
       "partOfSpeech": "noun",
@@ -335,49 +222,6 @@
       ]
     },
     {
-      "term": "el conductor",
-      "translation": "Conductor",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-V"
-      ],
-      "category": "V",
-      "lessons": [
-        1,
-        2,
-        9,
-        11,
-        32
-      ]
-    },
-    {
-      "term": "el conflicto",
-      "translation": "Conflict",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVII"
-      ],
-      "category": "XVII",
-      "lessons": [
-        19
-      ]
-    },
-    {
-      "term": "el contrato",
-      "translation": "Contrato",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVII"
-      ],
-      "category": "XVII",
-      "lessons": [
-        19
-      ]
-    },
-    {
       "term": "el criminal",
       "translation": "Criminal",
       "partOfSpeech": "noun",
@@ -404,21 +248,6 @@
       ]
     },
     {
-      "term": "el dentista",
-      "translation": "Dentist",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VI"
-      ],
-      "category": "VI",
-      "lessons": [
-        2,
-        6,
-        7
-      ]
-    },
-    {
       "term": "el diagrama",
       "translation": "Diagram",
       "partOfSpeech": "noun",
@@ -429,19 +258,6 @@
       "category": "XI",
       "lessons": [
         5
-      ]
-    },
-    {
-      "term": "el discurso",
-      "translation": "Discurso",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVII"
-      ],
-      "category": "XVII",
-      "lessons": [
-        19
       ]
     },
     {
@@ -511,34 +327,6 @@
       ]
     },
     {
-      "term": "el edificio",
-      "translation": "Edificio",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XII"
-      ],
-      "category": "XII",
-      "lessons": [
-        7,
-        14,
-        42
-      ]
-    },
-    {
-      "term": "el elefante",
-      "translation": "Elefant",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-V"
-      ],
-      "category": "V",
-      "lessons": [
-        1
-      ]
-    },
-    {
       "term": "el emblema",
       "translation": "Emblem",
       "partOfSpeech": "noun",
@@ -562,19 +350,6 @@
       "category": "XI",
       "lessons": [
         5
-      ]
-    },
-    {
-      "term": "el error",
-      "translation": "Error",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-I"
-      ],
-      "category": "I",
-      "lessons": [
-        1
       ]
     },
     {
@@ -643,19 +418,6 @@
       ]
     },
     {
-      "term": "el favor",
-      "translation": "Favor",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-I"
-      ],
-      "category": "I",
-      "lessons": [
-        1
-      ]
-    },
-    {
       "term": "el fragmento",
       "translation": "Fragmento",
       "partOfSpeech": "noun",
@@ -684,34 +446,6 @@
       ]
     },
     {
-      "term": "el guitarrista",
-      "translation": "Guitarrist",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VI"
-      ],
-      "category": "VI",
-      "lessons": [
-        2
-      ]
-    },
-    {
-      "term": "el hospital",
-      "translation": "Hospital",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-V"
-      ],
-      "category": "V",
-      "lessons": [
-        1,
-        2,
-        9
-      ]
-    },
-    {
       "term": "el idealista",
       "translation": "Idealist",
       "partOfSpeech": "noun",
@@ -722,19 +456,6 @@
       "category": "VI",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "el idioma",
-      "translation": "Idiom",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XI"
-      ],
-      "category": "XI",
-      "lessons": [
-        5
       ]
     },
     {
@@ -751,19 +472,6 @@
       ]
     },
     {
-      "term": "el ingeniero",
-      "translation": "Ingeniero",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIV"
-      ],
-      "category": "XIV",
-      "lessons": [
-        0
-      ]
-    },
-    {
       "term": "el insecto",
       "translation": "Insect",
       "partOfSpeech": "noun",
@@ -774,32 +482,6 @@
       "category": "XVII",
       "lessons": [
         19
-      ]
-    },
-    {
-      "term": "el instituto",
-      "translation": "Institute",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIX"
-      ],
-      "category": "XIX",
-      "lessons": [
-        20
-      ]
-    },
-    {
-      "term": "el instrumento",
-      "translation": "Instrument",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-V"
-      ],
-      "category": "V",
-      "lessons": [
-        1
       ]
     },
     {
@@ -852,19 +534,6 @@
       "category": "VI",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "el minuto",
-      "translation": "Minute",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIX"
-      ],
-      "category": "XIX",
-      "lessons": [
-        20
       ]
     },
     {
@@ -1013,19 +682,6 @@
       ]
     },
     {
-      "term": "el optimista",
-      "translation": "Optimista",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
-      ]
-    },
-    {
       "term": "el organista",
       "translation": "Organist",
       "partOfSpeech": "noun",
@@ -1036,20 +692,6 @@
       "category": "VI",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "el paciente",
-      "translation": "Pacient",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-V"
-      ],
-      "category": "V",
-      "lessons": [
-        1,
-        9
       ]
     },
     {
@@ -1095,19 +737,6 @@
       ]
     },
     {
-      "term": "el periodista",
-      "translation": "Periodista",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVI"
-      ],
-      "category": "XVI",
-      "lessons": [
-        0
-      ]
-    },
-    {
       "term": "el permanente",
       "translation": "Permanent",
       "partOfSpeech": "noun",
@@ -1134,20 +763,6 @@
       ]
     },
     {
-      "term": "el pianista",
-      "translation": "Pianist",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VI"
-      ],
-      "category": "VI",
-      "lessons": [
-        2,
-        6
-      ]
-    },
-    {
       "term": "el poema",
       "translation": "Poem",
       "partOfSpeech": "noun",
@@ -1163,19 +778,6 @@
       ]
     },
     {
-      "term": "el precio",
-      "translation": "Precio",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIV"
-      ],
-      "category": "XIV",
-      "lessons": [
-        0
-      ]
-    },
-    {
       "term": "el prefacio",
       "translation": "Prefacio",
       "partOfSpeech": "noun",
@@ -1186,69 +788,6 @@
       "category": "XII",
       "lessons": [
         7
-      ]
-    },
-    {
-      "term": "el presidente",
-      "translation": "President",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-V"
-      ],
-      "category": "V",
-      "lessons": [
-        1,
-        2,
-        6,
-        9,
-        23
-      ]
-    },
-    {
-      "term": "el producto",
-      "translation": "Product",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVII"
-      ],
-      "category": "XVII",
-      "lessons": [
-        19
-      ]
-    },
-    {
-      "term": "el profesor",
-      "translation": "Profesor",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-V"
-      ],
-      "category": "V",
-      "lessons": [
-        1,
-        6,
-        7,
-        9,
-        12
-      ]
-    },
-    {
-      "term": "el programa",
-      "translation": "Programa",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2,
-        5,
-        14,
-        27
       ]
     },
     {
@@ -1275,19 +814,6 @@
       "category": "VI",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "el público",
-      "translation": "Public",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-IV"
-      ],
-      "category": "IV",
-      "lessons": [
-        1
       ]
     },
     {
@@ -1343,19 +869,6 @@
       ]
     },
     {
-      "term": "el secretario",
-      "translation": "Secretary",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-X"
-      ],
-      "category": "X",
-      "lessons": [
-        5
-      ]
-    },
-    {
       "term": "el semicírculo",
       "translation": "Semicírculo",
       "partOfSpeech": "noun",
@@ -1379,32 +892,6 @@
       "category": "I",
       "lessons": [
         1
-      ]
-    },
-    {
-      "term": "el servicio",
-      "translation": "Servicio",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XII"
-      ],
-      "category": "XII",
-      "lessons": [
-        7
-      ]
-    },
-    {
-      "term": "el sistema",
-      "translation": "Sistem",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XI"
-      ],
-      "category": "XI",
-      "lessons": [
-        5
       ]
     },
     {
@@ -1520,20 +1007,6 @@
       ]
     },
     {
-      "term": "el telegrama",
-      "translation": "Telegram",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XI"
-      ],
-      "category": "XI",
-      "lessons": [
-        5,
-        13
-      ]
-    },
-    {
       "term": "el temperamento",
       "translation": "Temperamento",
       "partOfSpeech": "noun",
@@ -1601,32 +1074,6 @@
       ]
     },
     {
-      "term": "el turista",
-      "translation": "Turist",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VI"
-      ],
-      "category": "VI",
-      "lessons": [
-        2
-      ]
-    },
-    {
-      "term": "el vehículo",
-      "translation": "Vehículo",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVI"
-      ],
-      "category": "XVI",
-      "lessons": [
-        0
-      ]
-    },
-    {
       "term": "el vicio",
       "translation": "Vicio",
       "partOfSpeech": "noun",
@@ -1637,19 +1084,6 @@
       "category": "XII",
       "lessons": [
         7
-      ]
-    },
-    {
-      "term": "el violinista",
-      "translation": "Violinist",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VI"
-      ],
-      "category": "VI",
-      "lessons": [
-        2
       ]
     },
     {
@@ -1689,32 +1123,6 @@
       "category": "VIII",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "la acción",
-      "translation": "Action",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
-      ]
-    },
-    {
-      "term": "la actividad",
-      "translation": "Activity",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-IX"
-      ],
-      "category": "IX",
-      "lessons": [
-        0
       ]
     },
     {
@@ -1838,19 +1246,6 @@
       ]
     },
     {
-      "term": "la agenda",
-      "translation": "Agenda",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIV"
-      ],
-      "category": "XIV",
-      "lessons": [
-        0
-      ]
-    },
-    {
       "term": "la agilidad",
       "translation": "Agility",
       "partOfSpeech": "noun",
@@ -1874,19 +1269,6 @@
       "category": "XVIII",
       "lessons": [
         20
-      ]
-    },
-    {
-      "term": "la ambición",
-      "translation": "Ambition",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
       ]
     },
     {
@@ -1944,19 +1326,6 @@
       ]
     },
     {
-      "term": "la arquitectura",
-      "translation": "Arquitecture",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVIII"
-      ],
-      "category": "XVIII",
-      "lessons": [
-        20
-      ]
-    },
-    {
       "term": "la asociación",
       "translation": "Asociation",
       "partOfSpeech": "noun",
@@ -1968,19 +1337,6 @@
       "lessons": [
         2,
         8
-      ]
-    },
-    {
-      "term": "la atención",
-      "translation": "Atention",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
       ]
     },
     {
@@ -2036,32 +1392,6 @@
       ]
     },
     {
-      "term": "la autoridad",
-      "translation": "Autority",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-IX"
-      ],
-      "category": "IX",
-      "lessons": [
-        0
-      ]
-    },
-    {
-      "term": "la aventura",
-      "translation": "Aventure",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVIII"
-      ],
-      "category": "XVIII",
-      "lessons": [
-        20
-      ]
-    },
-    {
       "term": "la aversión",
       "translation": "Aversión",
       "partOfSpeech": "noun",
@@ -2085,32 +1415,6 @@
       "category": "VIII",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "la biografía",
-      "translation": "Biografy",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVI"
-      ],
-      "category": "XVI",
-      "lessons": [
-        0
-      ]
-    },
-    {
-      "term": "la bolsa",
-      "translation": "Bolsa",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIV"
-      ],
-      "category": "XIV",
-      "lessons": [
-        0
       ]
     },
     {
@@ -2155,32 +1459,6 @@
     {
       "term": "la calamidad",
       "translation": "Calamity",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-IX"
-      ],
-      "category": "IX",
-      "lessons": [
-        0
-      ]
-    },
-    {
-      "term": "la canción",
-      "translation": "Canción",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVII"
-      ],
-      "category": "XVII",
-      "lessons": [
-        19
-      ]
-    },
-    {
-      "term": "la capacidad",
-      "translation": "Capacity",
       "partOfSpeech": "noun",
       "tags": [
         "madrigal",
@@ -2273,21 +1551,6 @@
       ]
     },
     {
-      "term": "la celebración",
-      "translation": "Celebration",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2,
-        3,
-        8
-      ]
-    },
-    {
       "term": "la celebridad",
       "translation": "Celebrity",
       "partOfSpeech": "noun",
@@ -2312,19 +1575,6 @@
       "lessons": [
         2,
         8
-      ]
-    },
-    {
-      "term": "la civilización",
-      "translation": "Civilization",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
       ]
     },
     {
@@ -2378,33 +1628,6 @@
       "category": "XIV",
       "lessons": [
         0
-      ]
-    },
-    {
-      "term": "la colaboración",
-      "translation": "Colaboration",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2,
-        8
-      ]
-    },
-    {
-      "term": "la colección",
-      "translation": "Colection",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
       ]
     },
     {
@@ -2515,32 +1738,6 @@
       ]
     },
     {
-      "term": "la comunicación",
-      "translation": "Comunication",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
-      ]
-    },
-    {
-      "term": "la comunidad",
-      "translation": "Comunity",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-IX"
-      ],
-      "category": "IX",
-      "lessons": [
-        0
-      ]
-    },
-    {
       "term": "la concentración",
       "translation": "Concentration",
       "partOfSpeech": "noun",
@@ -2583,19 +1780,6 @@
     {
       "term": "la conclusión",
       "translation": "Conclusión",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
-      ]
-    },
-    {
-      "term": "la condición",
-      "translation": "Condition",
       "partOfSpeech": "noun",
       "tags": [
         "madrigal",
@@ -2833,26 +2017,6 @@
       ]
     },
     {
-      "term": "la conversación",
-      "translation": "Conversation",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2,
-        3,
-        8,
-        13,
-        18,
-        19,
-        23,
-        24
-      ]
-    },
-    {
       "term": "la conversión",
       "translation": "Conversión",
       "partOfSpeech": "noun",
@@ -2889,20 +2053,6 @@
       "category": "VIII",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "la cooperación",
-      "translation": "Cooperation",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2,
-        8
       ]
     },
     {
@@ -3010,32 +2160,6 @@
       "lessons": [
         2,
         8
-      ]
-    },
-    {
-      "term": "la cultura",
-      "translation": "Culture",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVIII"
-      ],
-      "category": "XVIII",
-      "lessons": [
-        20
-      ]
-    },
-    {
-      "term": "la curiosidad",
-      "translation": "Curiosity",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-IX"
-      ],
-      "category": "IX",
-      "lessons": [
-        0
       ]
     },
     {
@@ -3172,35 +2296,8 @@
       ]
     },
     {
-      "term": "la democracia",
-      "translation": "Democracia",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIII"
-      ],
-      "category": "XIII",
-      "lessons": [
-        7,
-        0
-      ]
-    },
-    {
       "term": "la depresión",
       "translation": "Depresión",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
-      ]
-    },
-    {
-      "term": "la descripción",
-      "translation": "Description",
       "partOfSpeech": "noun",
       "tags": [
         "madrigal",
@@ -3317,20 +2414,6 @@
       ]
     },
     {
-      "term": "la dirección",
-      "translation": "Direction",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2,
-        30
-      ]
-    },
-    {
       "term": "la disciplina",
       "translation": "Discipline",
       "partOfSpeech": "noun",
@@ -3367,20 +2450,6 @@
       "category": "XIII",
       "lessons": [
         7
-      ]
-    },
-    {
-      "term": "la distancia",
-      "translation": "Distance",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XII"
-      ],
-      "category": "XII",
-      "lessons": [
-        7,
-        0
       ]
     },
     {
@@ -3501,19 +2570,6 @@
       ]
     },
     {
-      "term": "la economía",
-      "translation": "Economy",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVI"
-      ],
-      "category": "XVI",
-      "lessons": [
-        0
-      ]
-    },
-    {
       "term": "la edición",
       "translation": "Edition",
       "partOfSpeech": "noun",
@@ -3566,19 +2622,6 @@
       ]
     },
     {
-      "term": "la electricidad",
-      "translation": "Electricity",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-IX"
-      ],
-      "category": "IX",
-      "lessons": [
-        0
-      ]
-    },
-    {
       "term": "la elevación",
       "translation": "Elevation",
       "partOfSpeech": "noun",
@@ -3605,20 +2648,6 @@
       ]
     },
     {
-      "term": "la emergencia",
-      "translation": "Emergence",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIII"
-      ],
-      "category": "XIII",
-      "lessons": [
-        7,
-        0
-      ]
-    },
-    {
       "term": "la emoción",
       "translation": "Emotion",
       "partOfSpeech": "noun",
@@ -3629,33 +2658,6 @@
       "category": "VIII",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "la energía",
-      "translation": "Energy",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVI"
-      ],
-      "category": "XVI",
-      "lessons": [
-        0
-      ]
-    },
-    {
-      "term": "la entrevista",
-      "translation": "Entrevista",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVI"
-      ],
-      "category": "XVI",
-      "lessons": [
-        0,
-        25
       ]
     },
     {
@@ -3688,19 +2690,6 @@
     {
       "term": "la estatura",
       "translation": "Estature",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVIII"
-      ],
-      "category": "XVIII",
-      "lessons": [
-        20
-      ]
-    },
-    {
-      "term": "la estructura",
-      "translation": "Estructure",
       "partOfSpeech": "noun",
       "tags": [
         "madrigal",
@@ -3843,20 +2832,6 @@
       "category": "VIII",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "la experiencia",
-      "translation": "Experiencia",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XII"
-      ],
-      "category": "XII",
-      "lessons": [
-        7,
-        0
       ]
     },
     {
@@ -4007,19 +2982,6 @@
       ]
     },
     {
-      "term": "la felicidad",
-      "translation": "Felicity",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-IX"
-      ],
-      "category": "IX",
-      "lessons": [
-        0
-      ]
-    },
-    {
       "term": "la fertilidad",
       "translation": "Fertility",
       "partOfSpeech": "noun",
@@ -4069,19 +3031,6 @@
       "category": "XVIII",
       "lessons": [
         20
-      ]
-    },
-    {
-      "term": "la filosofía",
-      "translation": "Filosofy",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVI"
-      ],
-      "category": "XVI",
-      "lessons": [
-        0
       ]
     },
     {
@@ -4151,19 +3100,6 @@
       ]
     },
     {
-      "term": "la fotografía",
-      "translation": "Fotografy",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVI"
-      ],
-      "category": "XVI",
-      "lessons": [
-        0
-      ]
-    },
-    {
       "term": "la fractura",
       "translation": "Fracture",
       "partOfSpeech": "noun",
@@ -4174,20 +3110,6 @@
       "category": "XVIII",
       "lessons": [
         20
-      ]
-    },
-    {
-      "term": "la frase",
-      "translation": "Frase",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVI"
-      ],
-      "category": "XVI",
-      "lessons": [
-        0,
-        21
       ]
     },
     {
@@ -4232,19 +3154,6 @@
     {
       "term": "la gabardina",
       "translation": "Gabardine",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIV"
-      ],
-      "category": "XIV",
-      "lessons": [
-        0
-      ]
-    },
-    {
-      "term": "la gasolina",
-      "translation": "Gasoline",
       "partOfSpeech": "noun",
       "tags": [
         "madrigal",
@@ -4492,19 +3401,6 @@
       ]
     },
     {
-      "term": "la importancia",
-      "translation": "Importance",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XII"
-      ],
-      "category": "XII",
-      "lessons": [
-        7
-      ]
-    },
-    {
       "term": "la imposibilidad",
       "translation": "Imposibility",
       "partOfSpeech": "noun",
@@ -4555,20 +3451,6 @@
       "category": "VIII",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "la independencia",
-      "translation": "Independencia",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XII"
-      ],
-      "category": "XII",
-      "lessons": [
-        7,
-        0
       ]
     },
     {
@@ -4673,20 +3555,6 @@
       "category": "VIII",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "la información",
-      "translation": "Information",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2,
-        8
       ]
     },
     {
@@ -5074,33 +3942,6 @@
       ]
     },
     {
-      "term": "la lista",
-      "translation": "List",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VI"
-      ],
-      "category": "VI",
-      "lessons": [
-        2
-      ]
-    },
-    {
-      "term": "la literatura",
-      "translation": "Literature",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVIII"
-      ],
-      "category": "XVIII",
-      "lessons": [
-        20,
-        24
-      ]
-    },
-    {
       "term": "la localidad",
       "translation": "Locality",
       "partOfSpeech": "noun",
@@ -5221,19 +4062,6 @@
     {
       "term": "la mediana",
       "translation": "Mediana",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIV"
-      ],
-      "category": "XIV",
-      "lessons": [
-        0
-      ]
-    },
-    {
-      "term": "la medicina",
-      "translation": "Medicine",
       "partOfSpeech": "noun",
       "tags": [
         "madrigal",
@@ -5402,20 +4230,6 @@
       ]
     },
     {
-      "term": "la nación",
-      "translation": "Nation",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2,
-        14
-      ]
-    },
-    {
       "term": "la nacionalidad",
       "translation": "Nacionality",
       "partOfSpeech": "noun",
@@ -5439,19 +4253,6 @@
       "category": "VIII",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "la necesidad",
-      "translation": "Necesity",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-IX"
-      ],
-      "category": "IX",
-      "lessons": [
-        0
       ]
     },
     {
@@ -5692,20 +4493,6 @@
       ]
     },
     {
-      "term": "la palabra",
-      "translation": "Palabra",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVI"
-      ],
-      "category": "XVI",
-      "lessons": [
-        0,
-        23
-      ]
-    },
-    {
       "term": "la pantalla",
       "translation": "Pantalla",
       "partOfSpeech": "noun",
@@ -5892,32 +4679,6 @@
     {
       "term": "la posesión",
       "translation": "Posesión",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
-      ]
-    },
-    {
-      "term": "la posibilidad",
-      "translation": "Posibility",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-IX"
-      ],
-      "category": "IX",
-      "lessons": [
-        0
-      ]
-    },
-    {
-      "term": "la posición",
-      "translation": "Position",
       "partOfSpeech": "noun",
       "tags": [
         "madrigal",
@@ -6562,34 +5323,6 @@
       ]
     },
     {
-      "term": "la revista",
-      "translation": "Revista",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVI"
-      ],
-      "category": "XVI",
-      "lessons": [
-        0,
-        19,
-        25
-      ]
-    },
-    {
-      "term": "la revolución",
-      "translation": "Revolution",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
-      ]
-    },
-    {
       "term": "la rotación",
       "translation": "Rotation",
       "partOfSpeech": "noun",
@@ -6600,19 +5333,6 @@
       "category": "VIII",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "la rutina",
-      "translation": "Rutine",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIV"
-      ],
-      "category": "XIV",
-      "lessons": [
-        0
       ]
     },
     {
@@ -6656,19 +5376,6 @@
       ]
     },
     {
-      "term": "la sección",
-      "translation": "Section",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
-      ]
-    },
-    {
       "term": "la seducción",
       "translation": "Seduction",
       "partOfSpeech": "noun",
@@ -6692,27 +5399,6 @@
       "category": "VIII",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "la semana",
-      "translation": "Semana",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIV"
-      ],
-      "category": "XIV",
-      "lessons": [
-        0,
-        14,
-        15,
-        19,
-        25,
-        26,
-        28,
-        30,
-        32
       ]
     },
     {
@@ -6821,22 +5507,6 @@
       ]
     },
     {
-      "term": "la situación",
-      "translation": "Situation",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2,
-        8,
-        0,
-        34
-      ]
-    },
-    {
       "term": "la sociabilidad",
       "translation": "Sociability",
       "partOfSpeech": "noun",
@@ -6847,32 +5517,6 @@
       "category": "IX",
       "lessons": [
         0
-      ]
-    },
-    {
-      "term": "la sociedad",
-      "translation": "Society",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-IX"
-      ],
-      "category": "IX",
-      "lessons": [
-        0
-      ]
-    },
-    {
-      "term": "la solución",
-      "translation": "Solution",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
       ]
     },
     {
@@ -6938,19 +5582,6 @@
       "category": "XVII",
       "lessons": [
         19
-      ]
-    },
-    {
-      "term": "la temperatura",
-      "translation": "Temperature",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XVIII"
-      ],
-      "category": "XVIII",
-      "lessons": [
-        20
       ]
     },
     {
@@ -7151,21 +5782,6 @@
       ]
     },
     {
-      "term": "la universidad",
-      "translation": "University",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-IX"
-      ],
-      "category": "IX",
-      "lessons": [
-        0,
-        12,
-        14
-      ]
-    },
-    {
       "term": "la urgencia",
       "translation": "Urgence",
       "partOfSpeech": "noun",
@@ -7255,19 +5871,6 @@
       "category": "VIII",
       "lessons": [
         2
-      ]
-    },
-    {
-      "term": "la velocidad",
-      "translation": "Velocity",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-IX"
-      ],
-      "category": "IX",
-      "lessons": [
-        0
       ]
     },
     {
@@ -7400,20 +6003,6 @@
       "category": "IX",
       "lessons": [
         0
-      ]
-    },
-    {
-      "term": "la vitamina",
-      "translation": "Vitamine",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIV"
-      ],
-      "category": "XIV",
-      "lessons": [
-        0,
-        14
       ]
     },
     {
@@ -7614,19 +6203,6 @@
       ]
     },
     {
-      "term": "una decisión",
-      "translation": "Decisión",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
-      ]
-    },
-    {
       "term": "una discusión",
       "translation": "Discusión",
       "partOfSpeech": "noun",
@@ -7667,19 +6243,6 @@
       ]
     },
     {
-      "term": "una invitación",
-      "translation": "Invitation",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-VIII"
-      ],
-      "category": "VIII",
-      "lessons": [
-        2
-      ]
-    },
-    {
       "term": "una pepsi",
       "translation": "Pepsi",
       "partOfSpeech": "noun",
@@ -7704,19 +6267,6 @@
       "lessons": [
         2
       ]
-    },
-    {
-      "term": "una tienda",
-      "translation": "Tienda",
-      "partOfSpeech": "noun",
-      "tags": [
-        "madrigal",
-        "cat-XIV"
-      ],
-      "category": "XIV",
-      "lessons": [
-        0
-      ]
     }
   ],
   "needsManual": [
@@ -7725,25 +6275,6 @@
       "reason": "no category (from a later lesson's tables)",
       "lessons": [
         1
-      ]
-    },
-    {
-      "term": "la lección",
-      "reason": "no category (from a later lesson's tables)",
-      "lessons": [
-        3,
-        8,
-        11,
-        12,
-        13,
-        17,
-        18,
-        0,
-        23,
-        24,
-        30,
-        31,
-        34
       ]
     },
     {
@@ -8395,13 +6926,6 @@
       ]
     },
     {
-      "term": "la diferencia",
-      "reason": "no category (from a later lesson's tables)",
-      "lessons": [
-        0
-      ]
-    },
-    {
       "term": "el boleto",
       "reason": "no category (from a later lesson's tables)",
       "lessons": [
@@ -8741,13 +7265,6 @@
     },
     {
       "term": "los tractores",
-      "reason": "no category (from a later lesson's tables)",
-      "lessons": [
-        14
-      ]
-    },
-    {
-      "term": "el motor",
       "reason": "no category (from a later lesson's tables)",
       "lessons": [
         14
