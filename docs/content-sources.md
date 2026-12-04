@@ -73,8 +73,8 @@ Status: **85 of 85 concepts authored** — the full A1-B2 book is mapped and in 
 ## Next steps (in order)
 
 1. ~~**Promote the next A1/A2 tranche**~~ — done: all 85 A1-B2 concepts authored (2026-12); see `content/drafts/promotion-tracker.md`.
-2. **C1-C2 source map**: extend `build-source-map.mjs` with a curated mapping of the 106 C1-C2 units (same band/edge process as A1-B2).
-3. **Madrigal vocab curation**: review `vocab-candidates.json` (~1.2k terms), add translations/examples, dedupe against the seed; candidate feed for `vocab-theme` nodes.
+2. **Madrigal vocab curation** — started (2026-12): `npm run vocab:curate` dedupes the 1,159 candidates against the seed and derives English from Madrigal's word-formation categories into `content/drafts/madrigal-curated.json` (578 rule-ready, 441 need manual translation). First tranche of ~52 curated terms is in the seed; future tranches pick from the ready list (irregular cognates need hand fixes — traducción, experiencia, sistema…).
+3. **C1-C2 source map**: extend `build-source-map.mjs` with a curated mapping of the 106 C1-C2 units (same band/edge process as A1-B2).
 4. **Madrigal lesson mapping**: lessons 1–5 word-formation categories map naturally onto `cognates-gender`; later lessons (irregular verb groups, pronouns, past tenses) provide examples + vocab for existing nodes.
 
 ## Non-goals
