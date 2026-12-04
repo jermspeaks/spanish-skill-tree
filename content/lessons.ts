@@ -2006,4 +2006,163 @@ You own *hoy, ayer, anoche, mañana*. Add the neighbors: **anteayer** (the day b
     ],
     introducesVocab: ["allí", "después", "todavía"],
   },
+
+  "prepositional-pronouns": {
+    body: `# After a Preposition: mí, ti, él
+
+## Prepositions want the stressed forms
+
+After *a, de, para, por, sin, con...* the object pronouns change into their stressed versions:
+
+| | | |
+|---|---|---|
+| para **mí** | para **ti** | para **usted / él / ella** |
+| de **nosotros/as** | de **vosotros/as** | para **ustedes / ellos / ellas** |
+
+- *Este regalo es **para** mí.* — *¿Qué has hecho con **él**?* — *Quiero hablar con **ella**.*
+
+## The two romantic irregulars
+
+**con + mí → conmigo** · **con + ti → contigo** — one fused word each:
+
+- *¿Vienes **conmigo** al cine?* — *Soy muy feliz **contigo**.*
+
+## The stubborn three
+
+**entre, según, excepto (menos)** keep the subject pronouns — they're the exception:
+
+- *Siéntate **entre yo y tú**.* — ***Según** tú, todo es fácil.*`,
+    examples: [
+      { es: "Este regalo es para mí.", en: "This gift is for me." },
+      { es: "¿Vienes conmigo al cine?", en: "Are you coming with me to the cinema?" },
+      { es: "Quiero hablar con ella.", en: "I want to talk with her." },
+    ],
+    introducesVocab: ["mí", "contigo"],
+  },
+
+  "frequency-adverbs": {
+    body: `# How Often: siempre... nunca
+
+## The frequency dial
+
+| | |
+|---|---|
+| **siempre** / **casi siempre** | always / almost always |
+| **a menudo, frecuentemente** | often |
+| **a veces** | sometimes |
+| **de vez en cuando** | once in a while |
+| **casi nunca** / **nunca** | almost never / never |
+
+Plus the *todos los días* pattern you already own for "every day".
+
+## Placement is free
+
+Front, after the verb, at the end, or alone — all work:
+
+- ***Siempre** estudio por la noche.* / *Estudio **siempre** por la noche.*
+
+## Never forget the double negative
+
+*Nunca* behaves like the negation words you own: ***Nunca** bebo café* and *No bebo café **nunca*** are both correct — Spanish stacks negatives on purpose.`,
+    examples: [
+      { es: "A veces bebo café en la noche.", en: "Sometimes I drink coffee at night." },
+      { es: "Comemos pescado de vez en cuando.", en: "We eat fish once in a while." },
+      { es: "Mi madre nunca sale en la noche.", en: "My mother never goes out at night." },
+    ],
+    introducesVocab: ["a menudo", "de vez en cuando"],
+  },
+
+  "quantity-adverbs": {
+    body: `# muy vs mucho: the split that bites
+
+## muy is for adjectives and adverbs only
+
+- *El café está **muy** caliente.* — adjective
+- *Mi hermana es **muy** inteligente.*
+- *Hablas **muy** bien.* — adverb
+
+Never ~muy caliente **café** — with nouns it's **mucho/a, muchos/as**, agreeing:
+
+- *Tengo **mucho** frío* → wait, that's a noun-feeling... exactly: *mucho frío* (a lot of cold). *Tengo **muchos** libros.*
+
+## With the verb, no agreement
+
+*Trabajo **mucho**.* · *Sale **bastante**.* · *Come **poco**.* · *Hablas **demasiado**.* — fixed forms, no -o/-a.
+
+## The in-between words
+
+**bastante** (quite), **algo / un poco** (a bit), **nada** (not at all): *No es **nada** egoísta.*
+
+## The intensifier suffix: -ísimo
+
+*alta → alt**ísima*** (very tall), *rápido → rapid**ísimo*** — one syllable, same meaning as *muy + adjective*. The adjective's accent rules apply (*fácil → facil**ísimo***).`,
+    examples: [
+      { es: "El café está muy caliente.", en: "The coffee is very hot." },
+      { es: "Trabajo bastante en la noche.", en: "I work quite a lot at night." },
+      { es: "Mi hermana es muy inteligente.", en: "My sister is very intelligent." },
+    ],
+    introducesVocab: ["muy", "bastante"],
+  },
+
+  "manner-adverbs": {
+    body: `# How It Happens: -mente, bien, mal
+
+## The -mente formula
+
+Feminine adjective + **mente** — and if the adjective has an accent, it keeps it:
+
+- maravillosa → **maravillosamente** · fácil → **fácilmente** · prudente → **prudentemente**
+
+Two irregulars to memorize as pairs: **bueno → bien** (well) and **malo → mal** (badly).
+
+- *Hablas español muy **bien**.* — *Estudio mucho, pero duermo **mal**.*
+
+Several adverbs keep the adjective's form: *Habla **claro**, por favor* — or *claramente*. Both fine.
+
+## Comparing adverbs — same compass, no agreement
+
+**más / menos + adverb + que** · **tan + adverb + como**; the irregulars reuse mejor/peor/más:
+
+- *Habla **más alto**, por favor.* — louder
+- *Susana dibuja **mejor** que yo.* — better than me
+- *Este tren corre **tan rápido** como el AVE.* — as fast as
+
+And the superlative: *Camila es la que **mejor** canta.*`,
+    examples: [
+      { es: "Hablas español muy bien.", en: "You speak Spanish very well." },
+      { es: "Estudio mucho, pero duermo mal.", en: "I study a lot, but I sleep badly." },
+      { es: "Habla más alto, por favor.", en: "Speak louder, please." },
+    ],
+    introducesVocab: ["bien", "mal"],
+  },
+
+  "verb-prepositions": {
+    body: `# Verb + Preposition: the glue pairs
+
+## Some verbs demand their preposition
+
+The preposition is part of the verb, not a choice — English learners trip here constantly:
+
+| verb | pair | example |
+|---|---|---|
+| **pensar** | en | *Pienso en ti.* |
+| **soñar** | con | *Sueño con California.* |
+| **volver** | a | *Vuelvo a leer el libro.* (I read it AGAIN) |
+| **ayudar** | a | *¿Me ayudas a limpiar?* |
+| **encargarse** | de | *Me encargo de la comida.* |
+
+## volver a + infinitive = to do again
+
+You own *volver* (to return) — pointed at another verb it means *again*: *Vuelvo a leer* = I read it again. A free "re-" prefix.
+
+## It starts mattering for the subjunctive soon
+
+When these verb-preposition pairs drag a clause behind them, the preposition sits before **que** and the subjunctive follows: *Me encargo de **que** venga.* The subordinate-clause nodes build directly on this.`,
+    examples: [
+      { es: "Pienso en ti.", en: "I think about you." },
+      { es: "Vuelvo a leer el libro.", en: "I read the book again." },
+      { es: "Sueño con California.", en: "I dream about California." },
+    ],
+    introducesVocab: ["soñar"],
+  },
 };

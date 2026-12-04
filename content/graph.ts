@@ -428,6 +428,41 @@ export const concepts = [
     kind: "grammar",
     sortKey: 299,
   },
+  {
+    id: "prepositional-pronouns",
+    title: "After a Preposition: mí, ti, él",
+    summary: "Stressed forms after prepositions, conmigo/contigo fusions, and the stubborn three.",
+    kind: "grammar",
+    sortKey: 300,
+  },
+  {
+    id: "frequency-adverbs",
+    title: "How Often: siempre... nunca",
+    summary: "The frequency dial with free placement and stacked negatives.",
+    kind: "grammar",
+    sortKey: 301,
+  },
+  {
+    id: "quantity-adverbs",
+    title: "muy vs mucho: the split that bites",
+    summary: "muy for adjectives, mucho for verbs and nouns, bastante/algo/un poco in between, -ísimo.",
+    kind: "grammar",
+    sortKey: 302,
+  },
+  {
+    id: "manner-adverbs",
+    title: "How It Happens: -mente, bien, mal",
+    summary: "Feminine adjective + mente, the bueno→bien / malo→mal pair, and adverb comparison.",
+    kind: "grammar",
+    sortKey: 303,
+  },
+  {
+    id: "verb-prepositions",
+    title: "Verb + Preposition: the glue pairs",
+    summary: "pensar en, soñar con, volver a = again — prepositions that belong to their verbs.",
+    kind: "grammar",
+    sortKey: 304,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -506,4 +541,10 @@ export const edges: Edge[] = [
   { from: "noun-pronominalization", to: "demonstratives" },
   { from: "indefinite-determiners", to: "quantity-words" },
   { from: "quantity-words", to: "comparison-with-nouns" },
+  // Adverbs chain + pronoun finisher + verb glue
+  { from: "adverbs-place-time", to: "frequency-adverbs" },
+  { from: "frequency-adverbs", to: "quantity-adverbs" },
+  { from: "quantity-adverbs", to: "manner-adverbs" },
+  { from: "reflexive-pronouns", to: "prepositional-pronouns" },
+  { from: "por-vs-para", to: "verb-prepositions" },
 ];

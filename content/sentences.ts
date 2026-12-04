@@ -477,4 +477,32 @@ export const sentences: Sentence[] = [
   { text: "Ahora estudio; después como.", translation: "Now I study; later I eat.", requiresVocab: ["estudiar", "comer", "después"], requiresConcepts: ["adverbs-place-time"] },
   { text: "Todavía trabajo en la escuela.", translation: "I still work at the school.", requiresVocab: ["trabajar", "la escuela", "todavía"], requiresConcepts: ["adverbs-place-time"] },
   { text: "Pasado mañana voy al cine.", translation: "The day after tomorrow I'm going to the cinema.", requiresVocab: ["ir", "el cine"], requiresConcepts: ["adverbs-place-time"] },
+
+  // prepositional-pronouns
+  { text: "Este regalo es para mí.", translation: "This gift is for me.", requiresVocab: ["para"], requiresConcepts: ["prepositional-pronouns", "por-vs-para"] },
+  { text: "¿Vienes conmigo al cine?", translation: "Are you coming with me to the cinema?", requiresVocab: ["venir", "el cine", "contigo"], requiresConcepts: ["prepositional-pronouns"] },
+  { text: "Quiero hablar con ella.", translation: "I want to talk with her.", requiresVocab: ["hablar"], requiresConcepts: ["prepositional-pronouns"] },
+  { text: "Tengo algo para ti.", translation: "I have something for you.", requiresVocab: ["tener", "para"], requiresConcepts: ["prepositional-pronouns", "quantity-words"] },
+
+  // frequency-adverbs
+  { text: "A veces bebo café en la noche.", translation: "Sometimes I drink coffee at night.", requiresVocab: ["beber", "el café", "la noche"], requiresConcepts: ["frequency-adverbs"] },
+  { text: "Mi madre nunca sale en la noche.", translation: "My mother never goes out at night.", requiresVocab: ["la madre", "nunca", "salir"], requiresConcepts: ["frequency-adverbs", "negation-words"] },
+  { text: "Siempre estudio español en la noche.", translation: "I always study Spanish at night.", requiresVocab: ["siempre", "estudiar"], requiresConcepts: ["frequency-adverbs"] },
+  { text: "Comemos pescado de vez en cuando.", translation: "We eat fish once in a while.", requiresVocab: ["comer", "de vez en cuando"], requiresConcepts: ["frequency-adverbs"] },
+
+  // quantity-adverbs
+  { text: "El café está muy caliente.", translation: "The coffee is very hot.", requiresVocab: ["el café", "estar", "caliente", "muy"], requiresConcepts: ["quantity-adverbs"] },
+  { text: "Trabajo bastante en la noche.", translation: "I work quite a lot at night.", requiresVocab: ["trabajar", "bastante"], requiresConcepts: ["quantity-adverbs"] },
+  { text: "Mi hermana es muy inteligente.", translation: "My sister is very intelligent.", requiresVocab: ["la hermana", "inteligente", "muy"], requiresConcepts: ["quantity-adverbs"] },
+  { text: "Hay suficiente pan en la mesa.", translation: "There's enough bread on the table.", requiresVocab: ["hay", "el pan", "suficiente", "la mesa"], requiresConcepts: ["quantity-adverbs", "hay-impersonal"] },
+
+  // manner-adverbs
+  { text: "Hablas español muy bien.", translation: "You speak Spanish very well.", requiresVocab: ["hablar", "muy", "bien"], requiresConcepts: ["manner-adverbs"] },
+  { text: "Estudio mucho, pero duermo mal.", translation: "I study a lot, but I sleep badly.", requiresVocab: ["estudiar", "mucho", "dormir", "mal"], requiresConcepts: ["manner-adverbs", "quantity-adverbs"] },
+  { text: "Habla más alto, por favor.", translation: "Speak louder, please.", requiresVocab: ["hablar", "alto", "por favor"], requiresConcepts: ["manner-adverbs"] },
+
+  // verb-prepositions
+  { text: "Pienso en ti.", translation: "I think about you.", requiresVocab: ["pensar"], requiresConcepts: ["verb-prepositions"] },
+  { text: "Vuelvo a leer el libro.", translation: "I read the book again.", requiresVocab: ["volver", "leer", "el libro"], requiresConcepts: ["verb-prepositions"] },
+  { text: "Sueño con California.", translation: "I dream about California.", requiresVocab: ["soñar"], requiresConcepts: ["verb-prepositions"] },
 ];

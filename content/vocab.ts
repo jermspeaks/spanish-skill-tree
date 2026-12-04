@@ -323,4 +323,23 @@ export const vocab: Vocab[] = [
   { term: "allí", translation: "there (far)", partOfSpeech: "adverb", exampleSentence: "El perro está allí.", tags: ["place", "core"] },
   { term: "después", translation: "after / later", partOfSpeech: "adverb", exampleSentence: "Ahora estudio; después como.", tags: ["time", "core"] },
   { term: "todavía", translation: "still / yet", partOfSpeech: "adverb", exampleSentence: "Todavía trabajo en la escuela.", tags: ["time", "core"] },
+
+  // prepositional-pronouns
+  { term: "mí", translation: "me (after a preposition)", partOfSpeech: "pronoun", exampleSentence: "Este regalo es para mí.", tags: ["pronouns", "core"] },
+  { term: "contigo", translation: "with you", partOfSpeech: "preposition", exampleSentence: "¿Vienes conmigo al cine?", tags: ["pronouns"] },
+
+  // frequency-adverbs
+  { term: "a menudo", translation: "often", partOfSpeech: "adverb", exampleSentence: "Voy al cine a menudo.", tags: ["frequency"] },
+  { term: "de vez en cuando", translation: "once in a while", partOfSpeech: "phrase", exampleSentence: "Comemos pescado de vez en cuando.", tags: ["frequency"] },
+
+  // quantity-adverbs
+  { term: "muy", translation: "very", partOfSpeech: "adverb", exampleSentence: "El café está muy caliente.", tags: ["quantity", "core"] },
+  { term: "bastante", translation: "quite / enough", partOfSpeech: "adverb", exampleSentence: "Trabajo bastante en la noche.", tags: ["quantity"] },
+
+  // manner-adverbs
+  { term: "bien", translation: "well", partOfSpeech: "adverb", exampleSentence: "Hablas español muy bien.", tags: ["manner", "core"] },
+  { term: "mal", translation: "badly", partOfSpeech: "adverb", exampleSentence: "Estudio mucho, pero duermo mal.", tags: ["manner", "core"] },
+
+  // verb-prepositions
+  { term: "soñar", translation: "to dream", partOfSpeech: "verb", exampleSentence: "Sueño con California.", tags: ["verbs"] },
 ];
