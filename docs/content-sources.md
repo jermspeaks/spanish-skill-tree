@@ -9,6 +9,7 @@ How the books in `raws/` become draft material for the star path in `content/`. 
 | Madrigal's Magic Key (epub) | Beginner on-ramp: cognate word-formation, starter vocab lists, first conversations | Clean epub HTML; 45 lessons |
 | Gramática de uso del español A1-B2 (PDF) | Grammar spine — 126 units map to the concept nodes A1→B2 | Has an embedded OCR text layer (mediocre but usable) |
 | Gramática de uso del español C1-C2 (PDF) | Advanced nodes C1→C2 | Scanned, no text layer — OCR'd with tesseract (`spa`, 200 dpi); 106 units extracted, TOC line for unit 47 recovered from body headings |
+| Spanish Novels bundles A1–C2 (epub) | Reading material for the reading ladder + sentence-bank candidates | 6 bundles (Paco Ardit), 26 novellas, ~328k words; Spanish-only (no translations); micro-chapter format |
 
 ## Pipeline
 
@@ -29,8 +30,9 @@ content/drafts/ ──manual review──▶ content/graph.ts + content/lessons.
 npm run extract:madrigal   # epub → content/extracted/madrigal/
 npm run extract:a1b2       # PDF text layer → content/extracted/gramatica-a1b2/
 npm run extract:c1c2       # OCR (tesseract spa) + parse → content/extracted/gramatica-c1c2/
+npm run extract:readers    # graded-reader bundles → content/extracted/graded-readers/ + sentence candidates
 npm run harvest:vocab      # Madrigal tables → vocab-candidates.json
-npm run content:drafts     # source-map.json + lessons-draft.json (curated mapping)
+npm run content:drafts     # source-map.json + lessons-draft.json + promotion-tracker.md (curated mapping)
 npm run extract:all        # everything above except the C1-C2 OCR
 ```
 
@@ -69,13 +71,13 @@ Status: **132 of 132 concepts authored (2026-12)** — the complete mapped corpu
 - **A1-B2**: the embedded OCR layer garbles digits ("So" → 8o, "s" → 5) and splits words. The TOC parser therefore trusts the strict unit sequence, not OCR'd numbers, and units are sliced by book page (units are 2-page spreads). All 126 units verified to lead with their heading (a small divider-gap before the final "Otras cuestiones" section is auto-corrected).
 - **C1-C2**: tesseract output is noisier. All 106 units extracted with page text; 6 headings couldn't be fuzzy-confirmed (OCR mangling) and 2 topic lines are garbled (units 47, 106) — the unit list and page anchors are reliable, body text needs cleanup before lesson authoring. The scan drifts from book page numbering mid-book, so each unit's page is found by window-searching for its heading, not by arithmetic.
 - **Madrigal**: clean text; vocab tables harvest well (~1.2k candidate terms with gendered articles). Candidate terms still need translations + example sentences + dedup against the existing seed before entering the dictionary.
+- **Graded readers** (`content/extracted/graded-readers/`): 26 novellas across A1–C2 with chapters and word counts. TOC layouts vary per bundle (koboSpan vs plain anchors; one file per story vs title page + chapter files; `<h1>` vs styled `<p>` headings; stories embed their own mini-TOC listing their chapters — consecutive heading runs are dropped as noise). Sentence candidates (~32k, split on terminators) live in `sentences.json`; they are **Spanish-only** — curation needed (dedupe, gating by known vocab + concepts) before entering the reading bank; translations must be authored or generated, not harvested.
 
 ## Next steps (in order)
 
-1. ~~**Promote the A1-B2 tranches**~~ — done: all 85 A1-B2 concepts authored (2026-12).
-2. ~~**C1-C2 source map and promotion**~~ — done: all 106 units mapped to 47 draft concepts in `content/drafts/source-map-c1c2.json`, and all 47 authored (2026-12). The complete star path spans A1→C2: 132 concepts, 140 edges.
-3. ~~**Madrigal vocab curation**~~ — done (2026-12): the full harvest is curated into the seed (1,118 terms). `npm run vocab:curate` regenerates `content/vocab-madrigal-generated.ts` from the candidates (ending-inferred categories, hand-translation map, junk filter, template examples); `content/vocab.ts` imports it.
-4. **Madrigal lesson mapping**: lessons 1–5 word-formation categories map naturally onto `cognates-gender`; later lessons (irregular verb groups, pronouns, past tenses) provide examples + vocab for existing nodes.
+1. **Reading-bank curation**: filter `graded-readers/sentences.json` candidates (32k Spanish-only sentences, A1–C2) into the reading bank — gate by known vocab + mastered concepts per the invariant, and add translations (author or generate; do not harvest). This feeds the reading ladder directly: authentic graded text per level.
+2. **Reader excerpts on lesson pages**: pick 2–3 short passages per concept's level band from `graded-readers/{level}.json` for checkpoint reading exercises.
+3. **Madrigal lesson mapping**: lessons 1–5 word-formation categories map naturally onto `cognates-gender`; later lessons (irregular verb groups, pronouns, past tenses) provide examples + vocab for existing nodes.
 
 ## Non-goals
 

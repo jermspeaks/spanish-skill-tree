@@ -1,0 +1,43 @@
+{
+  "series": "Spanish Novels (Paco Ardit)",
+  "extractedAt": "2026-12-04",
+  "levels": [
+    {
+      "level": "A1",
+      "storyCount": 5,
+      "wordCount": 13415,
+      "source": "raws/A1 Bundle - Spanish Novels for Beginners -- Paco Ardit.epub"
+    },
+    {
+      "level": "A2",
+      "storyCount": 5,
+      "wordCount": 33309,
+      "source": "raws/A2 Bundle -- Spanish Novels for Pre-Intermediates -- Paco Ardit.epub"
+    },
+    {
+      "level": "B1",
+      "storyCount": 5,
+      "wordCount": 53751,
+      "source": "raws/B1 Bundle_ Spanish Novels for Intermediates -- Paco Ardit.epub"
+    },
+    {
+      "level": "B2",
+      "storyCount": 5,
+      "wordCount": 75745,
+      "source": "raws/B2 Bundle - Spanish Novels for Upper-Intermediates -- Paco Ardit.epub"
+    },
+    {
+      "level": "C1",
+      "storyCount": 3,
+      "wordCount": 58552,
+      "source": "raws/C1 Bundle - Spanish Novels for Advanced Learners  -- Paco Ardit.epub"
+    },
+    {
+      "level": "C2",
+      "storyCount": 3,
+      "wordCount": 93635,
+      "source": "raws/C2 Bundle - Spanish Novels for High Advanced Learners -- Paco Ardit.epub"
+    }
+  ],
+  "note": "Spanish-only text (no translations in the readers). Use as reading material gated by level + known vocab; sentences can seed the reading bank after curation."
+}

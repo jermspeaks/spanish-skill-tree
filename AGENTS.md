@@ -16,7 +16,7 @@ Guidance for AI coding agents working in this repository.
 
 These are **reference source material** for authoring lessons and vocabulary in `content/` — they are not synced to D1 and are outside the content validation pipeline. When writing or expanding a lesson, check the matching units/lessons here first (see `docs/content-plan.md`).
 
-The extraction pipeline (scripts, commands, draft→live promotion workflow, OCR caveats) is documented in **`docs/content-sources.md`**. `content/drafts/` holds the curated unit→concept map and per-concept lesson drafts; promote drafts into the live graph by hand only. Re-run extraction with `npm run extract:all` (and `npm run extract:c1c2` for the OCR'd C1–C2 volume).
+The extraction pipeline (scripts, commands, draft→live promotion workflow, OCR caveats) is documented in **`docs/content-sources.md`**. `content/drafts/` holds the curated unit→concept map and per-concept lesson drafts; promote drafts into the live graph by hand only. Re-run extraction with `npm run extract:all` (and `npm run extract:c1c2` for the OCR'd C1–C2 volume, `npm run extract:readers` for the graded-reader bundles).
 
 ## Read first
 
