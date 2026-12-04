@@ -359,4 +359,23 @@ export const vocab: Vocab[] = [
   // participle-uses
   { term: "abierto", translation: "open", partOfSpeech: "adjective", exampleSentence: "La caja está abierta.", tags: ["descriptions"] },
   { term: "cerrado", translation: "closed", partOfSpeech: "adjective", exampleSentence: "El restaurante está cerrado.", tags: ["descriptions"] },
+
+  // numbers-ordinals
+  { term: "primero", translation: "first", partOfSpeech: "number", exampleSentence: "Es mi primer libro.", tags: ["numbers"] },
+  { term: "segundo", translation: "second", partOfSpeech: "number", exampleSentence: "Vivo en el segundo piso.", tags: ["numbers"] },
+
+  // relative-clauses
+  { term: "quien", translation: "who (after preposition)", partOfSpeech: "pronoun", exampleSentence: "Mi madre, con quien hablo cada noche, vive en California.", tags: ["pronouns", "core"] },
+
+  // reflexive-commands
+  { term: "sentarse", translation: "to sit down", partOfSpeech: "verb", exampleSentence: "Siéntate aquí, por favor.", tags: ["daily-routine"] },
+
+  // commands-pronouns
+  { term: "decir", translation: "to say / to tell", partOfSpeech: "verb", exampleSentence: "Dime la verdad.", tags: ["verbs", "power"] },
+
+  // time-clauses
+  { term: "llegar", translation: "to arrive", partOfSpeech: "verb", exampleSentence: "Llego a casa a las cinco.", tags: ["verbs", "power"] },
+
+  // consequence-clauses
+  { term: "así que", translation: "so", partOfSpeech: "connector", exampleSentence: "No hay pan, así que como sopa.", tags: ["connector"] },
 ];

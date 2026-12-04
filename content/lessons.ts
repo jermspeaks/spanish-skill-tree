@@ -2320,4 +2320,395 @@ One past action **completed before another past action**:
     ],
     introducesVocab: [],
   },
+
+  "numbers-ordinals": {
+    body: `# Ordinals: primero, segundo...
+
+## The first ten — they agree like adjectives
+
+**primero/a, segundo/a, tercero/a, cuarto/a, quinto/a, sexto/a, séptimo/a, octavo/a, noveno/a, décimo/a**
+
+- *Es mi **primer** libro.* — primero shortens to **primer** before a masculine singular noun (*primer día, el tercer piso*).
+- *Vivo en el segundo piso.* — *Es la **primera** vez.*
+
+## Use them sparingly
+
+Spanish prefers cardinals for most real life: *el piso cinco* (floor 5), *Luis Quinto* (page 5). Ordinals shine in ranks and sequences: *Ana es mi tercera profesora de español.*`,
+    examples: [
+      { es: "Es mi primer libro.", en: "It's my first book." },
+      { es: "Vivo en el segundo piso.", en: "I live on the second floor." },
+      { es: "Es la primera vez.", en: "It's the first time." },
+    ],
+    introducesVocab: ["primero", "segundo"],
+  },
+
+  "exclamations": {
+    body: `# Exclamations: ¡Qué...!
+
+## The exclamation trio
+
+| word | pattern | example |
+|---|---|---|
+| **¡Qué...!** | how/what a... | *¡Qué frío hace!* · *¡Qué grande es el perro!* |
+| **¡Cómo...!** | how (verb does) | *¡Cómo trabaja tu madre!* |
+| **¡Cuánto...!** | how much | *¡Cuántos libros!* |
+
+¡Qué + adjective/noun, often with **más** for punch: *¡Qué casa **más** grande!* — what a big house!
+
+## The flipped word order is the flavor
+
+Notice *¡Qué grande es el perro!* — the adjective jumps ahead. That inversion is what makes it sound like an exclamation and not a question (and the opening **¡** marks the tone before you read a word).`,
+    examples: [
+      { es: "¡Qué frío hace!", en: "How cold it is!" },
+      { es: "¡Qué grande es el perro!", en: "How big the dog is!" },
+      { es: "¡Cuántos libros!", en: "How many books!" },
+    ],
+    introducesVocab: [],
+  },
+
+  "relative-clauses": {
+    body: `# Relative Clauses: que, quien, donde
+
+## que — the workhorse
+
+*Que* welds two sentences onto one noun — no comma, no agreement:
+
+- *Tengo un libro. El libro es bueno.* → *Tengo un libro **que** es bueno.*
+- *El libro **que** leo es bueno.*
+
+## quien — after a preposition, or for people standing alone
+
+- *Mi madre, **con quien** hablo cada noche, vive en California.*
+
+## donde — the place relative
+
+- *La escuela **donde** estudio es grande.* — the school where I study.
+
+## lo que — the thing that (no noun behind it)
+
+- *No entiendo **lo que** dices.* — I don't understand what you're saying (the thing that you say).`,
+    examples: [
+      { es: "El libro que leo es bueno.", en: "The book I'm reading is good." },
+      { es: "Mi madre, que vive en California, trabaja mucho.", en: "My mother, who lives in California, works a lot." },
+      { es: "La casa donde vivo es pequeña.", en: "The house where I live is small." },
+    ],
+    introducesVocab: ["quien"],
+  },
+
+  "irregular-commands": {
+    body: `# Usted Commands: the polite register
+
+## Same third-person trick, other vowels
+
+Usted affirmative flips the vowel from the tú form: -ar → **e**, -er/-ir → **a**:
+
+- hablar → **hable** · comer → **coma** · vivir → **viva**
+
+## The irregulars ride the yo-form stem
+
+Same stems as the subjunctive (you own them all): **tenga, venga, haga, diga, salga, ponga, sea, vaya, sepa, dé, esté**.
+
+- *Hable español, por favor.* — *Tenga cuidado.*
+
+## Plural adds -n
+
+Ustedes: *hable**n**, coma**n**, tengan*. And the negative is identical: *no hable, no tenga* — usted barely distinguishes the two registers.`,
+    examples: [
+      { es: "Hable español, por favor.", en: "Speak Spanish, please." },
+      { es: "Tenga cuidado.", en: "Be careful." },
+      { es: "No salga hoy.", en: "Don't go out today." },
+    ],
+    introducesVocab: [],
+  },
+
+  "reflexive-commands": {
+    body: `# Reflexive Commands: levántate, siéntate
+
+## Affirmative: the pronoun attaches and accents shift
+
+*Levantarse* → *¡**Levántate**!* · *Ducharse* → *¡**Dúchate**!*
+
+The accent moves to keep the stress where it was: *le-ván-ta-te*. Boot changes survive: *acostarse → acuéstate*, *sentarse → siéntate*.
+
+## Negative: the pronoun jumps back in front
+
+*No **te levantes** ahora.* · *No **te acuestes** todavía.* — indicative vowel flip returns (ar → no te levant**es**).
+
+## Usted keeps them apart
+
+*Siéntese, por favor.* (attach) vs *No se siente ahí.* (in front) — the formal register you own from the last node.`,
+    examples: [
+      { es: "¡Levántate!", en: "Get up!" },
+      { es: "Siéntate aquí, por favor.", en: "Sit here, please." },
+      { es: "No te acuestes ahora.", en: "Don't go to bed now." },
+    ],
+    introducesVocab: ["sentarse"],
+  },
+
+  "commands-pronouns": {
+    body: `# Commands + Pronouns: dímelo
+
+## Affirmative: glue them on
+
+Pronouns attach to affirmative commands — and stacks keep the IO-first order:
+
+- *Dime la verdad.* — tell me the truth.
+- *Dímelo.* — tell me it (to me).
+- *Escríbeme una carta* → *Escríbemela.*
+
+The accent shifts back one syllable, same rule as the reflexives (*levántate*, *dí**me**lo*).
+
+## Negative: they jump in front
+
+*No me lo digas.* — don't tell me it. Standard pronoun placement, negative command.
+
+## Infinitives and gerunds do the same
+
+*Quiero decirlo.* · *Estoy escribiéndotelo.* — attach to the tail, accent moves with it. One placement rule covers all three forms.`,
+    examples: [
+      { es: "Dime la verdad.", en: "Tell me the truth." },
+      { es: "Escríbeme mañana.", en: "Write to me tomorrow." },
+      { es: "No me lo digas.", en: "Don't tell me it." },
+    ],
+    introducesVocab: ["decir"],
+  },
+
+  "reported-speech": {
+    body: `# Reported Speech: dice que... dijo que...
+
+## The machinery is one word: que
+
+Someone's words become a que-clause after *decir*:
+
+- Direct: *«Estoy cansado.»* → Reported: *Mi hermano **dice que** está cansado.*
+- Past: *Mi hermano **dijo que** estaba cansado.* — the verb steps back one tense.
+
+## The backshift ladder
+
+| direct | reported (after dijo) |
+|---|---|
+| present (estoy) | imperfect (estaba) |
+| preterite (fui) | imperfect subjunctive (fuera) |
+| future (iré) | conditional (iría) |
+
+Present-tense reporting (*dice que...*) keeps the original tense — only past-tense reporting pushes back.
+
+## No pronoun puzzles
+
+Possessives and pronouns adjust naturally: *«Mi coche está aquí»* → *Dijo que **su** coche estaba **allí*** — you already own every piece.`,
+    examples: [
+      { es: "Mi hermana dice que tiene un problema.", en: "My sister says she has a problem." },
+      { es: "Mi madre dijo que estaba en casa.", en: "My mother said she was at home." },
+      { es: "Mi padre dice que va a trabajar mañana.", en: "My father says he's going to work tomorrow." },
+    ],
+    introducesVocab: [],
+  },
+
+  "reported-requests": {
+    body: `# Reported Requests: me pidió que...
+
+## Orders and requests travel through pedir
+
+An imperative becomes a que + subjunctive clause:
+
+- Direct: *«Llama a tu madre.»* → *Mi padre **me pidió que** llamara.*
+- Present: *Me **pide que** le escriba.* — he asks me to write to him.
+- Polite self-request: *Te **pido que** vengas.* — I'm asking you to come.
+
+## The tense ladder again
+
+Present reporting → present subjunctive (*pide que venga*). Past reporting → **imperfect subjunctive** (*pidió que llamara*) — the same shift as reported statements.
+
+## Telling someone to tell someone
+
+*Dile que venga.* — tell him to come. One of the most-used sentences in family Spanish: an imperative to you, carrying a request to someone else.`,
+    examples: [
+      { es: "Mi madre me pidió que llamara.", en: "My mother asked me to call." },
+      { es: "Me pide que le escriba.", en: "He asks me to write to him." },
+      { es: "Te pido que vengas.", en: "I'm asking you to come." },
+    ],
+    introducesVocab: [],
+  },
+
+  "purpose-clauses": {
+    body: `# Purpose: para and para que
+
+## Same person → para + infinitive
+
+*Estudio **para** trabajar en California.* — I study in order to work (I'm the one working).
+
+## Different people → para que + subjunctive
+
+*Te lo digo **para que lo** sepas.* — I'm telling you so that YOU know. The person rule from the subjunctive nodes, wearing its purpose hat.
+
+## It clicks with the por/para compass
+
+Purpose is **para** territory — the arrow's tip: *¿Para qué estudias? —Para viajar.* (What FOR). *Por* would answer the reason-behind (*por amor*), never the goal ahead.`,
+    examples: [
+      { es: "Estudio para trabajar en California.", en: "I study in order to work in California." },
+      { es: "Te lo digo para que lo sepas.", en: "I'm telling you so that you know." },
+      { es: "Vengo para comer.", en: "I've come to eat." },
+    ],
+    introducesVocab: [],
+  },
+
+  "time-clauses": {
+    body: `# Time Clauses: cuando...
+
+## Habitual or scheduled → indicative
+
+*Cuando llego a casa, como.* — when I arrive (regularly), I eat. The future-scheduled version you own from the present-uses node: *Te llamo cuando llegue*... careful — that one's not scheduled yet, so it's subjunctive.
+
+## Not-yet-real future → subjunctive
+
+If the event hasn't happened, *cuando* pulls the subjunctive:
+
+- *Te llamo **cuando llegue**.* — I'll call you when I arrive (it hasn't happened).
+- *Comemos **cuando llegue** mi madre.*
+
+## The family grows the same way
+
+**antes de que** (+ subj), **después de que**, **en cuanto** (as soon as), **hasta que** (until):
+
+- *En cuanto llegue, comemos.* — the same rule: not-yet-real → subjunctive.`,
+    examples: [
+      { es: "Cuando llego a casa, como.", en: "When I get home, I eat." },
+      { es: "Te llamo cuando llegue.", en: "I'll call you when I arrive." },
+      { es: "Cuando llegue mi madre, hablamos.", en: "When my mother arrives, we'll talk." },
+    ],
+    introducesVocab: ["llegar"],
+  },
+
+  "cause-clauses": {
+    body: `# Cause: porque, como
+
+## porque — the reason trails behind
+
+*Estudio español **porque** mi familia vive en California.* — the cause comes after the fact. It always takes the **indicative**: causes are stated as facts (doubt would need a different sentence entirely).
+
+## como — the reason comes first
+
+*Como está cansado, no sale.* — "since/being that he's tired, he doesn't go out." Same indicative; the clause leads, so the main fact lands second — the natural "as-you-know" flavor.
+
+## The question behind it
+
+Both answer **¿por qué?** — and since *porque* is seeded as one word, watch the accent: *por qué* (why, question) vs *porque* (because, answer). The tilde is the whole difference — your accent-rules node in action.`,
+    examples: [
+      { es: "Estudio español porque mi familia vive en California.", en: "I study Spanish because my family lives in California." },
+      { es: "Como está cansado, no sale.", en: "Since he's tired, he doesn't go out." },
+      { es: "No salgo porque hace frío.", en: "I'm not going out because it's cold." },
+    ],
+    introducesVocab: [],
+  },
+
+  "concession-clauses": {
+    body: `# Concession: aunque
+
+## aunque = although / even though / even if
+
+One word, two moods, two meanings:
+
+- **Fact** (it really is so) → **indicative**: *Aunque **trabaja** mucho, no tiene dinero.* — even though he really does work a lot.
+- **Hypothetical** (maybe it will be) → **subjunctive**: *Aunque **sea** difícil, lo haré.* — even if it turns out to be difficult.
+
+## The a pesar de variant
+
+*A pesar de que no estudia, aprueba.* — despite not studying. Heavier register, same mood logic.
+
+## Why the mood matters here
+
+The indicative concedes something **real**; the subjunctive concedes something **possible**. It's the uncertainty compass from the probability node — conessed obstacles live on the same dial.`,
+    examples: [
+      { es: "Aunque trabaja mucho, no tiene dinero.", en: "Even though he works a lot, he has no money." },
+      { es: "Aunque es caro, lo compro.", en: "Although it's expensive, I buy it." },
+      { es: "Aunque sea difícil, lo haré.", en: "Even if it's difficult, I'll do it." },
+    ],
+    introducesVocab: [],
+  },
+
+  "consequence-clauses": {
+    body: `# Consequence: así que, por eso
+
+## The result connectors
+
+- ***así que*** — so: *No hay pan, **así que** como sopa.*
+- ***por eso*** — that's why: *Trabajo mucho, **por eso** estoy cansado.*
+- **tanto... que** — so much that: *Había **tanta** gente **que** no pudimos entrar.*
+
+## They chain outward
+
+Consequence clauses stack with the cause and time clauses you now own — *Como es viernes, trabajo poco, así que llego temprano.* One breath, three clauses, every piece from a node you've passed.
+
+## The tanta...que intensifier
+
+*Tanta gente que...* — *tanto* reappears from the noun-comparison node, now as a consequence dial: the bigger the quantity, the more inevitable the result.`,
+    examples: [
+      { es: "No hay pan, así que como sopa.", en: "There's no bread, so I eat soup." },
+      { es: "Está cansado, así que se acuesta.", en: "He's tired, so he goes to bed." },
+      { es: "Trabajo mucho, por eso estoy cansado.", en: "I work a lot, that's why I'm tired." },
+    ],
+    introducesVocab: ["así que"],
+  },
+
+  "impersonal-sentences": {
+    body: `# Nobody in Particular: impersonal sentences
+
+## se + third-person singular — "they/one/people"
+
+*Aquí **se** trabaja mucho.* — people work a lot here / it's a busy place. No subject, no person named — the verb stays singular and the object keeps its article: *Se habla español* (Spanish is spoken here).
+
+## The es + adjective + que family
+
+Value judgments pull the subjunctive, same as the probability node:
+
+- *Es importante **que** estudies.*
+- *Es posible **que** mi hermana venga.*
+- *Es necesario **que** trabajes.*
+
+And the infinitive version when there's no different person: *Es importante **estudiar**.*
+
+## hay que — you already own it
+
+*Hay que estudiar.* — one must study. The impersonal obligation from the infinitive node; this node just shows it was never personal.`,
+    examples: [
+      { es: "Aquí se habla español.", en: "Spanish is spoken here." },
+      { es: "Es importante que estudies.", en: "It's important that you study." },
+      { es: "Es posible que venga mañana.", en: "He may come tomorrow." },
+    ],
+    introducesVocab: [],
+  },
+
+  "vos-forms": {
+    body: `# Vos: the Southern Cone tú
+
+## Where you'll meet it
+
+Argentina, Paraguay, Uruguay (and parts of Central America) use **vos** instead of tú — same person, different endings. Ustedes covers the plural; vosotros doesn't exist there.
+
+## The present tense: stress the last syllable
+
+| tú | vos |
+|---|---|
+| trabajas | trabaj**ás** |
+| comes | com**és** |
+| vives | viv**ís** |
+| puedes | pod**és** |
+| tienes | ten**és** |
+
+Irregulars shortcut to the vosotros stem: *ser → sos*, *ir → vas*, *haber → hay*.
+
+## The imperative: drop the -s
+
+tú *habla* → vos **hablá** · *come* → **comé** · *ven* → **vení**
+
+## Why it matters
+
+If you travel to Buenos Aires, *¿De dónde sos?* is the first sentence you'll hear. Recognize it, answer in whatever register you like — nobody will mind.`,
+    examples: [
+      { es: "¿De dónde sos?", en: "Where are you from? (vos)" },
+      { es: "¿Vos podés venir?", en: "Can you come? (vos)" },
+      { es: "Vos tenés razón.", en: "You're right. (vos)" },
+    ],
+    introducesVocab: [],
+  },
 };

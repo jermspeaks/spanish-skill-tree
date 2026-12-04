@@ -532,4 +532,79 @@ export const sentences: Sentence[] = [
   { text: "Cuando llegué al banco, ya había cerrado.", translation: "When I got to the bank, it had already closed.", requiresVocab: ["ya", "cerrar"], requiresConcepts: ["pluscuamperfecto"] },
   { text: "Vi a mi hermano y no lo conocí: se había afeitado la cabeza.", translation: "I saw my brother and didn't recognize him: he had shaved his head.", requiresVocab: ["ver", "el hermano", "conocer", "lo", "afeitarse", "la cabeza"], requiresConcepts: ["pluscuamperfecto", "preterite-irregulars"] },
   { text: "Antes de las ocho, ya había comido.", translation: "Before eight, I had already eaten.", requiresVocab: ["antes", "ya", "comer"], requiresConcepts: ["pluscuamperfecto"] },
+
+  // numbers-ordinals
+  { text: "Es mi primer libro.", translation: "It's my first book.", requiresVocab: ["primero", "el libro"], requiresConcepts: ["numbers-ordinals"] },
+  { text: "Vivo en el segundo piso.", translation: "I live on the second floor.", requiresVocab: ["segundo", "vivir"], requiresConcepts: ["numbers-ordinals"] },
+  { text: "Es la primera vez.", translation: "It's the first time.", requiresVocab: ["primero"], requiresConcepts: ["numbers-ordinals"] },
+
+  // exclamations
+  { text: "¡Qué frío hace!", translation: "How cold it is!", requiresVocab: ["frío", "hacer"], requiresConcepts: ["exclamations"] },
+  { text: "¡Qué grande es el perro!", translation: "How big the dog is!", requiresVocab: ["grande", "el perro"], requiresConcepts: ["exclamations"] },
+  { text: "¡Cuántos libros!", translation: "How many books!", requiresVocab: ["el libro"], requiresConcepts: ["exclamations"] },
+
+  // relative-clauses
+  { text: "El libro que leo es bueno.", translation: "The book I'm reading is good.", requiresVocab: ["el libro", "leer", "bueno"], requiresConcepts: ["relative-clauses"] },
+  { text: "Mi madre, que vive en California, trabaja mucho.", translation: "My mother, who lives in California, works a lot.", requiresVocab: ["la madre", "vivir", "trabajar"], requiresConcepts: ["relative-clauses"] },
+  { text: "La casa donde vivo es pequeña.", translation: "The house where I live is small.", requiresVocab: ["dónde", "la casa", "vivir", "pequeño"], requiresConcepts: ["relative-clauses"] },
+
+  // irregular-commands
+  { text: "Hable español, por favor.", translation: "Speak Spanish, please.", requiresVocab: ["hablar", "por favor"], requiresConcepts: ["irregular-commands"] },
+  { text: "Tenga cuidado.", translation: "Be careful.", requiresVocab: ["tener"], requiresConcepts: ["irregular-commands"] },
+  { text: "No salga hoy.", translation: "Don't go out today.", requiresVocab: ["salir", "hoy", "no"], requiresConcepts: ["irregular-commands"] },
+
+  // reflexive-commands
+  { text: "¡Levántate!", translation: "Get up!", requiresVocab: ["levantarse"], requiresConcepts: ["reflexive-commands"] },
+  { text: "Siéntate aquí, por favor.", translation: "Sit here, please.", requiresVocab: ["sentarse", "aquí", "por favor"], requiresConcepts: ["reflexive-commands"] },
+  { text: "No te acuestes ahora.", translation: "Don't go to bed now.", requiresVocab: ["acostarse", "ahora", "no"], requiresConcepts: ["reflexive-commands"] },
+
+  // commands-pronouns
+  { text: "Dime la verdad.", translation: "Tell me the truth.", requiresVocab: ["decir", "la verdad"], requiresConcepts: ["commands-pronouns"] },
+  { text: "Escríbeme mañana.", translation: "Write to me tomorrow.", requiresVocab: ["escribir", "mañana"], requiresConcepts: ["commands-pronouns"] },
+  { text: "No me lo digas.", translation: "Don't tell me it.", requiresVocab: ["lo", "decir", "no"], requiresConcepts: ["commands-pronouns", "direct-object-pronouns"] },
+
+  // reported-speech
+  { text: "Mi hermana dice que tiene un problema.", translation: "My sister says she has a problem.", requiresVocab: ["la hermana", "decir", "tener", "el problema"], requiresConcepts: ["reported-speech"] },
+  { text: "Mi madre dijo que estaba en casa.", translation: "My mother said she was at home.", requiresVocab: ["la madre", "decir", "estar", "en casa"], requiresConcepts: ["reported-speech"] },
+  { text: "Mi padre dice que va a trabajar mañana.", translation: "My father says he's going to work tomorrow.", requiresVocab: ["el padre", "decir", "ir", "trabajar", "mañana"], requiresConcepts: ["reported-speech"] },
+
+  // reported-requests
+  { text: "Mi madre me pidió que llamara.", translation: "My mother asked me to call.", requiresVocab: ["la madre", "pedir", "llamar"], requiresConcepts: ["reported-requests"] },
+  { text: "Me pide que le escriba.", translation: "He asks me to write to him.", requiresVocab: ["pedir", "escribir"], requiresConcepts: ["reported-requests"] },
+  { text: "Te pido que vengas.", translation: "I'm asking you to come.", requiresVocab: ["pedir", "venir"], requiresConcepts: ["reported-requests"] },
+
+  // purpose-clauses
+  { text: "Estudio para trabajar en California.", translation: "I study in order to work in California.", requiresVocab: ["estudiar", "para", "trabajar"], requiresConcepts: ["purpose-clauses"] },
+  { text: "Te lo digo para que lo sepas.", translation: "I'm telling you so that you know.", requiresVocab: ["decir", "lo", "saber", "para"], requiresConcepts: ["purpose-clauses"] },
+  { text: "Vengo para comer.", translation: "I've come to eat.", requiresVocab: ["venir", "para", "comer"], requiresConcepts: ["purpose-clauses"] },
+
+  // time-clauses
+  { text: "Cuando llego a casa, como.", translation: "When I get home, I eat.", requiresVocab: ["llegar", "en casa", "comer"], requiresConcepts: ["time-clauses"] },
+  { text: "Te llamo cuando llegue.", translation: "I'll call you when I arrive.", requiresVocab: ["llamar", "llegar"], requiresConcepts: ["time-clauses"] },
+  { text: "Cuando llegue mi madre, hablamos.", translation: "When my mother arrives, we'll talk.", requiresVocab: ["llegar", "la madre", "hablar"], requiresConcepts: ["time-clauses"] },
+
+  // cause-clauses
+  { text: "Estudio español porque mi familia vive en California.", translation: "I study Spanish because my family lives in California.", requiresVocab: ["estudiar", "porque", "la familia", "vivir"], requiresConcepts: ["cause-clauses"] },
+  { text: "Como está cansado, no sale.", translation: "Since he's tired, he doesn't go out.", requiresVocab: ["estar", "cansado", "salir", "no"], requiresConcepts: ["cause-clauses"] },
+  { text: "No salgo porque hace frío.", translation: "I'm not going out because it's cold.", requiresVocab: ["salir", "porque", "frío", "no"], requiresConcepts: ["cause-clauses"] },
+
+  // concession-clauses
+  { text: "Aunque trabaja mucho, no tiene dinero.", translation: "Even though he works a lot, he has no money.", requiresVocab: ["trabajar", "mucho", "tener", "no"], requiresConcepts: ["concession-clauses"] },
+  { text: "Aunque es caro, lo compro.", translation: "Although it's expensive, I buy it.", requiresVocab: ["lo", "comer", "no"], requiresConcepts: ["concession-clauses"] },
+  { text: "Aunque sea difícil, lo haré.", translation: "Even if it's difficult, I'll do it.", requiresVocab: ["lo", "hacer"], requiresConcepts: ["concession-clauses", "subjunctive-irregular"] },
+
+  // consequence-clauses
+  { text: "No hay pan, así que como sopa.", translation: "There's no bread, so I eat soup.", requiresVocab: ["hay", "el pan", "así que", "comer", "la sopa"], requiresConcepts: ["consequence-clauses"] },
+  { text: "Está cansado, así que se acuesta.", translation: "He's tired, so he goes to bed.", requiresVocab: ["estar", "cansado", "así que", "acostarse"], requiresConcepts: ["consequence-clauses", "reflexive-verbs"] },
+  { text: "Trabajo mucho, por eso estoy cansado.", translation: "I work a lot, that's why I'm tired.", requiresVocab: ["trabajar", "mucho", "estar", "cansado"], requiresConcepts: ["consequence-clauses"] },
+
+  // impersonal-sentences
+  { text: "Aquí se habla español.", translation: "Spanish is spoken here.", requiresVocab: ["aquí", "hablar"], requiresConcepts: ["impersonal-sentences"] },
+  { text: "Es importante que estudies.", translation: "It's important that you study.", requiresVocab: ["estudiar"], requiresConcepts: ["impersonal-sentences", "subjunctive-regular"] },
+  { text: "Es posible que venga mañana.", translation: "He may come tomorrow.", requiresVocab: ["venir", "mañana"], requiresConcepts: ["impersonal-sentences", "subjunctive-irregular"] },
+
+  // vos-forms
+  { text: "¿De dónde sos?", translation: "Where are you from? (vos)", requiresVocab: ["dónde"], requiresConcepts: ["vos-forms"] },
+  { text: "¿Vos podés venir?", translation: "Can you come? (vos)", requiresVocab: ["venir"], requiresConcepts: ["vos-forms"] },
+  { text: "Vos tenés razón.", translation: "You're right. (vos)", requiresVocab: ["tener"], requiresConcepts: ["vos-forms"] },
 ];
