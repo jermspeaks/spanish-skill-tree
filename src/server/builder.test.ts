@@ -1,6 +1,5 @@
 import { describe, expect, it } from "vitest";
 import {
-  nextUtcMidnight,
   rankFor,
   remainingToday,
   selectBuilderWords,
@@ -67,9 +66,5 @@ describe("remainingToday", () => {
 describe("day boundaries", () => {
   it("startOfUtcDay floors to midnight", () => {
     expect(startOfUtcDay(Date.UTC(2026, 11, 4, 15, 30))).toBe(Date.UTC(2026, 11, 4));
-  });
-
-  it("nextUtcMidnight is tomorrow's due time", () => {
-    expect(nextUtcMidnight(Date.UTC(2026, 11, 4, 15, 0))).toBe(Date.UTC(2026, 11, 5));
   });
 });

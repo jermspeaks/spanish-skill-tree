@@ -4,10 +4,25 @@ import type { BuilderCandidate } from "../../../server/builder";
 
 type Phase = "loading" | "building" | "done" | "empty";
 
+const GRADES: { grade: 1 | 2 | 3 | 4; label: string; hint: string }[] = [
+  { grade: 1, label: "No idea", hint: "again — soon" },
+  { grade: 2, label: "Barely", hint: "hard" },
+  { grade: 3, label: "Knew it", hint: "good" },
+  { grade: 4, label: "Instantly", hint: "easy — longer gap" },
+];
+
+function dueLabel(due: number): string {
+  const mins = Math.round((due - Date.now()) / 60000);
+  if (mins < 60) return `again in ${Math.max(1, mins)} min`;
+  const hours = Math.round(mins / 60);
+  if (hours < 24) return `again in ${hours} h`;
+  return `again in ${Math.round(hours / 24)} days`;
+}
+
 /**
- * Vocabulary builder: introduce new words (meaning + example), ~30 a day.
- * Each word gets its FSRS card with due tomorrow — today is introduction,
- * tomorrow's review queue does the recall.
+ * Vocabulary builder: introduce new words (word → reveal meaning → rate
+ * recall), ~30 a day. Each introduction is a real first FSRS review — the
+ * algorithm schedules the next step, so words return when they should.
  */
 export function BuilderScreen() {
   const [batch, setBatch] = useState<BuilderCandidate[]>([]);
@@ -15,6 +30,7 @@ export function BuilderScreen() {
   const [dailyLimit, setDailyLimit] = useState(30);
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
+  const [dueLabel, setDueLabel] = useState<string | null>(null);
   const [phase, setPhase] = useState<Phase>("loading");
   const [error, setError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
@@ -33,12 +49,13 @@ export function BuilderScreen() {
 
   const current = batch[index];
 
-  const learn = async () => {
+  const learn = async (grade: 1 | 2 | 3 | 4) => {
     if (!current) return;
     setSaving(true);
     try {
-      await api.builderLearn(current.id);
+      const r = await api.builderLearn(current.id, grade);
       setLearnedToday((n) => n + 1);
+      setDueLabel(dueLabel(r.due));
       setRevealed(false);
       if (index + 1 < batch.length) {
         setIndex(index + 1);
@@ -74,9 +91,9 @@ export function BuilderScreen() {
         <h1>Vocabulary builder</h1>
         <p className="done">
           Batch done — {learnedToday} word{learnedToday === 1 ? "" : "s"} introduced today
-          (limit {dailyLimit}). They all come due in tomorrow's review queue.
+          (limit {dailyLimit}). FSRS has scheduled each one — check the review queue later today.
         </p>
-        <a href="#/review" className="stat-link">→ tomorrow's reviews await</a>
+        <a href="#/review" className="stat-link">→ review queue</a>
         <br />
         <a href="#/" className="back">← back to star path</a>
       </div>
@@ -117,15 +134,27 @@ export function BuilderScreen() {
       </div>
 
       {revealed ? (
-        <div className="builder-actions">
-          <button className="grade grade--good" onClick={learn} disabled={saving}>
-            {saving ? "saving…" : "Got it — review it tomorrow"}
-          </button>
-        </div>
+        <>
+          <p className="hint">how well did you know it before the reveal?</p>
+          <div className="builder-actions">
+            {GRADES.map((g) => (
+              <button
+                key={g.grade}
+                className={`grade grade--${g.label.toLowerCase().replace(/\s/g, "")}`}
+                onClick={() => learn(g.grade)}
+                disabled={saving}
+                title={g.hint}
+              >
+                {g.label}
+              </button>
+            ))}
+          </div>
+        </>
       ) : (
         <p className="hint">tap the card to see the meaning</p>
       )}
 
+      {dueLabel && phase === "building" && <p className="hint">last word: {dueLabel}</p>}
       <p className="hint">
         {remainingToday > 0
           ? `${remainingToday} left in today's batch`

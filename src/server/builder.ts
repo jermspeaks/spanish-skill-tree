@@ -68,9 +68,4 @@ export function remainingToday(
   return { remaining: Math.max(0, dailyLimit - learnedToday), learnedToday };
 }
 
-/** Tomorrow's UTC midnight — when builder-introduced cards come due. */
-export function nextUtcMidnight(ts: number): number {
-  return startOfUtcDay(ts) + 86_400_000;
-}
-
 export const DAILY_LIMIT = 30;

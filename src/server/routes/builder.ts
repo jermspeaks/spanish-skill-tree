@@ -1,10 +1,9 @@
 import { Hono } from "hono";
 import { z } from "zod";
 import type { AppEnv } from "../middleware/access";
-import { cardToRowFields, newCard } from "../fsrs";
+import { cardToRowFields, newCard, reviewCard } from "../fsrs";
 import {
   DAILY_LIMIT,
-  nextUtcMidnight,
   remainingToday,
   selectBuilderWords,
   startOfUtcDay,
@@ -16,13 +15,14 @@ export const builderRoutes = new Hono<AppEnv>();
 
 /**
  * Vocabulary builder: introduces ~30 new words a day, separate from the
- * FSRS review queue. A word is introduced by creating its card with due
- * set to tomorrow (UTC), so it enters tomorrow's reviews — today is for
- * seeing the word, meaning, and example; tomorrow tests recall.
+ * FSRS review queue. Introduction is a real first FSRS review: the reader
+ * sees the word, reveals the meaning, then rates recall — the algorithm
+ * schedules the next step (learning steps keep same-day words in today's
+ * review queue; no artificial "come back tomorrow").
  *
  * GET  /api/builder/queue — today's batch (unlearned words, ranked by
  *                           concept reachability) + daily-cap info.
- * POST /api/builder/learn — mark one word as introduced (creates the card).
+ * POST /api/builder/learn — create the card and apply the first FSRS grade.
  */
 
 const candidateRowSchema = z.object({
@@ -95,11 +95,13 @@ builderRoutes.get("/api/builder/queue", async (c) => {
 
 const learnSchema = z.object({
   vocabId: z.number(),
+  /** First-recall self-assessment: 1 again / 2 hard / 3 good / 4 easy. */
+  grade: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4)]),
 });
 
-/** Introduce one word: create its FSRS card, due tomorrow. */
+/** Introduce one word: create the card and apply the first FSRS grade. */
 builderRoutes.post("/api/builder/learn", async (c) => {
-  const { vocabId } = learnSchema.parse(await c.req.json());
+  const { vocabId, grade } = learnSchema.parse(await c.req.json());
   const db = c.env.DB;
   const now = new Date();
 
@@ -115,16 +117,17 @@ builderRoutes.post("/api/builder/learn", async (c) => {
     .first();
   if (existing) return c.json({ error: "word already has a card" }, 409);
 
-  // Card starts as a fresh FSRS card but comes due tomorrow, so today is
-  // introduction-only and tomorrow's review queue tests recall.
+  // Fresh card, then the first FSRS grade — the algorithm schedules the
+  // next step (learning steps are same-day; Easy may jump days).
   const card = newCard(now);
-  const fields = cardToRowFields({ ...card, due: new Date(nextUtcMidnight(now.getTime())) });
+  const { card: graded } = reviewCard(card, grade, now);
+  const fields = cardToRowFields(graded);
 
   await db
     .prepare(
       `INSERT INTO vocab_card_state (vocab_id, due, stability, difficulty, elapsed_days,
          scheduled_days, reps, lapses, state, last_review, uses_count, learning_steps, source, created_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, NULL, 0, ?, 'builder', ?)`,
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?, 'builder', ?)`,
     )
     .bind(
       vocabId,
@@ -136,6 +139,7 @@ builderRoutes.post("/api/builder/learn", async (c) => {
       fields.reps,
       fields.lapses,
       fields.state,
+      fields.last_review,
       fields.learning_steps,
       now.getTime(),
     )
@@ -143,7 +147,7 @@ builderRoutes.post("/api/builder/learn", async (c) => {
 
   return c.json({
     learned: vocabId,
-    due: nextUtcMidnight(now.getTime()),
-    dailyLimit: DAILY_LIMIT,
+    due: fields.due,
+    state: fields.state,
   });
 });

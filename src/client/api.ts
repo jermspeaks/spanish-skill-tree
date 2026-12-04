@@ -86,11 +86,11 @@ export const api = {
       dailyLimit: number;
       remaining: number;
     }>("GET", "/api/builder/queue"),
-  builderLearn: (vocabId: number) =>
-    request<{ learned: number; due: number; dailyLimit: number }>(
+  builderLearn: (vocabId: number, grade: 1 | 2 | 3 | 4) =>
+    request<{ learned: number; due: number; state: number }>(
       "POST",
       "/api/builder/learn",
-      { vocabId },
+      { vocabId, grade },
     ),
   practiceRules: () => request<{ rules: PracticeRule[] }>("GET", "/api/practice"),
   practiceSession: (id: string) => request<PracticeSession>("GET", `/api/practice/${id}`),
