@@ -505,4 +505,31 @@ export const sentences: Sentence[] = [
   { text: "Pienso en ti.", translation: "I think about you.", requiresVocab: ["pensar"], requiresConcepts: ["verb-prepositions"] },
   { text: "Vuelvo a leer el libro.", translation: "I read the book again.", requiresVocab: ["volver", "leer", "el libro"], requiresConcepts: ["verb-prepositions"] },
   { text: "Sueño con California.", translation: "I dream about California.", requiresVocab: ["soñar"], requiresConcepts: ["verb-prepositions"] },
+
+  // connectors
+  { text: "No me gusta la carne, pero me encanta el pescado.", translation: "I don't like meat, but I love fish.", requiresVocab: ["gustar", "encantar", "pero"], requiresConcepts: ["connectors"] },
+  { text: "Trabajo y estudio en la noche.", translation: "I work and study at night.", requiresVocab: ["trabajar", "estudiar", "la noche"], requiresConcepts: ["connectors"] },
+  { text: "No como carne ni pescado.", translation: "I eat neither meat nor fish.", requiresVocab: ["comer", "ni"], requiresConcepts: ["connectors", "negation-words"] },
+  { text: "Isabel e Ignacio estudian español.", translation: "Isabel and Ignacio study Spanish.", requiresVocab: ["estudiar"], requiresConcepts: ["connectors"] },
+
+  // infinitive-uses
+  { text: "Debes llamar a tu madre.", translation: "You should call your mother.", requiresVocab: ["deber", "llamar"], requiresConcepts: ["infinitive-uses"] },
+  { text: "Suelo comer en casa.", translation: "I usually eat at home.", requiresVocab: ["soler", "comer", "en casa"], requiresConcepts: ["infinitive-uses"] },
+  { text: "El autobús acaba de salir.", translation: "The bus has just left.", requiresVocab: ["el autobús", "acabar de", "salir"], requiresConcepts: ["infinitive-uses"] },
+  { text: "Hay que estudiar español.", translation: "One has to study Spanish.", requiresVocab: ["hay", "estudiar"], requiresConcepts: ["infinitive-uses", "hay-impersonal"] },
+
+  // gerund-uses
+  { text: "Mi madre salió de la escuela hablando por teléfono.", translation: "My mother left the school talking on the phone.", requiresVocab: ["la madre", "salir", "la escuela", "hablar", "el teléfono"], requiresConcepts: ["gerund-uses"] },
+  { text: "Estoy escribiendo y mi madre está leyendo.", translation: "I'm writing and my mother is reading.", requiresVocab: ["escribir", "estar", "leer", "la madre"], requiresConcepts: ["gerund-uses", "estar-progressive"] },
+  { text: "Estudio escuchando música.", translation: "I study listening to music.", requiresVocab: ["estudiar", "escuchar"], requiresConcepts: ["gerund-uses"] },
+
+  // participle-uses
+  { text: "El restaurante está cerrado.", translation: "The restaurant is closed.", requiresVocab: ["el restaurante", "estar", "cerrado"], requiresConcepts: ["participle-uses"] },
+  { text: "Mis padres han vuelto.", translation: "My parents have returned.", requiresVocab: ["el padre", "haber", "volver"], requiresConcepts: ["participle-uses", "present-perfect"] },
+  { text: "La caja está abierta.", translation: "The box is open.", requiresVocab: ["la caja", "estar", "abierto"], requiresConcepts: ["participle-uses"] },
+
+  // pluscuamperfecto
+  { text: "Cuando llegué al banco, ya había cerrado.", translation: "When I got to the bank, it had already closed.", requiresVocab: ["ya", "cerrar"], requiresConcepts: ["pluscuamperfecto"] },
+  { text: "Vi a mi hermano y no lo conocí: se había afeitado la cabeza.", translation: "I saw my brother and didn't recognize him: he had shaved his head.", requiresVocab: ["ver", "el hermano", "conocer", "lo", "afeitarse", "la cabeza"], requiresConcepts: ["pluscuamperfecto", "preterite-irregulars"] },
+  { text: "Antes de las ocho, ya había comido.", translation: "Before eight, I had already eaten.", requiresVocab: ["antes", "ya", "comer"], requiresConcepts: ["pluscuamperfecto"] },
 ];

@@ -463,6 +463,41 @@ export const concepts = [
     kind: "grammar",
     sortKey: 304,
   },
+  {
+    id: "connectors",
+    title: "And, But, Because: the connectors",
+    summary: "y/e, o/u, pero, porque, ni — the sound shifts and the sentence builder.",
+    kind: "grammar",
+    sortKey: 305,
+  },
+  {
+    id: "infinitive-uses",
+    title: "The Infinitive Everywhere",
+    summary: "Infinitive as noun, chained verbs, and the special expressions: deber, soler, acabar de.",
+    kind: "grammar",
+    sortKey: 306,
+  },
+  {
+    id: "gerund-uses",
+    title: "The Gerund: two actions, one clock",
+    summary: "Simultaneous actions, the y-rules (leyendo, yendo), and when NOT to use it.",
+    kind: "grammar",
+    sortKey: 307,
+  },
+  {
+    id: "participle-uses",
+    title: "The Participle: two jobs, one form",
+    summary: "Frozen with haber, agreeing as an adjective, and the irregular set.",
+    kind: "grammar",
+    sortKey: 308,
+  },
+  {
+    id: "pluscuamperfecto",
+    title: "The Past Before the Past: había trabajado",
+    summary: "Imperfect haber + participle — completed before another past action.",
+    kind: "conjugation",
+    sortKey: 309,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -547,4 +582,10 @@ export const edges: Edge[] = [
   { from: "quantity-adverbs", to: "manner-adverbs" },
   { from: "reflexive-pronouns", to: "prepositional-pronouns" },
   { from: "por-vs-para", to: "verb-prepositions" },
+  // Connectors + non-finite forms + the earlier past
+  { from: "verb-prepositions", to: "connectors" },
+  { from: "regular-present", to: "infinitive-uses" },
+  { from: "infinitive-uses", to: "gerund-uses" },
+  { from: "gerund-uses", to: "participle-uses" },
+  { from: "preterite-vs-imperfect", to: "pluscuamperfecto" },
 ];

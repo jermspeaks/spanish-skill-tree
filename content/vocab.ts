@@ -342,4 +342,21 @@ export const vocab: Vocab[] = [
 
   // verb-prepositions
   { term: "soñar", translation: "to dream", partOfSpeech: "verb", exampleSentence: "Sueño con California.", tags: ["verbs"] },
+
+  // connectors
+  { term: "pero", translation: "but", partOfSpeech: "connector", exampleSentence: "No me gusta la carne, pero me encanta el pescado.", tags: ["connector", "core"] },
+  { term: "porque", translation: "because", partOfSpeech: "connector", exampleSentence: "Estudio porque quiero viajar.", tags: ["connector", "core"] },
+  { term: "ni", translation: "nor / not even", partOfSpeech: "connector", exampleSentence: "No como carne ni pescado.", tags: ["connector", "negation"] },
+
+  // infinitive-uses
+  { term: "deber", translation: "should / to owe", partOfSpeech: "verb", exampleSentence: "Debes llamar a tu madre.", tags: ["verbs", "power"] },
+  { term: "soler", translation: "to usually do", partOfSpeech: "verb", exampleSentence: "Suelo comer en casa.", tags: ["verbs"] },
+  { term: "acabar de", translation: "to have just (done)", partOfSpeech: "phrase", exampleSentence: "El autobús acaba de salir.", tags: ["verbs"] },
+
+  // gerund-uses
+  { term: "escuchar", translation: "to listen / to hear", partOfSpeech: "verb", exampleSentence: "Estudio escuchando música.", tags: ["verbs"] },
+
+  // participle-uses
+  { term: "abierto", translation: "open", partOfSpeech: "adjective", exampleSentence: "La caja está abierta.", tags: ["descriptions"] },
+  { term: "cerrado", translation: "closed", partOfSpeech: "adjective", exampleSentence: "El restaurante está cerrado.", tags: ["descriptions"] },
 ];

@@ -2165,4 +2165,159 @@ When these verb-preposition pairs drag a clause behind them, the preposition sit
     ],
     introducesVocab: ["soñar"],
   },
+
+  "connectors": {
+    body: `# And, But, Because: the connectors
+
+## The four workhorses
+
+| word | job |
+|---|---|
+| **y** (→ **e**) | joins similar ideas: *Trabajo y estudio en la noche.* |
+| **o** (→ **u**) | alternatives |
+| **pero** | contrast: *No me gusta la carne, pero me encanta el pescado.* |
+| **porque** | reason: *Estudio porque quiero viajar.* |
+
+The vowel shifts are pure sound-preservation: **y → e** before i-/hi- words (*Isabel **e** Ignacio*), **o → u** before o-/ho- words (*siete **u** ocho*).
+
+## ni — the negative and
+
+*Ni* joins negative ideas and stacks like the negation words you own: *No como carne **ni** pescado.* — I eat neither.
+
+## They build your sentences out
+
+Two short sentences + one connector = one adult-sounding sentence. That's the whole trick: *Trabajo en un banco. Estudio español.* → *Trabajo en un banco **y** estudio español.*
+
+The B1 subordinate-clause band (porque-clauses with full verbs, aunque, sin embargo) grows directly from this node.`,
+    examples: [
+      { es: "No me gusta la carne, pero me encanta el pescado.", en: "I don't like meat, but I love fish." },
+      { es: "Trabajo y estudio en la noche.", en: "I work and study at night." },
+      { es: "No como carne ni pescado.", en: "I eat neither meat nor fish." },
+    ],
+    introducesVocab: ["pero", "porque", "ni"],
+  },
+
+  "infinitive-uses": {
+    body: `# The Infinitive Everywhere
+
+## The infinitive is a noun
+
+The dictionary form ends in -ar/-er/-ir, and it behaves like a masculine singular noun:
+
+- *Fumar es malo.* — Smoking is bad. (Literally "to-smoke is bad")
+
+## After another verb — same person
+
+Verbs chain straight onto it: *Necesito descansar. Quiero vivir en California.* You've been doing this since the power-verbs node (*quiero comer*, *tengo que trabajar*).
+
+## The special expressions — each one a meaning
+
+| expression | meaning | example |
+|---|---|---|
+| **tener que** + inf | must (circumstances) | *Tengo que trabajar.* (you own this) |
+| **deber** + inf | should, ought | *Debes llamar a tu madre.* |
+| **soler** + inf | to usually do | *Suelo comer en casa.* |
+| **acabar de** + inf | to have just done | *El autobús acaba de salir.* |
+| **ponerse a** + inf | to start doing | *Me pongo a trabajar.* |
+
+*Soler* usually appears in present or imperfect (*solía comer...* = I used to eat — a rival to the imperfect).`,
+    examples: [
+      { es: "Debes llamar a tu madre.", en: "You should call your mother." },
+      { es: "Suelo comer en casa.", en: "I usually eat at home." },
+      { es: "El autobús acaba de salir.", en: "The bus has just left." },
+    ],
+    introducesVocab: ["deber", "soler", "acabar de"],
+  },
+
+  "gerund-uses": {
+    body: `# The Gerund: two actions, one clock
+
+## The forms — you own them already
+
+- -ar → **-ando** (trabajando) · -er/-ir → **-iendo** (comiendo, viviendo)
+- Boot verbs keep the change: **diciendo, durmiendo, pidiendo**
+- The y-rules: leer → **leyendo**, oír → **oyendo**, ir → **yendo**
+
+## Its real job: simultaneous actions
+
+The gerund marks an action happening **at the same time as** the main verb:
+
+- *Mi madre salió de la escuela **hablando** por teléfono.* — she left, talking as she went.
+- *Estudio **escuchando** música.* — studying and listening, same clock.
+
+## Don't overuse it
+
+Unlike English, Spanish does **not** use the gerund as a general noun. *Ver* (to see) — not ~viendo — is "seeing": *Ver es creer.* The progressive (estar + gerund) covers the "right now" job you already know.`,
+    examples: [
+      { es: "Mi madre salió de la escuela hablando por teléfono.", en: "My mother left the school talking on the phone." },
+      { es: "Estoy escribiendo y mi madre está leyendo.", en: "I'm writing and my mother is reading." },
+      { es: "Estudio escuchando música.", en: "I study listening to music." },
+    ],
+    introducesVocab: ["escuchar"],
+  },
+
+  "participle-uses": {
+    body: `# The Participle: two jobs, one form
+
+## Formation
+
+- -ar → **-ado** · -er/-ir → **-ido** (trabajado, comido, vivido)
+
+The irregulars are worth a set: **abierto** (abrir), **escrito** (escribir), **visto** (ver), **vuelto** (volver), **hecho** (hacer), **dicho** (decir), **puesto** (poner), **muerto** (morir), **roto** (romper).
+
+## Job 1: with haber — never changes
+
+*He comido, había cerrado, han vuelto* — the participle is frozen in every compound tense. You've been using this since the perfect node.
+
+## Job 2: as an adjective — it agrees
+
+With ser/estar the participle behaves like an adjective:
+
+- *El restaurante está **cerrado**.* — *La caja está **abierta**.* (agrees: -o/-a)
+- *La comida está **hecha**.* — made/done
+
+## Job 3: with estar — state vs action
+
+*La puerta está cerrada* (state now) vs *Pedro ha cerrado la puerta* (event). Same participle, two cameras — the estar/ser fork you already speak.`,
+    examples: [
+      { es: "El restaurante está cerrado.", en: "The restaurant is closed." },
+      { es: "Mis padres han vuelto.", en: "My parents have returned." },
+      { es: "La caja está abierta.", en: "The box is open." },
+    ],
+    introducesVocab: ["abierto", "cerrado"],
+  },
+
+  "pluscuamperfecto": {
+    body: `# The Past Before the Past: había trabajado
+
+## The formula: imperfect haber + participle
+
+| person | form |
+|---|---|
+| yo | **había** trabajado |
+| tú | habías |
+| él/ella/usted | había |
+| nosotros | habíamos |
+| vosotros | habíais |
+| ellos/ustedes | habían |
+
+Every irregular participle rides along free: *había hecho, había visto, había vuelto*.
+
+## What it's for
+
+One past action **completed before another past action**:
+
+- *Cuando llegué al banco, ya **había cerrado**.* — the bank closed first, I arrived second.
+- *Vi a mi hermano y no lo conocí: se **había** afeitado **la** cabeza.* — the shaving came before my seeing.
+
+## The time-line picture
+
+*ahora ── (2) llegué ── (1) había cerrado* — pluscuamperfecto is the earlier stamp. English "had eaten" maps onto it one-to-one; *ya* and *antes de* are its favorite companions.`,
+    examples: [
+      { es: "Cuando llegué al banco, ya había cerrado.", en: "When I got to the bank, it had already closed." },
+      { es: "Vi a mi hermano y no lo conocí: se había afeitado la cabeza.", en: "I saw my brother and didn't recognize him: he had shaved his head." },
+      { es: "Antes de las ocho, ya había comido.", en: "Before eight, I had already eaten." },
+    ],
+    introducesVocab: [],
+  },
 };
