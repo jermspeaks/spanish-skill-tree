@@ -3590,4 +3590,467 @@ English often prefers a different shape — *claramente que no* = "clearly, no";
     ],
     introducesVocab: [],
   },
+
+  "c1-imperative-values": {
+    body: `# The Imperative at C1: us and interjections
+
+## Nosotros commands — let's...
+
+The first-person plural imperative **is the nosotros subjunctive**:
+
+- ***Pensemos**, no **nos precipitemos**.* — let's think, let's not rush.
+- *Divirtámonos ahora que podemos.* — irregulars ride along (*durmamos*).
+
+In Latin America, *vamos a + infinitive* replaces most of these; in Spain *pensemos* sounds formal-but-normal.
+
+## Mira / Oye / Mire — the attention getters
+
+*Mira, creo que tienes razón.* — look, I think you're right. Also irony with a raised eyebrow: *Mira tú, el gran experto.*
+
+## The interjection set
+
+- *¡**Anda**!* — surprise/protest: *¡Anda, pero si estás aquí!* · softener for favors: *Déjame diez euros, **anda**.*
+- *¡**Venga**!* — encouragement: *¡Venga, vamos!*
+- *¡**Vaya**!* — annoyance/admiration: *¡Vaya! Ahora no encuentro las gafas.*
+- *¡**Fíjate**!* — pay attention to this: *¡Fíjate lo que te digo!*
+- *¡**Toma**!* · *¡**Dale**!* — here you go / go on, do it.
+
+These little imperatives carry half of conversational warmth — pure vocabulary, no grammar decisions.`,
+    examples: [
+      { es: "Pensemos, no nos precipitemos.", en: "Let's think, let's not rush." },
+      { es: "Mira, creo que tienes razón.", en: "Look, I think you're right." },
+      { es: "¡Venga, vamos!", en: "Come on, let's go!" },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-infinitive-compound": {
+    body: `# The Infinitive at C1: as noun, and compounded
+
+## The infinitive is the idea of the verb
+
+*Hablar, ser, nadar* — any person, any time, decided by context:
+
+- *¿Cuál es tu sueño? —**Ser** feliz.* — to be happy.
+- *Es peor **no querer** que **no saber**.* — not wanting is worse than not knowing (negation rides in front).
+
+## The compound infinitive: haber + participle
+
+An action **completed before** the main verb's time:
+
+- ***No haber estudiado** fue un error.* — not having studied was the mistake.
+- *Eso te pasa **por haber querido** engañarme.* — that's what you get for having tried to trick me.
+- *No se debe cantar victoria **hasta no haber ganado**.*
+
+English splits these into "not having studied / for having tried" — Spanish keeps one invariable form. The compound infinitive is C1 machinery precisely because it packs a whole past clause into two words.`,
+    examples: [
+      { es: "Es peor no querer que no saber.", en: "Not wanting is worse than not knowing." },
+      { es: "No haber estudiado fue un error.", en: "Not having studied was a mistake." },
+      { es: "Ser feliz es mi sueño.", en: "Being happy is my dream." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-infinitive-constructions": {
+    body: `# Infinitive Constructions: the C1 set
+
+## The gustar family, formal register
+
+*Nos **complace** invitarlos.* — we are pleased to invite you. *Me **encanta** viajar en barco. Me **interesa** saber más.* — same person, infinitive; different person, que + subjunctive, always.
+
+## Merecer — earn it
+
+*Merecieron **ganar**.* — they deserved to win (same subject). *Mereces **que te den** un premio.* — different subject, subjunctive.
+
+## Creo + infinitive — the neutral middle
+
+Reporting verbs (creer, decir, imaginar, recordar...) accept three shapes:
+
+- *Creo **tener** razón.* — I believe myself to be right.
+- *Creo **que tengo** razón.* — asserted → indicative.
+- *No creo **que tenga** razón.* — denied → subjunctive.
+
+The infinitive form sounds slightly more formal/cool; the mood rule underneath never changes.
+
+## Tener que — the same obligation, past included
+
+*Tuve que ir.* · *Tenía que quedarme hasta las diez.* — the obligation node's expressions, conjugated through time.`,
+    examples: [
+      { es: "Nos complace invitarlos.", en: "We are pleased to invite you." },
+      { es: "Merecieron ganar.", en: "They deserved to win." },
+      { es: "Creo tener razón.", en: "I think I'm right." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-infinitive-prepositions": {
+    body: `# Infinitive + Preposition: the glue at C1
+
+## Prepositions take the bare infinitive
+
+- *Lo hice **sin querer**.* — I did it without meaning to.
+- *Eso te pasa **por no querer** ayudarme.* — that's what you get for not wanting to help.
+- *Conocí a Eva **antes de casarse** ella.* — before SHE married (the infinitive takes its own subject).
+
+## Verb + preposition + infinitive
+
+The glue pairs from the verb-prepositions node, now at full strength:
+
+- *Se niega **a obedecer**.* — refuses to obey. · *Begoña se ha ofrecido **a ayudar**.*
+- *Me canso **de explicártelo**.* · *Acostúmbrate **a estudiar** solo.*
+
+## Special meanings — the verb changes when the infinitive arrives
+
+- ***romper a** + inf* = burst out: *Rompió a llorar.* — she burst out crying.
+- ***llegar a** + inf* = manage to (surprisingly): *Llegué a tomarle cariño.* — I even grew fond of him.
+- ***ponerse a / echar a** + inf* = start: *Se puso a trabajar.* — you own these from the infinitive-uses node.`,
+    examples: [
+      { es: "Lo he hecho sin querer.", en: "I did it without meaning to." },
+      { es: "Se niega a obedecer.", en: "He refuses to obey." },
+      { es: "Se puso a trabajar.", en: "He got down to work." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-participle-values": {
+    body: `# The Participle at C1: agreement everywhere
+
+## As adjective — agrees, as always
+
+*¿Sorprendida?* — were you surprised (a woman says sorprendida)? · *¡**Siempre cansado**!* · *Mira los platos: todos **rotos**.*
+
+## With ser — the true passive
+
+*La muralla árabe **fue destruida**.* — was destroyed (agrees with the subject). The agent may or may not appear; the participle copies the noun either way.
+
+## With tener — agreeing with the OBJECT
+
+A C1 speciality: *Tengo **ahorrados** mil euros.* — I have a thousand euros saved. The participle agrees with what's possessed, and *tener* keeps the result on the shelf:
+
+- *Tengo las manos **manchadas**.* — my hands are (all) stained.
+- *Lleva las Barbas **peinadas**.* — his beard is combed (and it shows).
+
+## With estar — the state you own
+
+*Está cerrado / agotada / roto* — same forms, state reading. Three auxiliaries, three behaviors: **haber** frozen, **ser** agreeing-passive, **tener/estar** agreeing-state.`,
+    examples: [
+      { es: "La casa fue destruida.", en: "The house was destroyed." },
+      { es: "Llega agotada.", en: "She arrives exhausted." },
+      { es: "¡Siempre cansado!", en: "Always tired!" },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-gerund-values": {
+    body: `# The Gerund at C1: answers, compounds, circumstances
+
+## The one-word answer
+
+*¿Qué haces? —**Estudiando** un poco.* — What are you doing? Studying. The gerund answers without a verb form in sight.
+
+## With estar through time
+
+- Present: *Están despidiendo a mucha gente.* — happening now / temporary.
+- Imperfect — the surrounding circumstance of a past event: *Cuando Tomás enfermó, **estábamos trabajando** en Madrid.*
+- Perfect: *He **estado limpiando**.* — I've been cleaning (and I'm visibly done/tired).
+- *Iba **conduciendo**.* — he was driving along (scene, not event).
+
+## The compound gerund: habiendo + participle
+
+An earlier action packed into an adverbial: ***Habiendo estudiado** mucho, aprobó.* — having studied a lot, he passed. Formal register; you'll meet it in writing more than speech.
+
+## The use you already distrust
+
+*Quieren hacerse ricos **comprando y vendiendo** casas.* — by buying and selling. The gerund as MEANS — the one noun-like use it never gets (~viendo es creer stays wrong).`,
+    examples: [
+      { es: "¿Qué haces? —Estudiando.", en: "What are you doing? —Studying." },
+      { es: "He estado limpiando.", en: "I've been cleaning." },
+      { es: "Iba conduciendo.", en: "He was driving along." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-relatives-advanced": {
+    body: `# Relatives at C1: defining, commenting, lo que
+
+## Restrictive — the clause defines
+
+*Un prestidigitador es una persona **que hace trucos** con las manos.* — the clause IS the definition; remove it and the noun stops pointing at anything. No commas, ever.
+
+*Compro la fruta **que está buena**.* — I buy the fruit that's good (not the other fruit).
+
+## Explicative — the clause comments
+
+Commas mark it: *Mi madre, **que vive** en California, habla español.* You already own the contrast — at C1, notice how often explicatives carry judgments: *Julián, **que es más joven** que yo, quiere jubilarse.*
+
+## lo que — the neuter relative
+
+No noun behind it — the whole preceding idea becomes the antecedent:
+
+- *Hago **lo que quiero**.* — I do what I want.
+- *No entiendo **lo que dices**.*
+- *Lo que me molesta es el ruido.* — what bothers me is the noise.
+
+*lo que* vs *que*: *Digo **lo que** pienso* (the things that) vs *Digo **que** sí* (that-clause). The neuter article turns a clause into a thing.`,
+    examples: [
+      { es: "Un prestidigitador es una persona que hace trucos.", en: "A magician is a person who does tricks." },
+      { es: "Hago lo que quiero.", en: "I do what I want." },
+      { es: "Compro la fruta que está buena.", en: "I buy the fruit that looks good." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-time-clauses": {
+    body: `# Time Clauses at C1: antes de que, en cuanto
+
+## antes de / después de — with infinitive or clause
+
+Same subject → infinitive: *Voy al gimnasio **antes de desayunar**.* Different subject → **que + subjunctive** if not yet real: *Te lo digo **antes de que me lo preguntes**.*
+
+## en cuanto — as soon as
+
+Future/unrealized → subjunctive: ***En cuanto llegue**, comemos.* Habitual/past → indicative or imperfect: ***En cuanto oye** el timbre, abre.*
+
+## The full family
+
+| connector | mood when unrealized |
+|---|---|
+| cuando, en cuanto | subjunctive |
+| antes de que | subjunctive (always ahead of reality) |
+| después de que | subjunctive (future) / indicative (past) |
+| hasta que | subjunctive (future) / indicative (past) |
+
+The unrealized-future rule from the time-clauses node, now covering the whole family.`,
+    examples: [
+      { es: "Voy al gimnasio antes de desayunar.", en: "I go to the gym before breakfast." },
+      { es: "Te lo digo antes de que me lo preguntes.", en: "I'm telling you before you ask." },
+      { es: "En cuanto llegue, comemos.", en: "As soon as I arrive, we'll eat." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-place-manner-clauses": {
+    body: `# Place and Manner Clauses: donde, como
+
+## donde as a clause head
+
+Not just the relative — *donde* introduces full place clauses, with prepositions gluing on:
+
+- *Aparca **donde no haya** una señal.* — park wherever there's no sign (indeterminate → subjunctive, the same rule as *alguien que hable*).
+- ***De donde** hemos dejado el coche.* — from where we left it. *Por donde, hasta donde, adonde* — departure, route, destination.
+
+## como — "the way that"
+
+* cocina **como cocinaba** su madre.* — she cooks the way her mother used to (manner → indicative when it's a real comparison).
+
+## The como fork, assembled
+
+- cause: *Como está cansado, no sale.* (since)
+- manner: *Lo hace **como** quiere.* (the way)
+- same word, different job — the clause's verb and position disambiguate.`,
+    examples: [
+      { es: "Puedes sentarte donde quieras.", en: "You can sit wherever you like." },
+      { es: "De donde hemos dejado el coche.", en: "From where we left the car." },
+      { es: "Cocina como cocinaba su madre.", en: "She cooks the way her mother used to." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-cause-clauses": {
+    body: `# Cause Clauses at C1: porque and its formal cousins
+
+## The indicative set
+
+Causes are stated as facts — **always indicative**:
+
+- *Te perdono **porque** me caes simpático.*
+- ***Ya que** / **puesto que** trabajas aquí, ayúdanos.* — formal "given that".
+- ***Gracias a que** trabajan todos, no tienen problemas.* — thanks to the fact that.
+
+## Es que... — the spoken excuse
+
+*—¿Por qué no vienes? —**Es que** no me gusta.* — "it's just that I don't like it." The most conversational cause of all: *es que* + the real reason, defensive flavor included.
+
+## The por/para compass holds
+
+*por* = the reason behind (*lo hice **por** amor*); *porque* = the clause spelling of that same reason. Purpose stays **para/para que** — the fork node's rule survives every level.`,
+    examples: [
+      { es: "No salimos porque hace frío.", en: "We're not going out because it's cold." },
+      { es: "Es que no me gusta.", en: "It's just that I don't like it." },
+      { es: "No tienen problemas gracias a que trabajan.", en: "They have no problems thanks to their working." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-consequence-clauses": {
+    body: `# Consequence Clauses at C1: de ahí que, tanto... que
+
+## The standalone result connectors
+
+- ***Así que** cállate, por favor.* — so shut it (you own this).
+- ***Por eso** estoy cansado.*
+- ***De ahí que** regresara.* — hence he returned — formal, and it pulls the **subjunctive** (*de ahí que* + the earlier-past flavor).
+
+## tanto/tan... que — the measured consequence
+
+Quantity so extreme the result follows automatically:
+
+- *Había **tanta** gente **que** no pudimos entrar.*
+- *Es **tan** alto **que** toca el techo.*
+
+## The register ladder
+
+*así que* (spoken) → *por eso* (neutral) → *de ahí que + subj* (written, analytic). Same logic, three altitudes — choose by how dressed-up the sentence is.`,
+    examples: [
+      { es: "No tengo coche, así que voy en autobús.", en: "I don't have a car, so I go by bus." },
+      { es: "Perdió el trabajo; de ahí que regresara.", en: "He lost his job, hence he returned." },
+      { es: "Había tanta gente que no pudimos entrar.", en: "There were so many people that we couldn't get in." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-purpose-clauses": {
+    body: `# Purpose Clauses at C1: the full toolkit
+
+## para + infinitive — with motion verbs too
+
+*Vengo **a comprarme** un libro.* — purpose with *a* after verbs of movement (ir, venir, volver a...). Otherwise **para + infinitive** covers same-subject purpose: *Estudio **para trabajar** en California.*
+
+## para que + subjunctive — different subjects
+
+*Trabajo **para que estudien** mis hijos.* — I work so that my kids study (they study, I don't).
+
+## The formal set — all infinitive, all same-subject
+
+**con el fin de, con la intención de, con (la) idea de, con el propósito de, a fin de** + infinitive:
+
+- *Hay que reducir gastos **con el fin de** salvar la empresa.*
+- *Estudio **con la intención de** viajar.*
+
+Same meaning as plain *para*, more dress. In speech, *para* wins nine times out of ten.`,
+    examples: [
+      { es: "Vengo a comprarme un libro.", en: "I've come to buy a book." },
+      { es: "Estudio con la intención de viajar.", en: "I study with the intention of traveling." },
+      { es: "Trabajo para que estudien mis hijos.", en: "I work so that my children study." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-conditionals": {
+    body: `# All Five Conditionals: the complete map
+
+## 1. Real, present/future
+
+*Si + present → future/present/imperative:* *Si **nieva**, **habrá** mucha agua.*
+
+## 2. Unreal, present
+
+*Si + imperfect subjunctive → conditional simple:* *Si **tuviera** dinero, **te invitaría**.*
+
+## 3. Unreal, past
+
+*Si + pluperfect subjunctive → compound conditional:* *Si **hubieras estudiado**, **habrías aprobado**.*
+
+## 4. Mixed — the C2 flex
+
+Different time zones in one sentence:
+
+- *Si **hubieras trabajado** antes, ahora **no tendrías** problemas.* — past condition, present consequence.
+- *Si **fuera** alto, **habría** jugado en la NBA.* — present condition, past consequence.
+
+## 5. siempre que / a menos que
+
+*Te lo presto, **siempre que** lo devuelvas.* — provided that (subjunctive). ***A menos que** llueva, vamos.* — unless (subjunctive).
+
+One sentence to memorize the whole system: *Si **tuviera** dinero, **habría** viajado* — and its cousin *Si **hubiera** tenido dinero, **habría** viajado*. The condition decides the tense; the consequence follows.`,
+    examples: [
+      { es: "Si nieva, habrá mucha agua.", en: "If it snows, there'll be a lot of water." },
+      { es: "Si tuviera dinero, te invitaría.", en: "If I had money, I'd invite you." },
+      { es: "Si hubieras trabajado antes, ahora no tendrías problemas.", en: "If you had worked earlier, you wouldn't have problems now." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-concession-clauses": {
+    body: `# Concession at C1: aunque, a pesar de, digas lo que digas
+
+## aunque — the two-mood rule you own
+
+Fact → indicative: *Aunque **trabajan** mucho, ganan poco.* Hypothetical → subjunctive: *Aunque **llueva**, iremos.*
+
+## a pesar de — the noun/infinitive shape
+
+*A pesar del calor, salimos.* — despite the cold. *A pesar de **no estar** de acuerdo, firmaron.* — the obstacle as a noun or infinitive, no mood to choose.
+
+## por + adjective + que + subjunctive — however...
+
+***Por** fuerte **que parezca**, no es imposible.* — however strong it may seem. The adjective between *por* and *que* makes the concession measurable.
+
+## digas lo que digas — the double subjunctive
+
+The C2 flourish: repeat the verb, concede everything: ***Digas lo que digas**, no cambio.* — say what you will. *Vengas o no vengas, empezamos.* — whether you come or not. Formulaic, punchy, everywhere in argument.`,
+    examples: [
+      { es: "Aunque no están de acuerdo, son buenos amigos.", en: "Although they don't agree, they're good friends." },
+      { es: "A pesar del frío, salimos.", en: "Despite the cold, we went out." },
+      { es: "Digas lo que digas, no cambio.", en: "Say what you will, I'm not changing." },
+    ],
+    introducesVocab: ["aunque"],
+  },
+
+  "c1-comparative-clauses": {
+    body: `# Comparatives at C1: within one person, and against expectations
+
+## más guapo que inteligente — two qualities, one person
+
+*Es **más guapo que inteligente**.* — handsome rather than smart (he's both; the comparison ranks them). No *más... más* — the first adjective takes the comparative, the second stays bare.
+
+## menos de lo que creía — compared to a clause
+
+When the second term is a whole idea, use **de lo que** + verb:
+
+- *Gano **menos de lo que creía**.* — I earn less than I thought.
+- *Hay **menos gente de lo que** pensaba.*
+- *Es **más difícil de lo que** parece.*
+
+## tan... como with clauses
+
+*Es **tan** testaruda **como** su madre.* — and with articles when the comparison picks out a type: *No es **el/la** que era.* — she's not the woman she used to be.
+
+The adjective-comparison node's compass — más/menos + que, tan + como — now points at whole clauses.`,
+    examples: [
+      { es: "Es más guapo que inteligente.", en: "He's more handsome than smart." },
+      { es: "Gano menos de lo que creía.", en: "I earn less than I thought." },
+      { es: "Hay menos gente de lo que pensaba.", en: "There are fewer people than I thought." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-reported-speech": {
+    body: `# Reported Speech at C1: the full system
+
+## Statements: dice que / dijo que + backshift
+
+Same-time reporting keeps the tense: *Dice que **llegará** tarde.* Past reporting pushes it back one: *Dijo que **llegaría** tarde.* — future becomes conditional, present becomes imperfect, preterite becomes imperfect subjunctive. The ladder you own from the reported-speech node, now exercised everywhere.
+
+## Questions: interrogatives keep their word order
+
+*—¿Dónde vives?* → *Me preguntó **dónde vivía**.* — no que, no inversion; the question word stays and the verb backshifts.
+
+- *Me han preguntado **en qué países he trabajado**.* — perfect stays perfect under present reporting.
+
+## Orders and requests: subjunctive through decir/pedir
+
+- *Ha dicho **que recoja**.* — he said to pick it up (present reporting → present subjunctive).
+- *Os dije **que recogierais**.* — past reporting → imperfect subjunctive.
+
+## The C1 skill: backshift on reflex
+
+Direct → indirect is now mechanical: tense down one, person pronouns adjusted, mood by the reporting verb. Reading novels in Spanish is mostly this reflex at speed.`,
+    examples: [
+      { es: "Dice que llegará tarde.", en: "He says he'll be late." },
+      { es: "Dijo que llegaría tarde.", en: "He said he would be late." },
+      { es: "Me preguntó dónde vivía.", en: "She asked me where I lived." },
+    ],
+    introducesVocab: [],
+  },
 };

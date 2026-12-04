@@ -761,4 +761,84 @@ export const sentences: Sentence[] = [
   { text: "Me lo dijo claramente.", translation: "He told me clearly.", requiresVocab: ["lo", "decir"], requiresConcepts: ["c1-mente-adverbs", "combined-object-pronouns"] },
   { text: "Están locamente enamorados.", translation: "They're madly in love.", requiresVocab: [], requiresConcepts: ["c1-mente-adverbs"] },
   { text: "Habla lenta y claramente.", translation: "He speaks slowly and clearly.", requiresVocab: ["hablar"], requiresConcepts: ["c1-mente-adverbs"] },
+
+  // c1-imperative-values
+  { text: "Pensemos, no nos precipitemos.", translation: "Let's think, let's not rush.", requiresVocab: [], requiresConcepts: ["c1-imperative-values"] },
+  { text: "Mira, creo que tienes razón.", translation: "Look, I think you're right.", requiresVocab: ["creer", "tener", "la verdad"], requiresConcepts: ["c1-imperative-values", "c1-opinion-moods"] },
+  { text: "¡Venga, vamos!", translation: "Come on, let's go!", requiresVocab: ["ir"], requiresConcepts: ["c1-imperative-values"] },
+
+  // c1-infinitive-compound
+  { text: "Es peor no querer que no saber.", translation: "Not wanting is worse than not knowing.", requiresVocab: ["querer", "saber", "no"], requiresConcepts: ["c1-infinitive-compound"] },
+  { text: "No haber estudiado fue un error.", translation: "Not having studied was a mistake.", requiresVocab: ["estudiar"], requiresConcepts: ["c1-infinitive-compound"] },
+  { text: "Ser feliz es mi sueño.", translation: "Being happy is my dream.", requiresVocab: ["mi", "feliz"], requiresConcepts: ["c1-infinitive-compound", "possessives"] },
+
+  // c1-infinitive-constructions
+  { text: "Nos complace invitarlos.", translation: "We are pleased to invite you.", requiresVocab: ["nos"], requiresConcepts: ["c1-infinitive-constructions"] },
+  { text: "Merecieron ganar.", translation: "They deserved to win.", requiresVocab: [], requiresConcepts: ["c1-infinitive-constructions"] },
+  { text: "Creo tener razón.", translation: "I think I'm right.", requiresVocab: ["creer", "la verdad"], requiresConcepts: ["c1-infinitive-constructions"] },
+
+  // c1-infinitive-prepositions
+  { text: "Lo he hecho sin querer.", translation: "I did it without meaning to.", requiresVocab: ["lo", "hacer", "querer", "no"], requiresConcepts: ["c1-infinitive-prepositions"] },
+  { text: "Se niega a obedecer.", translation: "He refuses to obey.", requiresVocab: [], requiresConcepts: ["c1-infinitive-prepositions"] },
+  { text: "Se puso a trabajar.", translation: "He got down to work.", requiresVocab: ["poner", "trabajar"], requiresConcepts: ["c1-infinitive-prepositions"] },
+
+  // c1-participle-values
+  { text: "La casa fue destruida.", translation: "The house was destroyed.", requiresVocab: ["la casa"], requiresConcepts: ["c1-participle-values"] },
+  { text: "Llega agotada.", translation: "She arrives exhausted.", requiresVocab: [], requiresConcepts: ["c1-participle-values"] },
+  { text: "¡Siempre cansado!", translation: "Always tired!", requiresVocab: ["siempre", "cansado"], requiresConcepts: ["c1-participle-values"] },
+
+  // c1-gerund-values
+  { text: "¿Qué haces? —Estudiando.", translation: "What are you doing? —Studying.", requiresVocab: ["qué", "estudiar"], requiresConcepts: ["c1-gerund-values", "interrogatives"] },
+  { text: "He estado limpiando.", translation: "I've been cleaning.", requiresVocab: ["haber", "estar"], requiresConcepts: ["c1-gerund-values", "present-perfect"] },
+  { text: "Iba conduciendo.", translation: "He was driving along.", requiresVocab: [], requiresConcepts: ["c1-gerund-values"] },
+
+  // c1-relatives-advanced
+  { text: "Un prestidigitador es una persona que hace trucos.", translation: "A magician is a person who does tricks.", requiresVocab: [], requiresConcepts: ["c1-relatives-advanced"] },
+  { text: "Hago lo que quiero.", translation: "I do what I want.", requiresVocab: ["hacer", "querer"], requiresConcepts: ["c1-relatives-advanced"] },
+  { text: "Compro la fruta que está buena.", translation: "I buy the fruit that looks good.", requiresVocab: ["la fruta", "estar", "bueno"], requiresConcepts: ["c1-relatives-advanced"] },
+
+  // c1-time-clauses
+  { text: "Voy al gimnasio antes de desayunar.", translation: "I go to the gym before breakfast.", requiresVocab: ["ir"], requiresConcepts: ["c1-time-clauses"] },
+  { text: "Te lo digo antes de que me lo preguntes.", translation: "I'm telling you before you ask.", requiresVocab: ["decir", "lo"], requiresConcepts: ["c1-time-clauses", "combined-object-pronouns"] },
+  { text: "En cuanto llegue, comemos.", translation: "As soon as I arrive, we'll eat.", requiresVocab: ["llegar", "comer"], requiresConcepts: ["c1-time-clauses"] },
+
+  // c1-place-manner-clauses
+  { text: "Puedes sentarte donde quieras.", translation: "You can sit wherever you like.", requiresVocab: ["dónde", "querer"], requiresConcepts: ["c1-place-manner-clauses"] },
+  { text: "De donde hemos dejado el coche.", translation: "From where we left the car.", requiresVocab: ["el coche"], requiresConcepts: ["c1-place-manner-clauses", "present-perfect"] },
+  { text: "Cocina como cocinaba su madre.", translation: "She cooks the way her mother used to.", requiresVocab: ["como"], requiresConcepts: ["c1-place-manner-clauses"] },
+
+  // c1-cause-clauses
+  { text: "No salimos porque hace frío.", translation: "We're not going out because it's cold.", requiresVocab: ["salir", "porque", "frío", "no"], requiresConcepts: ["c1-cause-clauses"] },
+  { text: "Es que no me gusta.", translation: "It's just that I don't like it.", requiresVocab: ["gustar", "no"], requiresConcepts: ["c1-cause-clauses", "gustar-verbs"] },
+  { text: "No tienen problemas gracias a que trabajan.", translation: "They have no problems thanks to their working.", requiresVocab: ["trabajar", "no"], requiresConcepts: ["c1-cause-clauses"] },
+
+  // c1-consequence-clauses
+  { text: "No tengo coche, así que voy en autobús.", translation: "I don't have a car, so I go by bus.", requiresVocab: ["tener", "no", "ir", "el autobús", "así que"], requiresConcepts: ["c1-consequence-clauses"] },
+  { text: "Perdió el trabajo; de ahí que regresara.", translation: "He lost his job, hence he returned.", requiresVocab: ["perder", "el trabajo"], requiresConcepts: ["c1-consequence-clauses"] },
+  { text: "Había tanta gente que no pudimos entrar.", translation: "There were so many people that we couldn't get in.", requiresVocab: ["hay", "tanto", "la gente"], requiresConcepts: ["c1-consequence-clauses", "quantity-words"] },
+
+  // c1-purpose-clauses
+  { text: "Vengo a comprarme un libro.", translation: "I've come to buy a book.", requiresVocab: ["venir", "el libro"], requiresConcepts: ["c1-purpose-clauses", "combined-object-pronouns"] },
+  { text: "Estudio con la intención de viajar.", translation: "I study with the intention of traveling.", requiresVocab: ["estudiar"], requiresConcepts: ["c1-purpose-clauses"] },
+  { text: "Trabajo para que estudien mis hijos.", translation: "I work so that my children study.", requiresVocab: ["trabajar", "para"], requiresConcepts: ["c1-purpose-clauses", "por-vs-para"] },
+
+  // c1-conditionals
+  { text: "Si nieva, habrá mucha agua.", translation: "If it snows, there'll be a lot of water.", requiresVocab: ["si"], requiresConcepts: ["c1-conditionals"] },
+  { text: "Si tuviera dinero, te invitaría.", translation: "If I had money, I'd invite you.", requiresVocab: ["tener", "si"], requiresConcepts: ["c1-conditionals", "conditionals-unreal"] },
+  { text: "Si hubieras trabajado antes, ahora no tendrías problemas.", translation: "If you had worked earlier, you wouldn't have problems now.", requiresVocab: ["trabajar", "si", "ahora"], requiresConcepts: ["c1-conditionals", "conditionals-unreal"] },
+
+  // c1-concession-clauses
+  { text: "Aunque no están de acuerdo, son buenos amigos.", translation: "Although they don't agree, they're good friends.", requiresVocab: ["aunque", "no"], requiresConcepts: ["c1-concession-clauses"] },
+  { text: "A pesar del frío, salimos.", translation: "Despite the cold, we went out.", requiresVocab: ["frío", "salir"], requiresConcepts: ["c1-concession-clauses"] },
+  { text: "Digas lo que digas, no cambio.", translation: "Say what you will, I'm not changing.", requiresVocab: ["decir", "lo", "no"], requiresConcepts: ["c1-concession-clauses"] },
+
+  // c1-comparative-clauses
+  { text: "Es más guapo que inteligente.", translation: "He's more handsome than smart.", requiresVocab: ["más", "que"], requiresConcepts: ["c1-comparative-clauses"] },
+  { text: "Gano menos de lo que creía.", translation: "I earn less than I thought.", requiresVocab: ["trabajar", "menos"], requiresConcepts: ["c1-comparative-clauses"] },
+  { text: "Hay menos gente de lo que pensaba.", translation: "There are fewer people than I thought.", requiresVocab: ["hay", "la gente"], requiresConcepts: ["c1-comparative-clauses", "quantity-words"] },
+
+  // c1-reported-speech
+  { text: "Dice que llegará tarde.", translation: "He says he'll be late.", requiresVocab: ["decir"], requiresConcepts: ["c1-reported-speech"] },
+  { text: "Dijo que llegaría tarde.", translation: "He said he would be late.", requiresVocab: ["decir"], requiresConcepts: ["c1-reported-speech"] },
+  { text: "Me preguntó dónde vivía.", translation: "She asked me where I lived.", requiresVocab: ["dónde"], requiresConcepts: ["c1-reported-speech"] },
 ];
