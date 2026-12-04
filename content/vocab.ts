@@ -1,9 +1,10 @@
 import type { Vocab } from "../src/shared/content";
+import { madrigalVocab } from "./vocab-madrigal-generated";
 
 /**
- * Seed vocabulary for the dictionary. Nouns carry their article in the
- * term (see the articles lesson). Each item's example sentence should stay
- * within simpler vocabulary where possible.
+ * Hand-authored seed vocabulary for the dictionary. Nouns carry their
+ * article in the term (see the articles lesson). Each item's example
+ * sentence should stay within simpler vocabulary where possible.
  */
 export const vocab: Vocab[] = [
   // greetings & basics
@@ -609,4 +610,7 @@ export const vocab: Vocab[] = [
 
   // c1-concession-clauses
   { term: "aunque", translation: "although / even if", partOfSpeech: "connector", exampleSentence: "Aunque llueva, iremos.", tags: ["connector", "core"] },
+
+  // Madrigal generated supplement (script-curated cognates + everyday words).
+  ...madrigalVocab,
 ];

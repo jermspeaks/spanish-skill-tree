@@ -125,6 +125,16 @@ export function validateBundle(bundle: ContentBundle): string[] {
     seenTexts.add(sentence.text);
   }
 
+  // Same for vocab terms: the sync upserts on term, so a duplicate would
+  // silently overwrite the earlier entry's translation and example.
+  const seenTerms = new Set<string>();
+  for (const v of bundle.vocab) {
+    if (seenTerms.has(v.term)) {
+      errors.push(`duplicate vocab term "${v.term}"`);
+    }
+    seenTerms.add(v.term);
+  }
+
   // Cycle check on the prerequisite graph (edges are prerequisite -> dependent).
   const adj = new Map<string, string[]>();
   for (const edge of bundle.edges) {
