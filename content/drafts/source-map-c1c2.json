@@ -3,7 +3,7 @@
   "status": "draft",
   "counts": {
     "concepts": 47,
-    "edges": 46,
+    "edges": 54,
     "unitsMapped": 106
   },
   "bands": [
@@ -29,7 +29,7 @@
       "level": "C1",
       "band": "Nouns & articles (C1)",
       "requires": [
-        "possessives"
+        "noun-gender-basics"
       ]
     },
     {
@@ -40,7 +40,7 @@
       "level": "C1",
       "band": "Nouns & articles (C1)",
       "requires": [
-        "c1-nouns-atypical"
+        "article-absence-contrast"
       ]
     },
     {
@@ -52,7 +52,8 @@
       "level": "C1",
       "band": "Nouns & articles (C1)",
       "requires": [
-        "c1-article-uses"
+        "c1-article-uses",
+        "indefinite-article"
       ]
     },
     {
@@ -63,7 +64,8 @@
       "level": "C1",
       "band": "Nouns & articles (C1)",
       "requires": [
-        "c1-article-value"
+        "c1-article-value",
+        "noun-pronominalization"
       ]
     },
     {
@@ -74,7 +76,9 @@
       ],
       "level": "C1",
       "band": "Determiners & adjectives (C1)",
-      "requires": []
+      "requires": [
+        "demonstratives"
+      ]
     },
     {
       "id": "c1-adjective-values",
@@ -85,7 +89,7 @@
       "level": "C1",
       "band": "Determiners & adjectives (C1)",
       "requires": [
-        "c1-demonstratives-values"
+        "adjectives-agreement"
       ]
     },
     {
@@ -97,7 +101,7 @@
       "level": "C1",
       "band": "Determiners & adjectives (C1)",
       "requires": [
-        "c1-adjective-values"
+        "quantity-adverbs"
       ]
     },
     {
@@ -108,7 +112,7 @@
       "level": "C1",
       "band": "Determiners & adjectives (C1)",
       "requires": [
-        "c1-modifiers"
+        "possessives"
       ]
     },
     {
@@ -119,7 +123,7 @@
       "level": "C1",
       "band": "Determiners & adjectives (C1)",
       "requires": [
-        "c1-possessives-lo-mio"
+        "indefinite-determiners"
       ]
     },
     {
@@ -142,7 +146,7 @@
       "level": "C1",
       "band": "Pronouns (C1)",
       "requires": [
-        "c1-pronoun-values"
+        "combined-object-pronouns"
       ]
     },
     {
@@ -154,7 +158,7 @@
       "level": "C1",
       "band": "Pronouns (C1)",
       "requires": [
-        "c1-object-pronouns-values"
+        "reflexive-pronouns"
       ]
     },
     {
@@ -166,7 +170,7 @@
       "level": "C1",
       "band": "Pronouns (C1)",
       "requires": [
-        "c1-reflexive-values"
+        "impersonal-sentences"
       ]
     },
     {
@@ -191,7 +195,7 @@
       "level": "C1",
       "band": "Relative & interrogative (C1)",
       "requires": [
-        "c1-relative-clauses"
+        "interrogatives"
       ]
     },
     {
@@ -204,7 +208,7 @@
       "level": "C1",
       "band": "Relative & interrogative (C1)",
       "requires": [
-        "c1-interrogatives-values"
+        "exclamations"
       ]
     },
     {
@@ -227,7 +231,7 @@
       "level": "C1",
       "band": "Verb tenses (C1)",
       "requires": [
-        "estar-progressive"
+        "estar-vs-ser"
       ]
     },
     {
@@ -241,7 +245,7 @@
       "level": "C1",
       "band": "Verb tenses (C1)",
       "requires": [
-        "c1-ser-estar-values"
+        "present-uses"
       ]
     },
     {
@@ -252,7 +256,7 @@
       "level": "C1",
       "band": "Verb tenses (C1)",
       "requires": [
-        "c1-present-values"
+        "estar-progressive"
       ]
     },
     {
@@ -266,7 +270,8 @@
       "level": "C1",
       "band": "Verb tenses (C1)",
       "requires": [
-        "c1-progressives"
+        "preterite-vs-imperfect",
+        "present-perfect"
       ]
     },
     {
@@ -277,7 +282,7 @@
       "level": "C1",
       "band": "Verb tenses (C1)",
       "requires": [
-        "c1-past-system"
+        "pluscuamperfecto"
       ]
     },
     {
@@ -289,7 +294,8 @@
       "level": "C1",
       "band": "Verb tenses (C1)",
       "requires": [
-        "c1-pluscuamperfecto-values"
+        "present-uses",
+        "preterite-vs-imperfect"
       ]
     },
     {
@@ -303,7 +309,8 @@
       "level": "C1",
       "band": "Verb tenses (C1)",
       "requires": [
-        "c1-duration-expressions"
+        "future-forms-contrast",
+        "present-perfect"
       ]
     },
     {
@@ -316,7 +323,8 @@
       "level": "C1",
       "band": "Verb tenses (C1)",
       "requires": [
-        "c1-future-values"
+        "conditional-simple",
+        "present-perfect"
       ]
     },
     {
@@ -342,7 +350,7 @@
       "level": "C1",
       "band": "Subjunctive (C1)",
       "requires": [
-        "indicative-vs-subjunctive"
+        "subjunctive-wishes"
       ]
     },
     {
@@ -355,7 +363,7 @@
       "level": "C1",
       "band": "Subjunctive (C1)",
       "requires": [
-        "c1-wish-formulas"
+        "subjunctive-regular"
       ]
     },
     {
@@ -368,7 +376,7 @@
       "level": "C1",
       "band": "Subjunctive (C1)",
       "requires": [
-        "c1-subjunctive-values"
+        "indicative-vs-subjunctive"
       ]
     },
     {
@@ -380,7 +388,7 @@
       "level": "C1",
       "band": "Subjunctive (C1)",
       "requires": [
-        "c1-opinion-moods"
+        "imperfect-subjunctive"
       ]
     },
     {
@@ -394,7 +402,8 @@
       "level": "C2",
       "band": "Subjunctive (C1)",
       "requires": [
-        "c1-imperfect-subjunctive-values"
+        "present-perfect",
+        "imperfect-subjunctive"
       ]
     },
     {
@@ -405,7 +414,7 @@
       "level": "C1",
       "band": "Subjunctive (C1)",
       "requires": [
-        "c1-compound-subjunctive"
+        "time-clauses"
       ]
     },
     {
@@ -430,7 +439,7 @@
       "level": "C1",
       "band": "Non-finite forms (C1)",
       "requires": [
-        "c1-infinitive-compound"
+        "infinitive-uses"
       ]
     },
     {
@@ -443,7 +452,7 @@
       "level": "C1",
       "band": "Non-finite forms (C1)",
       "requires": [
-        "c1-infinitive-constructions"
+        "verb-prepositions"
       ]
     },
     {
@@ -455,7 +464,7 @@
       "level": "C1",
       "band": "Non-finite forms (C1)",
       "requires": [
-        "c1-infinitive-prepositions"
+        "participle-uses"
       ]
     },
     {
@@ -467,7 +476,7 @@
       "level": "C1",
       "band": "Non-finite forms (C1)",
       "requires": [
-        "c1-participle-values"
+        "gerund-uses"
       ]
     },
     {
@@ -479,7 +488,7 @@
       "level": "C1",
       "band": "Subordinate clauses (C1)",
       "requires": [
-        "time-clauses"
+        "relative-clauses"
       ]
     },
     {
@@ -491,7 +500,7 @@
       "level": "C1",
       "band": "Subordinate clauses (C1)",
       "requires": [
-        "c1-relatives-advanced"
+        "time-clauses"
       ]
     },
     {
@@ -502,7 +511,7 @@
       "level": "C1",
       "band": "Subordinate clauses (C1)",
       "requires": [
-        "c1-time-clauses"
+        "core-prepositions"
       ]
     },
     {
@@ -514,7 +523,7 @@
       "level": "C1",
       "band": "Subordinate clauses (C1)",
       "requires": [
-        "c1-place-manner-clauses"
+        "cause-clauses"
       ]
     },
     {
@@ -527,7 +536,7 @@
       "level": "C1",
       "band": "Subordinate clauses (C1)",
       "requires": [
-        "c1-cause-clauses"
+        "consequence-clauses"
       ]
     },
     {
@@ -538,7 +547,7 @@
       "level": "C1",
       "band": "Subordinate clauses (C1)",
       "requires": [
-        "c1-consequence-clauses"
+        "purpose-clauses"
       ]
     },
     {
@@ -553,7 +562,7 @@
       "level": "C2",
       "band": "Subordinate clauses (C1)",
       "requires": [
-        "c1-purpose-clauses"
+        "conditionals-unreal"
       ]
     },
     {
@@ -566,7 +575,7 @@
       "level": "C1",
       "band": "Subordinate clauses (C1)",
       "requires": [
-        "c1-conditionals"
+        "concession-clauses"
       ]
     },
     {
@@ -578,7 +587,7 @@
       "level": "C1",
       "band": "Subordinate clauses (C1)",
       "requires": [
-        "c1-concession-clauses"
+        "comparison-with-nouns"
       ]
     },
     {
@@ -597,11 +606,11 @@
   ],
   "edges": [
     {
-      "from": "possessives",
+      "from": "noun-gender-basics",
       "to": "c1-nouns-atypical"
     },
     {
-      "from": "c1-nouns-atypical",
+      "from": "article-absence-contrast",
       "to": "c1-article-uses"
     },
     {
@@ -609,23 +618,35 @@
       "to": "c1-article-value"
     },
     {
+      "from": "indefinite-article",
+      "to": "c1-article-value"
+    },
+    {
       "from": "c1-article-value",
       "to": "c1-article-lo"
     },
     {
-      "from": "c1-demonstratives-values",
+      "from": "noun-pronominalization",
+      "to": "c1-article-lo"
+    },
+    {
+      "from": "demonstratives",
+      "to": "c1-demonstratives-values"
+    },
+    {
+      "from": "adjectives-agreement",
       "to": "c1-adjective-values"
     },
     {
-      "from": "c1-adjective-values",
+      "from": "quantity-adverbs",
       "to": "c1-modifiers"
     },
     {
-      "from": "c1-modifiers",
+      "from": "possessives",
       "to": "c1-possessives-lo-mio"
     },
     {
-      "from": "c1-possessives-lo-mio",
+      "from": "indefinite-determiners",
       "to": "c1-distributives"
     },
     {
@@ -633,15 +654,15 @@
       "to": "c1-pronoun-values"
     },
     {
-      "from": "c1-pronoun-values",
+      "from": "combined-object-pronouns",
       "to": "c1-object-pronouns-values"
     },
     {
-      "from": "c1-object-pronouns-values",
+      "from": "reflexive-pronouns",
       "to": "c1-reflexive-values"
     },
     {
-      "from": "c1-reflexive-values",
+      "from": "impersonal-sentences",
       "to": "c1-se-constructions"
     },
     {
@@ -649,11 +670,11 @@
       "to": "c1-relative-clauses"
     },
     {
-      "from": "c1-relative-clauses",
+      "from": "interrogatives",
       "to": "c1-interrogatives-values"
     },
     {
-      "from": "c1-interrogatives-values",
+      "from": "exclamations",
       "to": "c1-exclamatives"
     },
     {
@@ -661,35 +682,51 @@
       "to": "c1-mente-adverbs"
     },
     {
-      "from": "estar-progressive",
+      "from": "estar-vs-ser",
       "to": "c1-ser-estar-values"
     },
     {
-      "from": "c1-ser-estar-values",
+      "from": "present-uses",
       "to": "c1-present-values"
     },
     {
-      "from": "c1-present-values",
+      "from": "estar-progressive",
       "to": "c1-progressives"
     },
     {
-      "from": "c1-progressives",
+      "from": "preterite-vs-imperfect",
       "to": "c1-past-system"
     },
     {
-      "from": "c1-past-system",
+      "from": "present-perfect",
+      "to": "c1-past-system"
+    },
+    {
+      "from": "pluscuamperfecto",
       "to": "c1-pluscuamperfecto-values"
     },
     {
-      "from": "c1-pluscuamperfecto-values",
+      "from": "present-uses",
       "to": "c1-duration-expressions"
     },
     {
-      "from": "c1-duration-expressions",
+      "from": "preterite-vs-imperfect",
+      "to": "c1-duration-expressions"
+    },
+    {
+      "from": "future-forms-contrast",
       "to": "c1-future-values"
     },
     {
-      "from": "c1-future-values",
+      "from": "present-perfect",
+      "to": "c1-future-values"
+    },
+    {
+      "from": "conditional-simple",
+      "to": "c1-conditional-values"
+    },
+    {
+      "from": "present-perfect",
       "to": "c1-conditional-values"
     },
     {
@@ -697,27 +734,31 @@
       "to": "c1-imperative-values"
     },
     {
-      "from": "indicative-vs-subjunctive",
+      "from": "subjunctive-wishes",
       "to": "c1-wish-formulas"
     },
     {
-      "from": "c1-wish-formulas",
+      "from": "subjunctive-regular",
       "to": "c1-subjunctive-values"
     },
     {
-      "from": "c1-subjunctive-values",
+      "from": "indicative-vs-subjunctive",
       "to": "c1-opinion-moods"
     },
     {
-      "from": "c1-opinion-moods",
+      "from": "imperfect-subjunctive",
       "to": "c1-imperfect-subjunctive-values"
     },
     {
-      "from": "c1-imperfect-subjunctive-values",
+      "from": "present-perfect",
       "to": "c1-compound-subjunctive"
     },
     {
-      "from": "c1-compound-subjunctive",
+      "from": "imperfect-subjunctive",
+      "to": "c1-compound-subjunctive"
+    },
+    {
+      "from": "time-clauses",
       "to": "c1-subjunctive-future-value"
     },
     {
@@ -725,55 +766,55 @@
       "to": "c1-infinitive-compound"
     },
     {
-      "from": "c1-infinitive-compound",
+      "from": "infinitive-uses",
       "to": "c1-infinitive-constructions"
     },
     {
-      "from": "c1-infinitive-constructions",
+      "from": "verb-prepositions",
       "to": "c1-infinitive-prepositions"
     },
     {
-      "from": "c1-infinitive-prepositions",
+      "from": "participle-uses",
       "to": "c1-participle-values"
     },
     {
-      "from": "c1-participle-values",
+      "from": "gerund-uses",
       "to": "c1-gerund-values"
     },
     {
-      "from": "time-clauses",
+      "from": "relative-clauses",
       "to": "c1-relatives-advanced"
     },
     {
-      "from": "c1-relatives-advanced",
+      "from": "time-clauses",
       "to": "c1-time-clauses"
     },
     {
-      "from": "c1-time-clauses",
+      "from": "core-prepositions",
       "to": "c1-place-manner-clauses"
     },
     {
-      "from": "c1-place-manner-clauses",
+      "from": "cause-clauses",
       "to": "c1-cause-clauses"
     },
     {
-      "from": "c1-cause-clauses",
+      "from": "consequence-clauses",
       "to": "c1-consequence-clauses"
     },
     {
-      "from": "c1-consequence-clauses",
+      "from": "purpose-clauses",
       "to": "c1-purpose-clauses"
     },
     {
-      "from": "c1-purpose-clauses",
+      "from": "conditionals-unreal",
       "to": "c1-conditionals"
     },
     {
-      "from": "c1-conditionals",
+      "from": "concession-clauses",
       "to": "c1-concession-clauses"
     },
     {
-      "from": "c1-concession-clauses",
+      "from": "comparison-with-nouns",
       "to": "c1-comparative-clauses"
     },
     {

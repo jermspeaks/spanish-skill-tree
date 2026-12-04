@@ -1791,7 +1791,7 @@
     "band": "Nouns & articles (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "possessives"
+      "noun-gender-basics"
     ],
     "sources": [
       {
@@ -1817,7 +1817,7 @@
     "band": "Nouns & articles (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-nouns-atypical"
+      "article-absence-contrast"
     ],
     "sources": [
       {
@@ -1836,7 +1836,8 @@
     "band": "Nouns & articles (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-article-uses"
+      "c1-article-uses",
+      "indefinite-article"
     ],
     "sources": [
       {
@@ -1862,7 +1863,8 @@
     "band": "Nouns & articles (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-article-value"
+      "c1-article-value",
+      "noun-pronominalization"
     ],
     "sources": [
       {
@@ -1880,7 +1882,9 @@
     "level": "C1",
     "band": "Determiners & adjectives (C1)",
     "book": "gramatica-c1c2",
-    "requires": [],
+    "requires": [
+      "demonstratives"
+    ],
     "sources": [
       {
         "unit": 7,
@@ -1905,7 +1909,7 @@
     "band": "Determiners & adjectives (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-demonstratives-values"
+      "adjectives-agreement"
     ],
     "sources": [
       {
@@ -1931,7 +1935,7 @@
     "band": "Determiners & adjectives (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-adjective-values"
+      "quantity-adverbs"
     ],
     "sources": [
       {
@@ -1957,7 +1961,7 @@
     "band": "Determiners & adjectives (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-modifiers"
+      "possessives"
     ],
     "sources": [
       {
@@ -1976,7 +1980,7 @@
     "band": "Determiners & adjectives (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-possessives-lo-mio"
+      "indefinite-determiners"
     ],
     "sources": [
       {
@@ -2014,7 +2018,7 @@
     "band": "Pronouns (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-pronoun-values"
+      "combined-object-pronouns"
     ],
     "sources": [
       {
@@ -2040,7 +2044,7 @@
     "band": "Pronouns (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-object-pronouns-values"
+      "reflexive-pronouns"
     ],
     "sources": [
       {
@@ -2066,7 +2070,7 @@
     "band": "Pronouns (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-reflexive-values"
+      "impersonal-sentences"
     ],
     "sources": [
       {
@@ -2125,7 +2129,7 @@
     "band": "Relative & interrogative (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-relative-clauses"
+      "interrogatives"
     ],
     "sources": [
       {
@@ -2151,7 +2155,7 @@
     "band": "Relative & interrogative (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-interrogatives-values"
+      "exclamations"
     ],
     "sources": [
       {
@@ -2210,7 +2214,7 @@
     "band": "Verb tenses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "estar-progressive"
+      "estar-vs-ser"
     ],
     "sources": [
       {
@@ -2229,7 +2233,7 @@
     "band": "Verb tenses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-ser-estar-values"
+      "present-uses"
     ],
     "sources": [
       {
@@ -2269,7 +2273,7 @@
     "band": "Verb tenses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-present-values"
+      "estar-progressive"
     ],
     "sources": [
       {
@@ -2288,7 +2292,8 @@
     "band": "Verb tenses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-progressives"
+      "preterite-vs-imperfect",
+      "present-perfect"
     ],
     "sources": [
       {
@@ -2328,7 +2333,7 @@
     "band": "Verb tenses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-past-system"
+      "pluscuamperfecto"
     ],
     "sources": [
       {
@@ -2347,7 +2352,8 @@
     "band": "Verb tenses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-pluscuamperfecto-values"
+      "present-uses",
+      "preterite-vs-imperfect"
     ],
     "sources": [
       {
@@ -2373,7 +2379,8 @@
     "band": "Verb tenses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-duration-expressions"
+      "future-forms-contrast",
+      "present-perfect"
     ],
     "sources": [
       {
@@ -2413,7 +2420,8 @@
     "band": "Verb tenses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-future-values"
+      "conditional-simple",
+      "present-perfect"
     ],
     "sources": [
       {
@@ -2493,7 +2501,7 @@
     "band": "Subjunctive (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "indicative-vs-subjunctive"
+      "subjunctive-wishes"
     ],
     "sources": [
       {
@@ -2512,7 +2520,7 @@
     "band": "Subjunctive (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-wish-formulas"
+      "subjunctive-regular"
     ],
     "sources": [
       {
@@ -2545,7 +2553,7 @@
     "band": "Subjunctive (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-subjunctive-values"
+      "indicative-vs-subjunctive"
     ],
     "sources": [
       {
@@ -2578,7 +2586,7 @@
     "band": "Subjunctive (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-opinion-moods"
+      "imperfect-subjunctive"
     ],
     "sources": [
       {
@@ -2604,7 +2612,8 @@
     "band": "Subjunctive (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-imperfect-subjunctive-values"
+      "present-perfect",
+      "imperfect-subjunctive"
     ],
     "sources": [
       {
@@ -2644,7 +2653,7 @@
     "band": "Subjunctive (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-compound-subjunctive"
+      "time-clauses"
     ],
     "sources": [
       {
@@ -2682,7 +2691,7 @@
     "band": "Non-finite forms (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-infinitive-compound"
+      "infinitive-uses"
     ],
     "sources": [
       {
@@ -2722,7 +2731,7 @@
     "band": "Non-finite forms (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-infinitive-constructions"
+      "verb-prepositions"
     ],
     "sources": [
       {
@@ -2755,7 +2764,7 @@
     "band": "Non-finite forms (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-infinitive-prepositions"
+      "participle-uses"
     ],
     "sources": [
       {
@@ -2781,7 +2790,7 @@
     "band": "Non-finite forms (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-participle-values"
+      "gerund-uses"
     ],
     "sources": [
       {
@@ -2807,7 +2816,7 @@
     "band": "Subordinate clauses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "time-clauses"
+      "relative-clauses"
     ],
     "sources": [
       {
@@ -2833,7 +2842,7 @@
     "band": "Subordinate clauses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-relatives-advanced"
+      "time-clauses"
     ],
     "sources": [
       {
@@ -2859,7 +2868,7 @@
     "band": "Subordinate clauses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-time-clauses"
+      "core-prepositions"
     ],
     "sources": [
       {
@@ -2878,7 +2887,7 @@
     "band": "Subordinate clauses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-place-manner-clauses"
+      "cause-clauses"
     ],
     "sources": [
       {
@@ -2904,7 +2913,7 @@
     "band": "Subordinate clauses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-cause-clauses"
+      "consequence-clauses"
     ],
     "sources": [
       {
@@ -2937,7 +2946,7 @@
     "band": "Subordinate clauses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-consequence-clauses"
+      "purpose-clauses"
     ],
     "sources": [
       {
@@ -2956,7 +2965,7 @@
     "band": "Subordinate clauses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-purpose-clauses"
+      "conditionals-unreal"
     ],
     "sources": [
       {
@@ -3003,7 +3012,7 @@
     "band": "Subordinate clauses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-conditionals"
+      "concession-clauses"
     ],
     "sources": [
       {
@@ -3036,7 +3045,7 @@
     "band": "Subordinate clauses (C1)",
     "book": "gramatica-c1c2",
     "requires": [
-      "c1-concession-clauses"
+      "comparison-with-nouns"
     ],
     "sources": [
       {
