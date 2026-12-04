@@ -20,9 +20,10 @@
     "extract:c1c2": "sh scripts/extract/ocr-gramatica-c1c2.sh && node scripts/extract/extract-gramatica-c1c2.mjs",
     "extract:readers": "node scripts/extract/extract-graded-readers.mjs && node scripts/extract/build-reading-bank.mjs",
     "harvest:vocab": "node scripts/extract/harvest-madrigal-vocab.mjs",
-    "extract:all": "npm run extract:madrigal && npm run extract:a1b2 && npm run extract:readers && npm run harvest:vocab && npm run content:drafts",
+    "extract:all": "npm run extract:madrigal && npm run extract:a1b2 && npm run extract:readers && npm run harvest:vocab && npm run content:drafts && npm run build:readers",
     "content:drafts": "node scripts/extract/build-source-map.mjs && node scripts/extract/build-draft-lessons.mjs && node scripts/extract/build-promotion-tracker.mjs",
-    "vocab:curate": "tsx scripts/curate-madrigal-vocab.mts"
+    "vocab:curate": "tsx scripts/curate-madrigal-vocab.mts",
+    "build:readers": "tsx scripts/build-readers.mts"
   },
   "dependencies": {
     "hono": "^4.11.1",

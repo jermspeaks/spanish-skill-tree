@@ -10,7 +10,7 @@ export function parseHash(hash: string): Route {
   if (match) return { name: "lesson", id: match[1] };
   if (h === "dictionary") return { name: "dictionary" };
   if (h === "review") return { name: "review" };
-  if (h === "reading") return { name: "reading" };
+  if (h === "reading" || h.startsWith("reading/")) return { name: "reading", path: h.slice("reading".length) };
   if (h === "writing") return { name: "writing" };
   if (h === "stats") return { name: "stats" };
   if (h === "build") return { name: "builder" };
@@ -24,7 +24,7 @@ export type Route =
   | { name: "lesson"; id: string }
   | { name: "dictionary" }
   | { name: "review" }
-  | { name: "reading" }
+  | { name: "reading"; path: string }
   | { name: "writing" }
   | { name: "stats" }
   | { name: "builder" }

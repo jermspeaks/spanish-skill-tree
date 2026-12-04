@@ -3,7 +3,7 @@ import { api } from "./api";
 import { StarMap } from "./features/map/StarMap";
 import { LessonPage } from "./features/lesson/LessonPage";
 import { ReviewScreen } from "./features/review/ReviewScreen";
-import { ReadingSession } from "./features/reading/ReadingSession";
+import { ReadingHub } from "./features/reading/ReadingHub";
 import { WritingSession } from "./features/writing/WritingSession";
 import { StatsPage } from "./features/stats/StatsPage";
 import { BuilderScreen } from "./features/builder/BuilderScreen";
@@ -116,7 +116,7 @@ export default function App() {
     return (
       <main className="app">
         <Nav route={route} dueCount={dueCount} />
-        <ReadingSession />
+        <ReadingHub path={route.path} />
       </main>
     );
   }

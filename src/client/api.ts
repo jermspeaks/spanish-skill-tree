@@ -1,3 +1,4 @@
+import { z } from "zod";
 import type { GraphPayload, LessonPayload } from "../shared/graph";
 import type { VocabEntry } from "../shared/vocab";
 import type { ReadingItem } from "../server/reading";
@@ -22,6 +23,35 @@ export type ConjugateCheck = { expected: string; score: number };
 export type ConjugateComplete = {
   score: number;
   results: { verb: string; tense: string; person: string; expected: string; text: string; score: number }[];
+};
+
+export type ReaderStorySummary = {
+  id: string;
+  level: string;
+  title: string;
+  wordCount: number;
+  chapterCount: number;
+  coverage: number;
+  unknownDistinct: number;
+  fit: string;
+  chapter: number;
+};
+
+export type ReaderGloss = {
+  term: string;
+  translation: string;
+  vocabId: number;
+  state: number | null;
+  approximate: boolean;
+} | null;
+
+export type ReaderChapter = { title: string; paragraphs: string[] };
+
+export type ReaderStoryText = {
+  id: string;
+  level: string;
+  title: string;
+  chapters: ReaderChapter[];
 };
 
 export type PracticeRule = { id: string; title: string; choiceCount: number; writeCount: number };
@@ -127,7 +157,31 @@ export const api = {
   conjugateComplete: (
     results: { verb: string; tense: string; person: string; text: string }[],
   ) => request<ConjugateComplete>("POST", "/api/conjugate/complete", { results }),
+  readersLibrary: () => request<{ stories: ReaderStorySummary[] }>("GET", "/api/readers/library"),
+  readersGloss: (token: string) => request<{ gloss: ReaderGloss }>("POST", "/api/readers/gloss", { token }),
+  readersProgress: (storyId: string, chapter: number) =>
+    request<{ saved: boolean }>("POST", "/api/readers/progress", { storyId, chapter }),
 };
+
+/** Static story asset — fetched outside `request` and validated with zod. */
+export const readerChapterSchema: z.ZodType<ReaderChapter> = z.object({
+  title: z.string(),
+  paragraphs: z.array(z.string()),
+});
+
+export async function fetchReaderStory(id: string): Promise<ReaderStoryText> {
+  const res = await fetch(`/readers/${encodeURIComponent(id)}.json`);
+  if (!res.ok) throw new Error(`story not found (${res.status})`);
+  const body = z
+    .object({
+      id: z.string(),
+      level: z.string(),
+      title: z.string(),
+      chapters: z.array(readerChapterSchema),
+    })
+    .parse(await res.json());
+  return body;
+}
 
 export type StatsPayload = {
   streak: number;

@@ -20,6 +20,8 @@ export type VocabKnowledge = {
   state: number | null;
   /** epoch ms the card comes due, or null */
   due: number | null;
+  /** part of speech, or null — verbs get full conjugated-form indexing */
+  pos?: string | null;
 };
 
 export type Gloss = {
