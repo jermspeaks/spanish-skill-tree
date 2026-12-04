@@ -8,6 +8,7 @@ import { WritingSession } from "./features/writing/WritingSession";
 import { StatsPage } from "./features/stats/StatsPage";
 import { BuilderScreen } from "./features/builder/BuilderScreen";
 import { PracticeScreen } from "./features/practice/PracticeScreen";
+import { ConjugationScreen } from "./features/conjugate/ConjugationScreen";
 import { DictionaryPage } from "./features/dictionary/DictionaryPage";
 import { Nav } from "./features/nav/Nav";
 import { useRoute } from "./useRoute";
@@ -20,6 +21,7 @@ import "./features/writing/writing.css";
 import "./features/stats/stats.css";
 import "./features/builder/builder.css";
 import "./features/practice/practice.css";
+import "./features/conjugate/conjugate.css";
 import "./features/dictionary/dictionary.css";
 
 const STATUS_LABEL: Record<string, string> = {
@@ -151,6 +153,15 @@ export default function App() {
       <main className="app">
         <Nav route={route} dueCount={dueCount} />
         <PracticeScreen />
+      </main>
+    );
+  }
+
+  if (route.name === "conjugate") {
+    return (
+      <main className="app">
+        <Nav route={route} dueCount={dueCount} />
+        <ConjugationScreen />
       </main>
     );
   }

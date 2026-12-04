@@ -5,6 +5,25 @@ import type { WritingItem, WritingResult } from "../server/writing";
 import type { DueBucket } from "../server/stats";
 import type { BuilderCandidate } from "../server/builder";
 
+export type ConjugateItem = {
+  id: string;
+  verb: string;
+  verbEn: string;
+  tense: string;
+  tenseEn: string;
+  person: string;
+  pronoun: string;
+};
+
+export type ConjugateSession = { items: ConjugateItem[]; availableTenses: string[] };
+
+export type ConjugateCheck = { expected: string; score: number };
+
+export type ConjugateComplete = {
+  score: number;
+  results: { verb: string; tense: string; person: string; expected: string; text: string; score: number }[];
+};
+
 export type PracticeRule = { id: string; title: string; choiceCount: number; writeCount: number };
 
 export type PracticeItem =
@@ -101,6 +120,13 @@ export const api = {
       write: { itemId: string; text: string }[];
     },
   ) => request<PracticeSubmitResult>("POST", `/api/practice/${id}/submit`, body),
+  conjugateSession: (limit = 12) =>
+    request<ConjugateSession>("GET", `/api/conjugate/session?limit=${limit}`),
+  conjugateCheck: (body: { verb: string; tense: string; person: string; text: string }) =>
+    request<ConjugateCheck>("POST", "/api/conjugate/check", body),
+  conjugateComplete: (
+    results: { verb: string; tense: string; person: string; text: string }[],
+  ) => request<ConjugateComplete>("POST", "/api/conjugate/complete", { results }),
 };
 
 export type StatsPayload = {

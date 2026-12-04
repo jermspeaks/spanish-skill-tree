@@ -15,6 +15,7 @@ export function parseHash(hash: string): Route {
   if (h === "stats") return { name: "stats" };
   if (h === "build") return { name: "builder" };
   if (h === "practice") return { name: "practice" };
+  if (h === "conjugate") return { name: "conjugate" };
   return { name: "map" };
 }
 
@@ -27,7 +28,8 @@ export type Route =
   | { name: "writing" }
   | { name: "stats" }
   | { name: "builder" }
-  | { name: "practice" };
+  | { name: "practice" }
+  | { name: "conjugate" };
 
 export function useRoute(): Route {
   const [route, setRoute] = useState<Route>(() => parseHash(window.location.hash));

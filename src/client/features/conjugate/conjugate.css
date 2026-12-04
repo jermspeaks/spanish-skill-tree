@@ -1,0 +1,64 @@
+.conjugate {
+  max-width: 34rem;
+}
+
+.conjugate-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.conjugate h1 {
+  color: #ffd75e;
+  margin: 0 0 1rem;
+}
+
+.conjugate .count {
+  color: #6b7385;
+  font-size: 0.85rem;
+}
+
+.prompt-kind {
+  color: #6b7385;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0 0 0.5rem;
+}
+
+.prompt-text {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.prompt-hint {
+  color: #8b93a7;
+  font-size: 0.9rem;
+  margin: 0.4rem 0 0;
+}
+
+.conjugate-input {
+  margin-top: 1rem;
+}
+
+.conjugate-actions {
+  margin-top: 1rem;
+}
+
+.conjugate-actions .grade {
+  width: 100%;
+}
+
+.result-ok { color: #7ee787; }
+.result-bad { color: #ff7b72; }
+
+.done {
+  color: #7ee787;
+}
+
+.conjugate .back {
+  color: #6b7385;
+  text-decoration: none;
+  font-size: 0.85rem;
+}

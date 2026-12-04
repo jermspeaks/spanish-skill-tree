@@ -1,0 +1,185 @@
+import { Hono } from "hono";
+import { z } from "zod";
+import type { AppEnv } from "../middleware/access";
+import { gradeAnswer } from "../grade";
+import {
+  conjugate,
+  isThirdPersonOnly,
+  PERSON_PRONOUN,
+  TENSES,
+  TENSE_CONCEPT,
+  TENSE_EN,
+  type Person,
+  type Tense,
+} from "../conjugate";
+
+export const conjugateRoutes = new Hono<AppEnv>();
+
+/**
+ * Conjugation practice: pronoun + verb + tense in English → produce the
+ * Spanish form. Tenses are gated by mastered concepts (the learner must
+ * know the tense), verbs by learned card state (review-or-better), and
+ * correct answers bump the verb's uses_count.
+ *
+ * GET  /api/conjugate/session?limit=12 — sample (verb, tense, person)
+ *                                        triples + verb metadata.
+ * POST /api/conjugate/check            — grade one answer.
+ * POST /api/conjugate/complete         — record the attempt authoritatively.
+ */
+
+const verbRowSchema = z.object({
+  id: z.number(),
+  term: z.string(),
+  translation: z.string(),
+  state: z.number().nullable(),
+});
+
+const tenseSchema = z.enum(TENSES as [Tense, ...Tense[]]);
+
+const TENSES_BY_MASTERY = [
+  "present",
+  "preterite",
+  "imperfect",
+  "future",
+  "conditional",
+  "presentSubjunctive",
+] as const;
+
+/** Build a session: learned verbs × mastered tenses, unique verbs. */
+conjugateRoutes.get("/api/conjugate/session", async (c) => {
+  const limit = Math.min(Number(c.req.query("limit") ?? 12), 25);
+  const db = c.env.DB;
+
+  const [verbRes, masteredRes] = await Promise.all([
+    db
+      .prepare(
+        `SELECT v.id, v.term, v.translation, s.state
+         FROM vocabulary v JOIN vocab_card_state s ON s.vocab_id = v.id
+         WHERE v.part_of_speech = 'verb' AND s.state IN (2, 3)
+         ORDER BY s.due`,
+      )
+      .all(),
+    db
+      .prepare("SELECT concept_id FROM concept_progress WHERE status = 'mastered'")
+      .all<{ concept_id: string }>(),
+  ]);
+
+  const verbs = verbRowSchema.array().parse(verbRes.results);
+  const mastered = new Set(
+    masteredRes.results.map((r) => r.concept_id),
+  );
+  const availableTenses = TENSES_BY_MASTERY.filter((t) => mastered.has(TENSE_CONCEPT[t]));
+
+  if (verbs.length === 0 || availableTenses.length === 0) {
+    return c.json({ items: [], availableTenses: [] });
+  }
+
+  // Sample without repeating a verb; respect gustar-type person limits.
+  const used = new Set<number>();
+  const items: {
+    id: string;
+    verb: string;
+    verbEn: string;
+    tense: Tense;
+    tenseEn: string;
+    person: Person;
+    pronoun: string;
+  }[] = [];
+  let seed = Date.now() % 2147483647;
+  const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+  const shuffled = [...verbs].sort(() => rand() - 0.5);
+  for (const v of shuffled) {
+    if (items.length >= limit) break;
+    if (used.has(v.id)) continue;
+    if (isThirdPersonOnly(v.term) && !mastered.has("gustar-verbs")) continue;
+
+    const tense = availableTenses[Math.floor(rand() * availableTenses.length)];
+    const persons: Person[] = isThirdPersonOnly(v.term) ? ["el", "ellos"] : ["yo", "tu", "el", "nosotros", "vosotros", "ellos"];
+    const person = persons[Math.floor(rand() * persons.length)];
+    used.add(v.id);
+    items.push({
+      id: `${v.id}:${tense}:${person}`,
+      verb: v.term,
+      verbEn: v.translation,
+      tense,
+      tenseEn: TENSE_EN[tense],
+      person,
+      pronoun: PERSON_PRONOUN[person],
+    });
+  }
+
+  return c.json({ items, availableTenses: availableTenses.map((t) => TENSE_EN[t]) });
+});
+
+const checkSchema = z.object({
+  verb: z.string().min(1),
+  tense: tenseSchema,
+  person: z.enum(["yo", "tu", "el", "nosotros", "vosotros", "ellos"]),
+  text: z.string(),
+});
+
+/** Grade one answer against the engine. */
+conjugateRoutes.post("/api/conjugate/check", async (c) => {
+  const { verb, tense, person, text } = checkSchema.parse(await c.req.json());
+  const expected = conjugate(verb, tense, person);
+  const score = gradeAnswer(expected, text);
+  return c.json({ expected, score: Math.round(score * 100) / 100 });
+});
+
+const completeSchema = z.object({
+  results: z
+    .array(
+      z.object({
+        verb: z.string().min(1),
+        tense: tenseSchema,
+        person: z.enum(["yo", "tu", "el", "nosotros", "vosotros", "ellos"]),
+        text: z.string(),
+      }),
+    )
+    .min(1),
+});
+
+/** Record the session; correct forms bump the verb's uses_count. */
+conjugateRoutes.post("/api/conjugate/complete", async (c) => {
+  const { results } = completeSchema.parse(await c.req.json());
+  const db = c.env.DB;
+
+  const graded = results.map((r) => {
+    const expected = conjugate(r.verb, r.tense, r.person);
+    const score = gradeAnswer(expected, r.text);
+    return { ...r, expected, score: Math.round(score * 100) / 100 };
+  });
+
+  const score =
+    Math.round((graded.reduce((s, g) => s + g.score, 0) / graded.length) * 100) / 100;
+
+  // Correct production bumps the verb's uses_count.
+  for (const g of graded) {
+    if (g.score >= 0.9) {
+      await db
+        .prepare(
+          `UPDATE vocab_card_state SET uses_count = uses_count + 1
+           WHERE vocab_id = (SELECT id FROM vocabulary WHERE term = ?)`,
+        )
+        .bind(g.verb)
+        .run();
+    }
+  }
+
+  await db
+    .prepare(
+      "INSERT INTO exercise_attempt (kind, concept_id, payload, response, score, created_at) VALUES (?, ?, ?, ?, ?, ?)",
+    )
+    .bind(
+      "conjugation",
+      null,
+      JSON.stringify({ itemCount: graded.length }),
+      JSON.stringify({ results: graded }),
+      score,
+      Date.now(),
+    )
+    .run();
+
+  return c.json({ score, results: graded });
+});

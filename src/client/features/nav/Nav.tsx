@@ -24,6 +24,7 @@ export function Nav({
     { href: "#/stats", label: "stats", active: route.name === "stats" },
     { href: "#/build", label: "build", active: route.name === "builder" },
     { href: "#/practice", label: "practice", active: route.name === "practice" },
+    { href: "#/conjugate", label: "conjugate", active: route.name === "conjugate" },
   ];
 
   const onNavigate = () => setOpen(false);
