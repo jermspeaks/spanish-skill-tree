@@ -62,7 +62,7 @@ Promotion workflow (per concept):
 
 Do **not** auto-promote drafts. The extracted text is OCR raw material; lesson bodies must be rewritten, and `introducesVocab` must reference vocab that exists in the seed.
 
-Status: 21 of 85 concepts authored (the 6 v1 foundations + the first 15-node A1 tranche).
+Status: **85 of 85 concepts authored** — the full A1-B2 book is mapped and in the live graph. Remaining pipeline work: the C1-C2 source map (106 units) and Madrigal vocab curation.
 
 ## Extraction quality caveats
 
@@ -72,7 +72,7 @@ Status: 21 of 85 concepts authored (the 6 v1 foundations + the first 15-node A1 
 
 ## Next steps (in order)
 
-1. **Promote the next A1/A2 tranche** — see `content/drafts/promotion-tracker.md`; 64 draft concepts remain (adjectives & quantity band is next).
+1. ~~**Promote the next A1/A2 tranche**~~ — done: all 85 A1-B2 concepts authored (2026-12); see `content/drafts/promotion-tracker.md`.
 2. **C1-C2 source map**: extend `build-source-map.mjs` with a curated mapping of the 106 C1-C2 units (same band/edge process as A1-B2).
 3. **Madrigal vocab curation**: review `vocab-candidates.json` (~1.2k terms), add translations/examples, dedupe against the seed; candidate feed for `vocab-theme` nodes.
 4. **Madrigal lesson mapping**: lessons 1–5 word-formation categories map naturally onto `cognates-gender`; later lessons (irregular verb groups, pronouns, past tenses) provide examples + vocab for existing nodes.
