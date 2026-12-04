@@ -596,4 +596,7 @@ export const vocab: Vocab[] = [
 
   // c1-pluscuamperfecto-values
   { term: "perder", translation: "to lose", partOfSpeech: "verb", exampleSentence: "No quiero perder el libro.", tags: ["verbs", "power"] },
+
+  // c1-opinion-moods
+  { term: "más", translation: "more", partOfSpeech: "adverb", exampleSentence: "Quiero más café, por favor.", tags: ["quantity", "core"] },
 ];

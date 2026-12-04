@@ -691,4 +691,34 @@ export const sentences: Sentence[] = [
   { text: "Estaría en el jardín.", translation: "He was probably in the garden.", requiresVocab: ["estar"], requiresConcepts: ["c1-conditional-values"] },
   { text: "Yo habría trabajado en California.", translation: "I would have worked in California.", requiresVocab: ["trabajar"], requiresConcepts: ["c1-conditional-values"] },
   { text: "Viviríamos en California.", translation: "We would live in California.", requiresVocab: ["vivir"], requiresConcepts: ["c1-conditional-values"] },
+
+  // c1-wish-formulas
+  { text: "¡Ojalá estén en casa!", translation: "I hope they're home!", requiresVocab: ["estar", "en casa"], requiresConcepts: ["c1-wish-formulas"] },
+  { text: "¡Que tengas buen viaje!", translation: "Have a good trip!", requiresVocab: ["tener"], requiresConcepts: ["c1-wish-formulas"] },
+  { text: "¡Ojalá tengas suerte mañana!", translation: "I hope you have luck tomorrow!", requiresVocab: ["tener", "mañana"], requiresConcepts: ["c1-wish-formulas"] },
+
+  // c1-subjunctive-values
+  { text: "Necesito que me ayudes.", translation: "I need you to help me.", requiresVocab: ["tener", "gustar"], requiresConcepts: ["c1-subjunctive-values"] },
+  { text: "Me pone nervioso que grites.", translation: "It makes me nervous that you shout.", requiresVocab: ["poner"], requiresConcepts: ["c1-subjunctive-values"] },
+  { text: "Es una lástima que dejes de trabajar.", translation: "It's a shame that you're quitting work.", requiresVocab: ["trabajar", "no"], requiresConcepts: ["c1-subjunctive-values"] },
+
+  // c1-opinion-moods
+  { text: "Creo que hay entradas.", translation: "I think there are tickets.", requiresVocab: ["creer", "hay"], requiresConcepts: ["c1-opinion-moods", "hay-impersonal"] },
+  { text: "No creo que haya entradas.", translation: "I don't think there are tickets.", requiresVocab: ["creer", "hay", "no"], requiresConcepts: ["c1-opinion-moods", "hay-impersonal"] },
+  { text: "Pensé que estabas en casa.", translation: "I thought you were at home.", requiresVocab: ["estar", "en casa"], requiresConcepts: ["c1-opinion-moods"] },
+
+  // c1-imperfect-subjunctive-values
+  { text: "¡Ojalá lo aprobara!", translation: "If only he passed the exam!", requiresVocab: ["lo"], requiresConcepts: ["c1-imperfect-subjunctive-values"] },
+  { text: "Quería que me ayudaras.", translation: "I wanted you to help me.", requiresVocab: ["querer"], requiresConcepts: ["c1-imperfect-subjunctive-values"] },
+  { text: "¡Qué más quisiera!", translation: "If only!", requiresVocab: ["querer", "más"], requiresConcepts: ["c1-imperfect-subjunctive-values"] },
+
+  // c1-compound-subjunctive
+  { text: "¡Ojalá hayan regresado!", translation: "I hope they've returned!", requiresVocab: ["volver"], requiresConcepts: ["c1-compound-subjunctive"] },
+  { text: "Es imposible que lo haya hecho él.", translation: "It's impossible that he did it.", requiresVocab: ["posible", "lo", "hacer"], requiresConcepts: ["c1-compound-subjunctive", "subjunctive-probability"] },
+  { text: "¡Ojalá hubiera ganado!", translation: "If only he had won!", requiresVocab: [], requiresConcepts: ["c1-compound-subjunctive"] },
+
+  // c1-subjunctive-future-value
+  { text: "Necesitan alguien que hable español.", translation: "They need someone who speaks Spanish.", requiresVocab: ["hablar"], requiresConcepts: ["c1-subjunctive-future-value"] },
+  { text: "Compra todo el pan que necesites.", translation: "Buy all the bread you need.", requiresVocab: ["todo", "el pan"], requiresConcepts: ["c1-subjunctive-future-value", "indefinite-determiners"] },
+  { text: "Ven cuando quieras.", translation: "Come whenever you want.", requiresVocab: ["querer"], requiresConcepts: ["c1-subjunctive-future-value", "time-clauses"] },
 ];

@@ -722,6 +722,48 @@ export const concepts = [
     kind: "grammar",
     sortKey: 347,
   },
+  {
+    id: "c1-wish-formulas",
+    title: "Wish Formulas: ¡Ojalá...! ¡Que...!",
+    summary: "The two fixed wish frames — ojalá + subjunctive and the dropped-verb que clause.",
+    kind: "grammar",
+    sortKey: 350,
+  },
+  {
+    id: "c1-subjunctive-values",
+    title: "The Subjunctive's Daily Jobs",
+    summary: "Necesito que, me molesta que, es una lástima que — the everyday trigger set.",
+    kind: "grammar",
+    sortKey: 351,
+  },
+  {
+    id: "c1-opinion-moods",
+    title: "Opinion Moods Across Time",
+    summary: "Creo/Pensé/Creo que han — assert indicative, deny subjunctive, in every tense zone.",
+    kind: "grammar",
+    sortKey: 352,
+  },
+  {
+    id: "c1-imperfect-subjunctive-values",
+    title: "Imperfect Subjunctive Values",
+    summary: "Past, present and future wishes in one form — ojalá, quién, ¡qué más quisiera!",
+    kind: "grammar",
+    sortKey: 353,
+  },
+  {
+    id: "c1-compound-subjunctive",
+    title: "Compound Subjunctive: haya, hubiera",
+    summary: "Perfect and pluperfect subjunctive — hopes about the past and regrets about it.",
+    kind: "conjugation",
+    sortKey: 354,
+  },
+  {
+    id: "c1-subjunctive-future-value",
+    title: "The Indeterminate Subjunctive",
+    summary: "Alguien que hable — relatives pointing at nobody yet, and cuando quieras.",
+    kind: "grammar",
+    sortKey: 355,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -854,4 +896,12 @@ export const edges: Edge[] = [
   { from: "present-perfect", to: "c1-future-values" },
   { from: "conditional-simple", to: "c1-conditional-values" },
   { from: "present-perfect", to: "c1-conditional-values" },
+  // Subjunctive (C1) band — parent-anchored
+  { from: "subjunctive-wishes", to: "c1-wish-formulas" },
+  { from: "subjunctive-regular", to: "c1-subjunctive-values" },
+  { from: "indicative-vs-subjunctive", to: "c1-opinion-moods" },
+  { from: "imperfect-subjunctive", to: "c1-imperfect-subjunctive-values" },
+  { from: "present-perfect", to: "c1-compound-subjunctive" },
+  { from: "imperfect-subjunctive", to: "c1-compound-subjunctive" },
+  { from: "time-clauses", to: "c1-subjunctive-future-value" },
 ];

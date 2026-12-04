@@ -3192,4 +3192,178 @@ These two are the consequence-half of every si-clause — the conditionals band 
     ],
     introducesVocab: [],
   },
+
+  "c1-wish-formulas": {
+    body: `# Wish Formulas: ¡Ojalá...! ¡Que...!
+
+## Ojalá — the wish word
+
+*Ojalá* (from Arabic, "God willing") + **subjunctive** — the strongest wish formula:
+
+- *¡**Ojalá estén** en casa!* — I hope they're home!
+- *¡**Ojalá tengas** suerte mañana!* — future wishes too.
+
+It also takes compound tenses when the wish reaches back: *¡Ojalá hayan regresado!* (next band).
+
+## ¡Que + subjuntivo! — the third-person wish
+
+Drop the verb entirely; *que* carries the wish:
+
+- *¡**Que tengas** buen viaje!* — have a good trip!
+- *¡**Que no les pase** nada!* — may nothing happen to them!
+
+This is the formula you'll hear constantly: *¡Que sí!* · *¡Que va a ser protagonista!* — a whole clause handed over as a hope.
+
+## The C1 skill
+
+Both formulas are **fixed**: no conjugating decisions, no person tracking — *ojalá/que* + whatever subjunctive form the person needs. Pure vocabulary of goodwill.`,
+    examples: [
+      { es: "¡Ojalá estén en casa!", en: "I hope they're home!" },
+      { es: "¡Que tengas buen viaje!", en: "Have a good trip!" },
+      { es: "¡Ojalá tengas suerte mañana!", en: "I hope you have luck tomorrow!" },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-subjunctive-values": {
+    body: `# The Subjunctive's Daily Jobs
+
+## Need, bother, shame — the trigger verbs at C1
+
+The wishes node gave you *quiero que, espero que*. C1 adds the everyday set:
+
+- **Need:** *Necesito **que me ayudes**.* — I need you to help me.
+- **Bother:** *¿Te **molesta que fume**?* — does it bother you if I smoke? · *Me pone nervioso **que grites**.*
+- **Shame/pity:** *Es una lástima **que dejes** de trabajar.*
+- **Approval:** *Me parece bien **que protesten**.*
+
+All the same shape: trigger phrase + **que** + subjunctive, different persons on each side.
+
+## Detrás de impersonal expressions
+
+*Es fundamental que lo hagan ellos solos.* — the impersonal *es + adjective + que* family from the impersonal node, now carrying real consequences.
+
+## C1 practice
+
+Recognize the trigger, reach for the subjunctive — the forms you already own do the rest.`,
+    examples: [
+      { es: "Necesito que me ayudes.", en: "I need you to help me." },
+      { es: "Me pone nervioso que grites.", en: "It makes me nervous that you shout." },
+      { es: "Es una lástima que dejes de trabajar.", en: "It's a shame that you're quitting work." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-opinion-moods": {
+    body: `# Opinion Moods Across Time
+
+## The fork you own — now with a time handle
+
+*Creo que es / No creo que sea* covered the present. C1 runs the same fork through every tense zone:
+
+| reporting verb | assert (indicative) | deny (subjunctive) |
+|---|---|---|
+| present (Creo) | present/future | present subjunctive |
+| past (Pensé) | imperfect/preterite | **imperfect subjunctive** |
+| recent past (Creo que han...) | **perfect indicative** | **perfect subjunctive** |
+
+- *Pensé que **estabas** en casa.* — I thought you were (asserted, so indicative).
+- *No pensé que **estuvieras** en casa.* — I didn't think you were (denied → subjunctive).
+- *Creo que **han tenido** suerte.* vs *No creo que **hayan** tenido suerte.*
+
+## The one-line rule survives
+
+**Affirm → indicative. Negate → subjunctive.** The tense just follows the reporting verb's time zone — you own all of the forms involved.`,
+    examples: [
+      { es: "Creo que hay entradas.", en: "I think there are tickets." },
+      { es: "No creo que haya entradas.", en: "I don't think there are tickets." },
+      { es: "Pensé que estabas en casa.", en: "I thought you were at home." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-imperfect-subjunctive-values": {
+    body: `# Imperfect Subjunctive Values: wishes in every direction
+
+## The tense that ignores the clock
+
+The imperfect subjunctive covers **past, present, and future** — whatever the wish or the conditional asks for:
+
+- Past wish: *Siento que **no pudierais** venir anoche.*
+- Conditional + future meaning: *Me **encantaría que vinieras**.* — I'd love it if you came (tomorrow!).
+- *¡Qué más **quisiera**!* — if only! (I wish, and I don't have it.)
+
+## The exclamations: ojalá and quién
+
+- *¡**Ojalá lo aprobara**!* — if only he passed (the exam he had yesterday).
+- *¡**Quién fuera** más joven!* — if only I were younger!
+- *¡**Ni que estuviésemos** en invierno!* — as if it were winter!
+
+## Why it feels loose
+
+The -ra form is doing temporal double duty — past wish, present complaint, hypothetical future. English splits these across "had / were / would"; Spanish leans on one form and lets context do the rest. Reading C1 Spanish is mostly trusting it.`,
+    examples: [
+      { es: "¡Ojalá lo aprobara!", en: "If only he passed the exam!" },
+      { es: "Quería que me ayudaras.", en: "I wanted you to help me." },
+      { es: "¡Qué más quisiera!", en: "If only!" },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-compound-subjunctive": {
+    body: `# Compound Subjunctive: haya, hubiera
+
+## Two new tenses, one formula each
+
+**Perfect subjunctive — haya + participle** (subjunctive haber + the participle you own):
+
+- *¡**Ojalá hayan regresado** ya mis padres!* — I hope they've returned (recent past, uncertain).
+- *Es imposible que lo **haya hecho** él.* — denial about a past action.
+- *Espero que lo **hayas hecho** bien.* — hopes about this week's work.
+
+**Pluperfect subjunctive — hubiera + participle** (imperfect subjunctive haber):
+
+- *¡**Ojalá hubiera ganado**!* — if only he had won (he didn't — regret).
+- *¡Ojalá te **hubiera hecho** caso!* — if only I had listened to you.
+
+## Where they live
+
+The perfect subjunctive takes the **perfect-indicative time zones** (hoy, ya, recent past) inside opinion/wish frames. The pluperfect subjunctive is the *si*-clause and regret workhorse — the other half of *habría* sentences: *Si **hubiera estudiado**, habría aprobado.*
+
+## The opinion fork, extended
+
+*Creo que **habían tenido**.* vs *No creo que **hubieran** tenido.* — same fork, deepest tense zone.`,
+    examples: [
+      { es: "¡Ojalá hayan regresado!", en: "I hope they've returned!" },
+      { es: "Es imposible que lo haya hecho él.", en: "It's impossible that he did it." },
+      { es: "¡Ojalá hubiera ganado!", en: "If only he had won!" },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-subjunctive-future-value": {
+    body: `# The Indeterminate Subjunctive: alguien que hable
+
+## Relatives that point at nobody in particular
+
+When the noun is undefined — some person, some amount — the relative verb goes **subjunctive**:
+
+- *Necesitan **alguien que hable** español.* — some person who speaks it (no one specific).
+- *Compra **todo el pan que necesites**.* — however much bread you end up needing.
+- *¿Conoces a **alguien que haya estado** en Perú?* — anyone who has (ever) been?
+
+## The indicative contrast
+
+Defined noun → indicative: *Conozco a **alguien que habla** español* — I know the person, they're real. Subjunctive = the person/amount **doesn't exist yet**; you're describing what would qualify.
+
+## Cuando quieras — the free moment
+
+Same logic in time: *Ven **cuando quieras**.* — whenever it suits you (no moment fixed). Compare *Ven **cuando puedas**... or the scheduled *cuando llegues* from the time-clauses node — unrealized time keeps the subjunctive too.`,
+    examples: [
+      { es: "Necesitan alguien que hable español.", en: "They need someone who speaks Spanish." },
+      { es: "Compra todo el pan que necesites.", en: "Buy all the bread you need." },
+      { es: "Ven cuando quieras.", en: "Come whenever you want." },
+    ],
+    introducesVocab: [],
+  },
 };
