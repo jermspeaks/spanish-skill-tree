@@ -631,6 +631,41 @@ export const concepts = [
     kind: "grammar",
     sortKey: 333,
   },
+  {
+    id: "c1-demonstratives-values",
+    title: "Demonstratives with Attitude",
+    summary: "¡Esta Ana! complaint and pejorative ese, plus the postposed position that needs el.",
+    kind: "grammar",
+    sortKey: 334,
+  },
+  {
+    id: "c1-adjective-values",
+    title: "Adjectives: Position and Verbs",
+    summary: "The front-set exception, and adjectives after parecer, volverse, quedarse.",
+    kind: "grammar",
+    sortKey: 335,
+  },
+  {
+    id: "c1-modifiers",
+    title: "Intensifying: from muy to todo",
+    summary: "The degree ladder, the no-es-nada-mala correction move, and todo + adjective/noun.",
+    kind: "grammar",
+    sortKey: 336,
+  },
+  {
+    id: "c1-possessives-lo-mio",
+    title: "Possessives at C1: lo mío",
+    summary: "The neuter lo mío and possessives that mark the typical.",
+    kind: "grammar",
+    sortKey: 337,
+  },
+  {
+    id: "c1-distributives",
+    title: "Todos, cada, sendos",
+    summary: "Whole groups, the generic singular, preposition + todo, and one-each sendos.",
+    kind: "grammar",
+    sortKey: 338,
+  },
 ] as const;
 
 export const edges: Edge[] = [
@@ -744,4 +779,9 @@ export const edges: Edge[] = [
   { from: "c1-nouns-atypical", to: "c1-article-uses" },
   { from: "c1-article-uses", to: "c1-article-value" },
   { from: "c1-article-value", to: "c1-article-lo" },
+  { from: "c1-article-lo", to: "c1-demonstratives-values" },
+  { from: "c1-demonstratives-values", to: "c1-adjective-values" },
+  { from: "c1-adjective-values", to: "c1-modifiers" },
+  { from: "c1-modifiers", to: "c1-possessives-lo-mio" },
+  { from: "c1-possessives-lo-mio", to: "c1-distributives" },
 ];

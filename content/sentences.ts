@@ -627,4 +627,29 @@ export const sentences: Sentence[] = [
   { text: "¡El frío que hacía ayer!", translation: "How cold it was yesterday!", requiresVocab: ["frío", "ayer"], requiresConcepts: ["c1-article-lo"] },
   { text: "Lo importante es estudiar.", translation: "What matters is studying.", requiresVocab: ["importante", "estudiar"], requiresConcepts: ["c1-article-lo"] },
   { text: "¡La de libros que tiene!", translation: "What a lot of books he has!", requiresVocab: ["el libro"], requiresConcepts: ["c1-article-lo"] },
+
+  // c1-demonstratives-values
+  { text: "¡Esta Ana! Siempre llega tarde.", translation: "That Ana! She's always late.", requiresVocab: ["siempre"], requiresConcepts: ["c1-demonstratives-values"] },
+  { text: "El tío ese está loco.", translation: "That guy is crazy.", requiresVocab: ["estar"], requiresConcepts: ["c1-demonstratives-values"] },
+  { text: "Ese amigo no me gusta nada.", translation: "I don't like that friend at all.", requiresVocab: ["gustar", "no"], requiresConcepts: ["c1-demonstratives-values", "gustar-verbs"] },
+
+  // c1-adjective-values
+  { text: "Ese coche es nuevo, pero parece viejo.", translation: "That car is new, but it looks old.", requiresVocab: ["el coche", "parecer", "viejo", "pero"], requiresConcepts: ["c1-adjective-values"] },
+  { text: "Mi hermano parece serio.", translation: "My brother seems serious.", requiresVocab: ["el hermano", "parecer"], requiresConcepts: ["c1-adjective-values"] },
+  { text: "Carolina es una buena persona.", translation: "Carolina is a good person.", requiresVocab: ["bueno"], requiresConcepts: ["c1-adjective-values"] },
+
+  // c1-modifiers
+  { text: "Ernesto no es nada listo.", translation: "Ernesto is not at all clever.", requiresVocab: ["no"], requiresConcepts: ["c1-modifiers"] },
+  { text: "Llegué toda mojada.", translation: "I arrived completely soaked.", requiresVocab: ["llegar", "mojado"], requiresConcepts: ["c1-modifiers"] },
+  { text: "Mi madre es todo corazón.", translation: "My mother is all heart.", requiresVocab: ["mi", "la madre", "todo"], requiresConcepts: ["c1-modifiers", "possessives"] },
+
+  // c1-possessives-lo-mio
+  { text: "El mío está roto.", translation: "Mine is broken.", requiresVocab: ["estar"], requiresConcepts: ["c1-possessives-lo-mio"] },
+  { text: "Lo mío es la música.", translation: "Music is my thing.", requiresVocab: ["la música"], requiresConcepts: ["c1-possessives-lo-mio"] },
+  { text: "Tengo mis buenas razones.", translation: "I have my own good reasons.", requiresVocab: ["tener", "mi"], requiresConcepts: ["c1-possessives-lo-mio", "possessives"] },
+
+  // c1-distributives
+  { text: "Todas las casas tienen ventanas.", translation: "All the houses have windows.", requiresVocab: ["la casa"], requiresConcepts: ["c1-distributives"] },
+  { text: "Todo hombre quiere ser libre.", translation: "Every man wants to be free.", requiresVocab: ["querer"], requiresConcepts: ["c1-distributives"] },
+  { text: "Sabe de todo.", translation: "He knows about everything.", requiresVocab: ["saber"], requiresConcepts: ["c1-distributives"] },
 ];

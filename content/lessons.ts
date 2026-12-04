@@ -2825,4 +2825,146 @@ You've met *lo que* (the relative). Standalone **lo + adjective** names the abst
     ],
     introducesVocab: [],
   },
+
+  "c1-demonstratives-values": {
+    body: `# Demonstratives with Attitude
+
+## The space/time system you own — sharpened
+
+*este/ese/aquel* now also works by **context**, not just distance — and with places: *En este restaurante se come muy bien* (the one we're in) vs *En aquella playa hay poca gente* (far from us both).
+
+## ¡Esta Ana! — complaint and fondness
+
+*este + name* expresses a moderate complaint or admiration:
+
+- *¡**Esta** Ana! Siempre llega tarde.* — that Ana, always late!
+- *¡**Este** Arroyo es encantador!* — this Arroyo fellow is charming.
+
+## The pejorative ese
+
+*este/ese* can put someone down: *¡**Este** tío es tonto!* · *Ese amigo tuyo no me gusta nada.* · *No quiero saber nada de **esos**.*
+
+## The postposed position needs the article
+
+Front: *Ese tío está loco.* Behind the noun, the article must appear: *El tío **ese** está loco.* · *La niña **esa** no tiene ni idea.* The article carries the definiteness the demonstrative lost by moving.`,
+    examples: [
+      { es: "¡Esta Ana! Siempre llega tarde.", en: "That Ana! She's always late." },
+      { es: "El tío ese está loco.", en: "That guy is crazy." },
+      { es: "Ese amigo no me gusta nada.", en: "I don't like that friend of yours at all." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-adjective-values": {
+    body: `# Adjectives: Position and Verbs
+
+## Behind the noun to pick out; a short front set
+
+Adjectives trail the noun when they **differentiate**: *No soporto a las personas egoístas.* But a small set goes in front even so: **bueno/buen, malo/mal, mejor, peor, primer, tercer, último, segundo** — *Armando es **una buena** persona.* · *Es **la mejor** profesora que tengo.*
+
+## Adjectives with verbs beyond ser/estar
+
+State-and-change verbs take adjectives that agree with the subject:
+
+- *Esa casa es nueva, pero **parece** antigua.* — parece, resultar, seguir, permanecer
+- *Julián se ha **vuelto** perezoso.* — volverse (become)
+- *Se **quedaron** dormidos.* — quedarse + adjective
+- *Nos casamos muy **viejos**.* — even with any verb, the result-adjective agrees with the subject
+
+## The ear-skill
+
+English adverbs sneak in where Spanish keeps an adjective: *Vivo **tranquilo*** — I live quietly, but Spanish says the adjective, agreeing with the speaker.`,
+    examples: [
+      { es: "Ese coche es nuevo, pero parece viejo.", en: "That car is new, but it looks old." },
+      { es: "Mi hermano parece serio.", en: "My brother seems serious." },
+      { es: "Carolina es una buena persona.", en: "Carolina is a good person." },
+    ],
+    introducesVocab: ["parecer"],
+  },
+
+  "c1-modifiers": {
+    body: `# Intensifying: from muy to todo
+
+## The degree ladder
+
+**muy (+++) · bastante (++) · algo (+) · poco (−) · nada (−−)** + adjective:
+
+- *Ernesto **no es nada** listo.* — not at all clever.
+
+## The "not that... not at all..." correction move
+
+*Nada* is the polite-contradiction tool: *No es muy buena. — Pues **no es nada mala**.* (I wouldn't say good, but it's certainly not bad.) A very Spanish way to disagree gently.
+
+## todo + adjective — completely
+
+For states and results, *todo/toda* means "completely" — and it agrees with the **subject**, not the adjective's logic:
+
+- *Llegué **toda** mojada.* (feminine speaker → toda, even though "todo roto" for a man)
+- *Los coches llegaron **todo** llenos de barro.* (plural subject → todo + plural adjective)
+
+## todo + noun — the essence of
+
+*Javier es **todo** corazón.* — all heart. *Margarita era **todo** risas.* — all smiles. The noun names what the person is made of.`,
+    examples: [
+      { es: "Ernesto no es nada listo.", en: "Ernesto is not at all clever." },
+      { es: "Llegué toda mojada.", en: "I arrived completely soaked." },
+      { es: "Mi madre es todo corazón.", en: "My mother is all heart." },
+    ],
+    introducesVocab: ["mojado"],
+  },
+
+  "c1-possessives-lo-mio": {
+    body: `# Possessives at C1: lo mío
+
+## The system you own, plus the neuter
+
+*mi/mío* and *mío* after ser are old friends. The C1 addition: **lo mío** — the abstract "mine":
+
+- *El mío está roto.* — mine (the thing) is broken.
+- ***Lo mío** es la música.* — music is my thing. (No noun behind it: what's mine is music itself.)
+
+## Possessives that mark the typical
+
+*su/mi* can mean "the one it usually comes with" — characterizing, not owning:
+
+- *Un reloj de cuco con **su** casita tirolesa y **su** pajarito.* — with ITS little Tyrolean house (cuckoo clocks have those).
+- *Prefiero ver el fútbol en casa, en **mi** sillón, con **mi** cerveza.* — my usual armchair, my usual beer.
+- *Tenía **mis** buenas razones.* — I had my own good reasons.
+
+English doesn't put "my" there — Spanish does, and it changes the flavor from generic to personal.`,
+    examples: [
+      { es: "El mío está roto.", en: "Mine is broken." },
+      { es: "Lo mío es la música.", en: "Music is my thing." },
+      { es: "Tengo mis buenas razones.", en: "I have my own good reasons." },
+    ],
+    introducesVocab: [],
+  },
+
+  "c1-distributives": {
+    body: `# Todos, cada, sendos
+
+## todos/todas — the whole group
+
+The pattern you own, extended: *todas + las/mis/estas + noun* — *Todas las habitaciones tienen ventanas a la calle.*
+
+Standalone when context fills the gap: *Os espero **a todos**.* · *Te los puedes llevar **todos**.*
+
+## todo + singular noun — the generic
+
+*Todo hombre quiere ser libre.* — every man (any man at all) wants to be free. Singular + no article = the whole class in the abstract.
+
+## preposición + todo — everything there is
+
+*De* + todo: *Sabe **de todo**.* — he knows about everything. *Para* + todo: *Sirve **para todo**.* — it serves for anything. The preposition + *todo* covers the whole domain the preposition opens.
+
+## sendos — the elegant distributor
+
+*Sendos* (rarer, formal-ish) means "one each / apiece": *Les dio **sendos** regalos a los niños.* — one gift per child. Don't confuse it with *varios* — it's exactly one per head.`,
+    examples: [
+      { es: "Todas las casas tienen ventanas.", en: "All the houses have windows." },
+      { es: "Todo hombre quiere ser libre.", en: "Every man wants to be free." },
+      { es: "Sabe de todo.", en: "He knows about everything." },
+    ],
+    introducesVocab: [],
+  },
 };

@@ -584,4 +584,10 @@ export const vocab: Vocab[] = [
   // c1-article-uses
   { term: "la patata", translation: "the potato", partOfSpeech: "noun", exampleSentence: "Necesitamos patatas.", tags: ["food"] },
   { term: "el huevo", translation: "the egg", partOfSpeech: "noun", exampleSentence: "Como dos huevos.", tags: ["food"] },
+
+  // c1-adjective-values
+  { term: "parecer", translation: "to seem", partOfSpeech: "verb", exampleSentence: "Ese coche parece viejo.", tags: ["verbs", "power"] },
+
+  // c1-modifiers
+  { term: "mojado", translation: "wet / soaked", partOfSpeech: "adjective", exampleSentence: "Llegué toda mojada.", tags: ["descriptions"] },
 ];
