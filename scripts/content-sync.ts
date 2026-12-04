@@ -9,6 +9,8 @@ import { mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { buildBundle } from "../content";
+import { drills } from "../content/drills";
+import { drillsSchema } from "../src/shared/drills";
 
 const remote = process.argv.includes("--remote");
 const flag = remote ? "--remote" : "--local";
@@ -48,6 +50,15 @@ for (const s of bundle.sentences) {
   statements.push(
     `INSERT INTO sentence (text, translation, requires_vocab, requires_concepts) VALUES ('${esc(s.text)}', '${esc(s.translation)}', '${esc(JSON.stringify(s.requiresVocab))}', '${esc(JSON.stringify(s.requiresConcepts))}') ` +
       `ON CONFLICT(text) DO UPDATE SET translation = excluded.translation, requires_vocab = excluded.requires_vocab, requires_concepts = excluded.requires_concepts;`,
+  );
+}
+
+// Rule drills are stateless content: rebuild them wholesale.
+statements.push("DELETE FROM rule_drill;");
+const parsedDrills = drillsSchema.parse(drills);
+for (const d of parsedDrills) {
+  statements.push(
+    `INSERT INTO rule_drill (id, title, mnemonic, concept_ids, choice, write) VALUES ('${esc(d.id)}', '${esc(d.title)}', '${esc(d.mnemonic)}', '${esc(JSON.stringify(d.conceptIds))}', '${esc(JSON.stringify(d.choice))}', '${esc(JSON.stringify(d.write))}');`,
   );
 }
 

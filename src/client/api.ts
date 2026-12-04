@@ -5,6 +5,25 @@ import type { WritingItem, WritingResult } from "../server/writing";
 import type { DueBucket } from "../server/stats";
 import type { BuilderCandidate } from "../server/builder";
 
+export type PracticeRule = { id: string; title: string; choiceCount: number; writeCount: number };
+
+export type PracticeItem =
+  | { itemId: string; kind: "choice"; es: string; options: string[]; answer: string; en: string }
+  | { itemId: string; kind: "write"; en: string };
+
+export type PracticeSession = {
+  id: string;
+  title: string;
+  mnemonic: string;
+  conceptIds: string[];
+  items: PracticeItem[];
+};
+
+export type PracticeSubmitResult = {
+  score: number;
+  results: { itemId: string; kind: string; expected: string; got: string; score: number }[];
+};
+
 async function request<T>(method: string, path: string, body?: unknown): Promise<T> {
   const r = await fetch(path, {
     method,
@@ -73,6 +92,15 @@ export const api = {
       "/api/builder/learn",
       { vocabId },
     ),
+  practiceRules: () => request<{ rules: PracticeRule[] }>("GET", "/api/practice"),
+  practiceSession: (id: string) => request<PracticeSession>("GET", `/api/practice/${id}`),
+  submitPractice: (
+    id: string,
+    body: {
+      choice: { itemId: string; chosen: string }[];
+      write: { itemId: string; text: string }[];
+    },
+  ) => request<PracticeSubmitResult>("POST", `/api/practice/${id}/submit`, body),
 };
 
 export type StatsPayload = {
