@@ -9,6 +9,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 const map = JSON.parse(readFileSync("content/drafts/source-map.json", "utf8"));
+const c1c2Map = JSON.parse(readFileSync("content/drafts/source-map-c1c2.json", "utf8"));
 const graphTs = readFileSync("content/graph.ts", "utf8");
 const lessonsTs = readFileSync("content/lessons.ts", "utf8");
 
@@ -39,12 +40,13 @@ const status = (id) =>
       : "⬜ needs authoring";
 
 const byBand = new Map();
-for (const n of map.nodes) {
+for (const n of [...map.nodes, ...c1c2Map.nodes]) {
   if (!byBand.has(n.band)) byBand.set(n.band, []);
   byBand.get(n.band).push(n);
 }
 
-lines.push(`**${authoredIds.size} of ${map.nodes.length + 6} concepts authored** (incl. the 6 v1 foundations).`);
+const totalDraft = map.nodes.length + c1c2Map.nodes.length;
+lines.push(`**${authoredIds.size} of ${totalDraft + 6} concepts authored** (incl. the 6 v1 foundations; ${c1c2Map.nodes.length} C1-C2 draft concepts mapped but not yet authored).`);
 lines.push("");
 for (const [band, nodes] of byBand) {
   lines.push(`## ${band}`);
@@ -71,7 +73,9 @@ lines.push(
 lines.push("");
 
 const done = map.nodes.filter((n) => status(n.id) === "✅ authored").length;
+const doneC1C2 = c1c2Map.nodes.filter((n) => status(n.id) === "✅ authored").length;
 writeFileSync("content/drafts/promotion-tracker.md", lines.join("\n"));
 console.log(
-  `promotion-tracker: ${done}/${map.nodes.length} draft concepts authored, wrote content/drafts/promotion-tracker.md`,
+  `promotion-tracker: ${done}/${map.nodes.length} A1-B2 draft concepts authored, ` +
+    `${doneC1C2}/${c1c2Map.nodes.length} C1-C2, wrote content/drafts/promotion-tracker.md`,
 );

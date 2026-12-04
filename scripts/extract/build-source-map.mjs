@@ -253,3 +253,173 @@ writeFileSync("content/drafts/source-map.json", JSON.stringify(out, null, 2) + "
 console.log(
   `source-map: ${out.counts.concepts} concepts (${nodes.length} new), ${out.counts.edges} edges, 126 units mapped`,
 );
+
+// ---------------------------------------------------------------------------
+// C1-C2 book (Gramática de uso del español C1-C2, 106 units). Same entry
+// shape; ids carry a c1- prefix so they can't collide with the A1-B2 graph.
+// The book revisits B1-B2 topics at a nuance level (values, register, less
+// regular patterns), so most prereqs chain within-band off a solid B1/B2
+// concept as the band's entry point.
+// ---------------------------------------------------------------------------
+
+const C1C2_BANDS = [
+  {
+    name: "Nouns & articles (C1)",
+    entries: [
+      { id: "c1-nouns-atypical", units: [1, 2], lvl: "C1", req: ["possessives"] },
+      { id: "c1-article-uses", units: [3], lvl: "C1" },
+      { id: "c1-article-value", units: [4, 5], lvl: "C1" },
+      { id: "c1-article-lo", units: [6], lvl: "C1" },
+    ],
+  },
+  {
+    name: "Determiners & adjectives (C1)",
+    entries: [
+      { id: "c1-demonstratives-values", units: [7, 8], lvl: "C1" },
+      { id: "c1-adjective-values", units: [9, 10], lvl: "C1" },
+      { id: "c1-modifiers", units: [11, 12], lvl: "C1" },
+      { id: "c1-possessives-lo-mio", units: [13], lvl: "C1" },
+      { id: "c1-distributives", units: [14], lvl: "C1" },
+    ],
+  },
+  {
+    name: "Pronouns (C1)",
+    entries: [
+      { id: "c1-pronoun-values", units: [15], lvl: "C1", req: ["prepositional-pronouns"] },
+      { id: "c1-object-pronouns-values", units: [16, 17], lvl: "C1" },
+      { id: "c1-reflexive-values", units: [18, 19], lvl: "C1" },
+      { id: "c1-se-constructions", units: [20, 21], lvl: "C1" },
+    ],
+  },
+  {
+    name: "Relative & interrogative (C1)",
+    entries: [
+      { id: "c1-relative-clauses", units: [22, 23, 24], lvl: "C1", req: ["relative-clauses"] },
+      { id: "c1-interrogatives-values", units: [25, 26], lvl: "C1" },
+      { id: "c1-exclamatives", units: [27, 28, 29], lvl: "C1" },
+    ],
+  },
+  {
+    name: "Adverbs (C1)",
+    entries: [
+      { id: "c1-mente-adverbs", units: [30, 31], lvl: "C1", req: ["manner-adverbs"] },
+    ],
+  },
+  {
+    name: "Verb tenses (C1)",
+    entries: [
+      { id: "c1-ser-estar-values", units: [32], lvl: "C1", req: ["estar-progressive"] },
+      { id: "c1-present-values", units: [33, 34, 35, 36], lvl: "C1" },
+      { id: "c1-progressives", units: [38], lvl: "C1" },
+      { id: "c1-past-system", units: [39, 40, 41, 42], lvl: "C1" },
+      { id: "c1-pluscuamperfecto-values", units: [43], lvl: "C1" },
+      { id: "c1-duration-expressions", units: [37, 44], lvl: "C1" },
+      { id: "c1-future-values", units: [45, 46, 47, 48], lvl: "C1" },
+      { id: "c1-conditional-values", units: [49, 50, 51], lvl: "C1" },
+    ],
+  },
+  {
+    name: "Imperative (C1)",
+    entries: [
+      { id: "c1-imperative-values", units: [52, 53, 54, 55, 56], lvl: "C1", req: ["commands-pronouns"] },
+    ],
+  },
+  {
+    name: "Subjunctive (C1)",
+    entries: [
+      { id: "c1-wish-formulas", units: [57], lvl: "C1", req: ["indicative-vs-subjunctive"] },
+      { id: "c1-subjunctive-values", units: [58, 59, 60], lvl: "C1" },
+      { id: "c1-opinion-moods", units: [61, 64, 67], lvl: "C1" },
+      { id: "c1-imperfect-subjunctive-values", units: [62, 63], lvl: "C1" },
+      { id: "c1-compound-subjunctive", units: [65, 66, 68, 69], lvl: "C2" },
+      { id: "c1-subjunctive-future-value", units: [70], lvl: "C1" },
+    ],
+  },
+  {
+    name: "Non-finite forms (C1)",
+    entries: [
+      { id: "c1-infinitive-compound", units: [71], lvl: "C1", req: ["infinitive-uses"] },
+      { id: "c1-infinitive-constructions", units: [72, 73, 74, 78], lvl: "C1" },
+      { id: "c1-infinitive-prepositions", units: [75, 76, 77], lvl: "C1" },
+      { id: "c1-participle-values", units: [79, 80], lvl: "C1" },
+      { id: "c1-gerund-values", units: [81, 82], lvl: "C1" },
+    ],
+  },
+  {
+    name: "Subordinate clauses (C1)",
+    entries: [
+      { id: "c1-relatives-advanced", units: [83, 84], lvl: "C1", req: ["time-clauses"] },
+      { id: "c1-time-clauses", units: [85, 86], lvl: "C1" },
+      { id: "c1-place-manner-clauses", units: [87], lvl: "C1" },
+      { id: "c1-cause-clauses", units: [88, 89], lvl: "C1" },
+      { id: "c1-consequence-clauses", units: [90, 91, 92], lvl: "C1" },
+      { id: "c1-purpose-clauses", units: [93], lvl: "C1" },
+      { id: "c1-conditionals", units: [94, 95, 96, 97, 98], lvl: "C2" },
+      { id: "c1-concession-clauses", units: [99, 100, 101], lvl: "C1" },
+      { id: "c1-comparative-clauses", units: [102, 103], lvl: "C1" },
+    ],
+  },
+  {
+    name: "Reported speech (C1)",
+    entries: [
+      { id: "c1-reported-speech", units: [104, 105, 106], lvl: "C1", req: ["reported-requests"] },
+    ],
+  },
+];
+
+const c1c2Nodes = [];
+const c1c2Edges = [];
+const c1c2UnitToConcept = new Map();
+
+for (const band of C1C2_BANDS) {
+  let prev = null;
+  for (const e of band.entries) {
+    const req = e.req ?? (prev ? [prev] : []);
+    c1c2Nodes.push({ id: e.id, units: e.units, level: e.lvl, band: band.name, requires: req });
+    for (const r of req) c1c2Edges.push({ from: r, to: e.id });
+    for (const u of e.units) {
+      if (c1c2UnitToConcept.has(u)) {
+        console.error(`c1-c2 unit ${u} mapped twice (${c1c2UnitToConcept.get(u)}, ${e.id})`);
+        process.exit(1);
+      }
+      c1c2UnitToConcept.set(u, e.id);
+    }
+    prev = e.id;
+  }
+}
+
+const c1c2Missing = [];
+for (let u = 1; u <= 106; u++) if (!c1c2UnitToConcept.has(u)) c1c2Missing.push(u);
+if (c1c2Missing.length) {
+  console.error(`c1-c2 unmapped units: ${c1c2Missing.join(", ")}`);
+  process.exit(1);
+}
+
+// Cross-check edges point at real nodes (own nodes + the A1-B2 graph they
+// hang off of).
+const c1c2Ids = new Set([
+  ...Object.keys(EXISTING),
+  ...nodes.map((n) => n.id),
+  ...c1c2Nodes.map((n) => n.id),
+]);
+for (const e of c1c2Edges) {
+  if (!c1c2Ids.has(e.from) || !c1c2Ids.has(e.to)) {
+    console.error(`bad c1-c2 edge ${JSON.stringify(e)}`);
+    process.exit(1);
+  }
+}
+
+const c1c2Out = {
+  generatedFrom: "content/extracted/gramatica-c1c2/units.json",
+  status: "draft",
+  counts: { concepts: c1c2Nodes.length, edges: c1c2Edges.length, unitsMapped: 106 },
+  bands: C1C2_BANDS.map((b) => b.name),
+  nodes: c1c2Nodes,
+  edges: c1c2Edges,
+  unitToConcept: Object.fromEntries(c1c2UnitToConcept),
+};
+
+writeFileSync("content/drafts/source-map-c1c2.json", JSON.stringify(c1c2Out, null, 2) + "\n");
+console.log(
+  `source-map-c1c2: ${c1c2Nodes.length} concepts, ${c1c2Edges.length} edges, 106 units mapped`,
+);

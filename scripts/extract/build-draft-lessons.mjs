@@ -11,10 +11,15 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 const map = JSON.parse(readFileSync("content/drafts/source-map.json", "utf8"));
-const units = JSON.parse(
+const c1c2Map = JSON.parse(readFileSync("content/drafts/source-map-c1c2.json", "utf8"));
+const a1b2Units = JSON.parse(
   readFileSync("content/extracted/gramatica-a1b2/units.json", "utf8"),
 );
-const byUnit = new Map(units.map((u) => [u.unit, u]));
+const c1c2Units = JSON.parse(
+  readFileSync("content/extracted/gramatica-c1c2/units.json", "utf8"),
+);
+const byUnitA1B2 = new Map(a1b2Units.map((u) => [u.unit, u]));
+const byUnitC1C2 = new Map(c1c2Units.map((u) => [u.unit, u]));
 
 // Theory page ≈ first page of the unit; keep a bounded excerpt.
 const excerpt = (text, max = 3500) => {
@@ -25,25 +30,31 @@ const excerpt = (text, max = 3500) => {
 };
 
 const drafts = [];
-for (const node of map.nodes) {
-  const sources = node.units.map((n) => {
-    const u = byUnit.get(n);
-    return {
-      unit: n,
-      title: u?.title ?? "",
-      topic: u?.topic ?? "",
-      bookPage: u?.bookPage ?? null,
-      excerpt: u ? excerpt(u.text) : null,
-    };
-  });
-  drafts.push({
-    conceptId: node.id,
-    status: "needs-authoring",
-    level: node.level,
-    band: node.band,
-    requires: node.requires,
-    sources,
-  });
+for (const [sourceMap, byUnit, sourceLabel] of [
+  [map, byUnitA1B2, "gramatica-a1b2"],
+  [c1c2Map, byUnitC1C2, "gramatica-c1c2"],
+]) {
+  for (const node of sourceMap.nodes) {
+    const sources = node.units.map((n) => {
+      const u = byUnit.get(n);
+      return {
+        unit: n,
+        title: u?.title ?? "",
+        topic: u?.topic ?? "",
+        bookPage: u?.bookPage ?? null,
+        excerpt: u ? excerpt(u.text) : null,
+      };
+    });
+    drafts.push({
+      conceptId: node.id,
+      status: "needs-authoring",
+      level: node.level,
+      band: node.band,
+      book: sourceLabel,
+      requires: node.requires,
+      sources,
+    });
+  }
 }
 
 // Existing v1 concepts (content/graph.ts) are handled at promotion time;
