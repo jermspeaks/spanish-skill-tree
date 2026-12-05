@@ -42,6 +42,7 @@ export type ReaderGloss = {
   translation: string;
   vocabId: number;
   state: number | null;
+  gender?: string | null;
   approximate: boolean;
 } | null;
 
@@ -52,6 +53,14 @@ export type ReaderStoryText = {
   level: string;
   title: string;
   chapters: ReaderChapter[];
+};
+
+/** Dictionary lookup result for the add-word flow. */
+export type LookupResult = {
+  source: "dictionary" | "wiktionary" | "ai" | "none";
+  term: string;
+  gender: "m" | "f" | null;
+  entries: { pos: string; gloss: string }[];
 };
 
 export type PracticeRule = { id: string; title: string; choiceCount: number; writeCount: number };
@@ -94,6 +103,7 @@ export const api = {
     term: string;
     translation: string;
     partOfSpeech?: string;
+    gender?: "m" | "f" | null;
     exampleSentence?: string;
     tags?: string[];
   }) => request<{ id: number }>("POST", "/api/vocabulary", body),
@@ -161,6 +171,13 @@ export const api = {
   readersGloss: (token: string) => request<{ gloss: ReaderGloss }>("POST", "/api/readers/gloss", { token }),
   readersProgress: (storyId: string, chapter: number) =>
     request<{ saved: boolean }>("POST", "/api/readers/progress", { storyId, chapter }),
+  lookup: (term: string) =>
+    request<LookupResult>(
+      "GET",
+      `/api/dictionary/lookup?term=${encodeURIComponent(term)}`,
+    ),
+  translateSentences: (sentences: string[]) =>
+    request<{ translations: string[] }>("POST", "/api/reading/translate", { sentences }),
 };
 
 /** Static story asset — fetched outside `request` and validated with zod. */

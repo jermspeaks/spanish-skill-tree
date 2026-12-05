@@ -19,6 +19,14 @@ function esc(value: string): string {
   return value.replace(/'/g, "''");
 }
 
+/** Noun gender from the article in the seed term ("el libro" → m). SQL literal. */
+function genderOf(term: string, pos: string): string {
+  if (pos !== "noun") return "NULL";
+  const m = term.match(/^(el|los|la|las)\s/i);
+  if (!m) return "NULL";
+  return m[1].toLowerCase().startsWith("la") ? "'f'" : "'m'";
+}
+
 const bundle = buildBundle();
 
 const statements: string[] = [];
@@ -41,8 +49,8 @@ for (const e of bundle.edges) {
 
 for (const v of bundle.vocab) {
   statements.push(
-    `INSERT INTO vocabulary (term, translation, part_of_speech, example_sentence, tags, added_at) VALUES ('${esc(v.term)}', '${esc(v.translation)}', '${esc(v.partOfSpeech)}', '${esc(v.exampleSentence)}', '${esc(JSON.stringify(v.tags))}', ${Date.now()}) ` +
-      `ON CONFLICT(term) DO UPDATE SET translation = excluded.translation, part_of_speech = excluded.part_of_speech, example_sentence = excluded.example_sentence, tags = excluded.tags;`,
+    `INSERT INTO vocabulary (term, translation, part_of_speech, example_sentence, tags, gender, added_at) VALUES ('${esc(v.term)}', '${esc(v.translation)}', '${esc(v.partOfSpeech)}', '${esc(v.exampleSentence)}', '${esc(JSON.stringify(v.tags))}', ${genderOf(v.term, v.partOfSpeech)}, ${Date.now()}) ` +
+      `ON CONFLICT(term) DO UPDATE SET translation = excluded.translation, part_of_speech = excluded.part_of_speech, example_sentence = excluded.example_sentence, tags = excluded.tags, gender = excluded.gender;`,
   );
 }
 

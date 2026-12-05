@@ -22,6 +22,8 @@ export type VocabKnowledge = {
   due: number | null;
   /** part of speech, or null — verbs get full conjugated-form indexing */
   pos?: string | null;
+  /** noun gender (m / f), or null */
+  gender?: string | null;
 };
 
 export type Gloss = {

@@ -11,6 +11,7 @@ const vocabRowSchema = z.object({
   term: z.string(),
   translation: z.string(),
   part_of_speech: z.string().nullable(),
+  gender: z.string().nullable(),
   example_sentence: z.string().nullable(),
   tags: z.string(),
 });
@@ -48,6 +49,7 @@ function toEntry(r: z.infer<typeof joinedRowSchema>): VocabEntry {
     term: r.term,
     translation: r.translation,
     partOfSpeech: r.part_of_speech,
+    gender: r.gender,
     exampleSentence: r.example_sentence,
     tags: JSON.parse(r.tags),
     card,
@@ -55,7 +57,7 @@ function toEntry(r: z.infer<typeof joinedRowSchema>): VocabEntry {
 }
 
 const JOIN_SELECT = `
-  SELECT v.id, v.term, v.translation, v.part_of_speech, v.example_sentence, v.tags,
+  SELECT v.id, v.term, v.translation, v.part_of_speech, v.gender, v.example_sentence, v.tags,
          s.vocab_id, s.due, s.stability, s.difficulty, s.elapsed_days,
          s.scheduled_days, s.reps, s.lapses, s.state, s.last_review, s.uses_count
   FROM vocabulary v
@@ -85,6 +87,7 @@ const addBodySchema = z.object({
   term: z.string().min(1),
   translation: z.string().min(1),
   partOfSpeech: z.string().optional(),
+  gender: z.enum(["m", "f"]).nullable().optional(),
   exampleSentence: z.string().optional(),
   tags: z.array(z.string()).default([]),
 });
@@ -104,12 +107,13 @@ vocabRoutes.post("/api/vocabulary", async (c) => {
 
   const inserted = await db
     .prepare(
-      "INSERT INTO vocabulary (term, translation, part_of_speech, example_sentence, tags, added_at) VALUES (?, ?, ?, ?, ?, ?)",
+      "INSERT INTO vocabulary (term, translation, part_of_speech, gender, example_sentence, tags, added_at) VALUES (?, ?, ?, ?, ?, ?, ?)",
     )
     .bind(
       body.term,
       body.translation,
       body.partOfSpeech ?? null,
+      body.gender ?? null,
       body.exampleSentence ?? null,
       JSON.stringify(body.tags),
       Date.now(),

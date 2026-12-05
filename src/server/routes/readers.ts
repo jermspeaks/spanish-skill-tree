@@ -31,13 +31,14 @@ const vocabRowSchema = z.object({
   state: z.number().nullable(),
   due: z.number().nullable(),
   pos: z.string().nullable().optional(),
+  gender: z.string().nullable().optional(),
 });
 
 /** Full dictionary state for the lemma index + coverage. */
 async function loadVocab(db: Env["DB"]): Promise<VocabKnowledge[]> {
   const res = await db
     .prepare(
-      `SELECT v.id, v.term, v.translation, v.part_of_speech AS pos, s.state, s.due
+      `SELECT v.id, v.term, v.translation, v.part_of_speech AS pos, v.gender, s.state, s.due
        FROM vocabulary v LEFT JOIN vocab_card_state s ON s.vocab_id = v.id`,
     )
     .all();

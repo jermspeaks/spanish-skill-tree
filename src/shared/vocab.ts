@@ -13,6 +13,8 @@ export type VocabEntry = {
   term: string;
   translation: string;
   partOfSpeech: string | null;
+  /** noun gender: m / f / null */
+  gender: string | null;
   exampleSentence: string | null;
   tags: string[];
   card: VocabCardState | null;

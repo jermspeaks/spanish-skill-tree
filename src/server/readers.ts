@@ -199,9 +199,22 @@ export type Gloss = {
   vocabId: number;
   /** card state (null if the word has no card yet) */
   state: number | null;
+  /** noun gender (m / f) when known */
+  gender?: string | null;
   /** true when matched only fuzzily (inflected form against citation form) */
   approximate: boolean;
 };
+
+function toGloss(v: VocabKnowledge, approximate: boolean): Gloss {
+  return {
+    term: v.term,
+    translation: v.translation,
+    vocabId: v.id,
+    state: v.state,
+    gender: v.gender ?? null,
+    approximate,
+  };
+}
 
 /**
  * Resolve one display token to a dictionary entry.
@@ -216,18 +229,15 @@ export function resolveLemma(token: string, index: LemmaIndex): Gloss | null {
   const sup = SUPPLETIVE[norm];
   if (sup) {
     const v = lemmaToVocab(index, sup);
-    if (v) return { term: v.term, translation: v.translation, vocabId: v.id, state: v.state, approximate: true };
+    if (v) return toGloss(v, true);
   }
 
   const exact = index.byTerm.get(norm);
-  if (exact) {
-    return { term: exact.term, translation: exact.translation, vocabId: exact.id, state: exact.state, approximate: false };
-  }
+  if (exact) return toGloss(exact, false);
 
   const tokenExact = index.byToken.get(norm);
   if (tokenExact && tokenExact.length === 1) {
-    const v = tokenExact[0];
-    return { term: v.term, translation: v.translation, vocabId: v.id, state: v.state, approximate: false };
+    return toGloss(tokenExact[0], false);
   }
   if (tokenExact && tokenExact.length > 1) {
     // Two terms share this content token — prefer the nearest citation form.
@@ -239,14 +249,12 @@ export function resolveLemma(token: string, index: LemmaIndex): Gloss | null {
             Math.abs(normalizeToken(b.term).length - norm.length) ||
           a.term.localeCompare(b.term),
       )[0];
-    return { term: best.term, translation: best.translation, vocabId: best.id, state: best.state, approximate: false };
+    return toGloss(best, false);
   }
 
   // Engine-generated inflected form (conjugations, plurals).
   const form = index.forms.get(norm);
-  if (form) {
-    return { term: form.term, translation: form.translation, vocabId: form.id, state: form.state, approximate: true };
-  }
+  if (form) return toGloss(form, true);
 
   // -mente adverbs resolve to their base adjective (rápidamente → rápido).
   if (norm.endsWith("mente") && norm.length > 8) {
@@ -291,6 +299,7 @@ export function resolveLemma(token: string, index: LemmaIndex): Gloss | null {
     translation: best.vocab.translation,
     vocabId: best.vocab.id,
     state: best.vocab.state,
+    gender: best.vocab.gender ?? null,
     approximate: true,
   };
 }

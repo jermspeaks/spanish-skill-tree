@@ -93,7 +93,10 @@ export function DictionaryPage() {
                   : due.toLocaleDateString();
             return (
               <tr key={v.id}>
-                <td className="term">{v.term}</td>
+                <td className="term">
+                  {v.term}
+                  {v.gender && <span className="dict-gender">{v.gender === "f" ? " ♀" : " ♂"}</span>}
+                </td>
                 <td>{v.translation}</td>
                 <td>
                   {v.card ? (

@@ -11,6 +11,7 @@ import { builderRoutes } from "./routes/builder";
 import { practiceRoutes } from "./routes/practice";
 import { conjugateRoutes } from "./routes/conjugate";
 import { readersRoutes } from "./routes/readers";
+import { dictionaryRoutes } from "./routes/dictionary";
 
 const app = new Hono<AppEnv>();
 
@@ -27,6 +28,7 @@ app.route("/", builderRoutes);
 app.route("/", practiceRoutes);
 app.route("/", conjugateRoutes);
 app.route("/", readersRoutes);
+app.route("/", dictionaryRoutes);
 
 app.get("/api/health", (c) => {
   return c.json({ ok: true, service: "spanish-star-path", ts: Date.now() });

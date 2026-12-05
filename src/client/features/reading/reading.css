@@ -255,6 +255,94 @@
   background: #2a3142;
 }
 
+/* Sentence: tap the open space for a translation, revealed only on ask */
+.reader-sentence {
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.reader-sentence:hover {
+  background: rgba(42, 49, 66, 0.55);
+}
+
+.reader-sentence.translating {
+  opacity: 0.55;
+}
+
+.reader-translation {
+  display: block;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: #8f97ab;
+  margin-top: -0.4rem;
+}
+
+/* Gender chip in glosses and the add-word row */
+.gender-chip {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #ffd75e;
+  border: 1px solid #4a5266;
+  border-radius: 6px;
+  padding: 0 0.35rem;
+  margin-right: 0.4rem;
+}
+
+.add-word-row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.pos-select {
+  background: #1a1f2c;
+  color: #dfe3ec;
+  border: 1px solid #2a3142;
+  border-radius: 8px;
+  padding: 0.4rem 0.5rem;
+}
+
+.gender-toggle {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.gender-btn {
+  background: #1a1f2c;
+  color: #8f97ab;
+  border: 1px solid #2a3142;
+  border-radius: 8px;
+  padding: 0.35rem 0.7rem;
+  cursor: pointer;
+}
+
+.gender-btn.on {
+  color: #ffd75e;
+  border-color: #ffd75e;
+}
+
+/* Wiktionary / dictionary suggestion chips */
+.gloss-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.gloss-chip {
+  background: #1a1f2c;
+  color: #cfd6e4;
+  border: 1px solid #2a3142;
+  border-radius: 999px;
+  padding: 0.25rem 0.7rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.gloss-chip:hover {
+  border-color: #ffd75e;
+}
+
 .reader-nav {
   display: flex;
   gap: 0.6rem;

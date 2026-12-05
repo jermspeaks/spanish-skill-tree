@@ -105,3 +105,9 @@
     font-size: 1rem;
   }
 }
+
+.dict-gender {
+  margin-left: 0.35rem;
+  font-size: 0.8rem;
+  color: #8f97ab;
+}
