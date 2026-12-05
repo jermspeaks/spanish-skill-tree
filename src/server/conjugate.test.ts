@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   conjugate,
+  acceptedAlternates,
   isThirdPersonOnly,
   reflexiveBase,
   selectConjugationSession,
@@ -82,26 +83,32 @@ describe("irregular verbs", () => {
 
 describe("imperfect subjunctive (derived from the preterite)", () => {
   it("conjugates -ra forms for regulars and irregulars", () => {
-    expect(conjugate("hablar", "imperfectSubjunctiveRa", "yo")).toBe("hablara");
-    expect(conjugate("hablar", "imperfectSubjunctiveRa", "nosotros")).toBe("habláramos");
-    expect(conjugate("hablar", "imperfectSubjunctiveRa", "ellos")).toBe("hablaran");
-    expect(conjugate("tener", "imperfectSubjunctiveRa", "tu")).toBe("tuvieras");
-    expect(conjugate("tener", "imperfectSubjunctiveRa", "nosotros")).toBe("tuviéramos");
-    expect(conjugate("hacer", "imperfectSubjunctiveRa", "el")).toBe("hiciera");
-    expect(conjugate("dormir", "imperfectSubjunctiveRa", "el")).toBe("durmiera");
-    expect(conjugate("pedir", "imperfectSubjunctiveRa", "ellos")).toBe("pidieran");
-    expect(conjugate("decir", "imperfectSubjunctiveRa", "nosotros")).toBe("dijéramos");  });
+    expect(conjugate("hablar", "imperfectSubjunctive", "yo")).toBe("hablara");
+    expect(conjugate("hablar", "imperfectSubjunctive", "nosotros")).toBe("habláramos");
+    expect(conjugate("hablar", "imperfectSubjunctive", "ellos")).toBe("hablaran");
+    expect(conjugate("tener", "imperfectSubjunctive", "tu")).toBe("tuvieras");
+    expect(conjugate("tener", "imperfectSubjunctive", "nosotros")).toBe("tuviéramos");
+    expect(conjugate("hacer", "imperfectSubjunctive", "el")).toBe("hiciera");
+    expect(conjugate("dormir", "imperfectSubjunctive", "el")).toBe("durmiera");
+    expect(conjugate("pedir", "imperfectSubjunctive", "ellos")).toBe("pidieran");
+    expect(conjugate("decir", "imperfectSubjunctive", "nosotros")).toBe("dijéramos");
+  });
 
-  it("conjugates -se forms with the same stems", () => {
-    expect(conjugate("hablar", "imperfectSubjunctiveSe", "el")).toBe("hablase");
-    expect(conjugate("hablar", "imperfectSubjunctiveSe", "nosotros")).toBe("hablásemos");
-    expect(conjugate("tener", "imperfectSubjunctiveSe", "tu")).toBe("tuvieses");
-    expect(conjugate("ser", "imperfectSubjunctiveSe", "vosotros")).toBe("fueseis");
-    expect(conjugate("estar", "imperfectSubjunctiveSe", "yo")).toBe("estuviese");
+  it("accepts the -se variant as an alternate", () => {
+    expect(acceptedAlternates("hablar", "imperfectSubjunctive", "el")).toEqual(["hablase"]);
+    expect(acceptedAlternates("hablar", "imperfectSubjunctive", "nosotros")).toEqual([
+      "hablásemos",
+    ]);
+    expect(acceptedAlternates("ser", "imperfectSubjunctive", "vosotros")).toEqual(["fueseis"]);
+    expect(acceptedAlternates("estar", "imperfectSubjunctive", "yo")).toEqual(["estuviese"]);
+    expect(acceptedAlternates("hablar", "present", "yo")).toEqual([]);
   });
 
   it("keeps the reflexive pronoun", () => {
-    expect(conjugate("levantarse", "imperfectSubjunctiveRa", "yo")).toBe("me levantara");
+    expect(conjugate("levantarse", "imperfectSubjunctive", "yo")).toBe("me levantara");
+    expect(acceptedAlternates("levantarse", "imperfectSubjunctive", "yo")).toEqual([
+      "me levantase",
+    ]);
   });
 });
 
@@ -139,6 +146,33 @@ describe("imperatives", () => {
     expect(conjugate("tener", "negativeImperative", "el")).toBe("no tenga");
     expect(conjugate("levantarse", "negativeImperative", "tu")).toBe("no te levantes");
     expect(conjugate("acostarse", "negativeImperative", "nosotros")).toBe("no nos acostemos");
+  });
+
+  it("attaches reflexive pronouns with stress-preserving accents", () => {
+    expect(conjugate("levantarse", "imperative", "tu")).toBe("levántate");
+    expect(conjugate("ducharse", "imperative", "tu")).toBe("dúchate");
+    expect(conjugate("acostarse", "imperative", "tu")).toBe("acuéstate");
+    expect(conjugate("sentarse", "imperative", "tu")).toBe("siéntate");
+    expect(conjugate("despertarse", "imperative", "tu")).toBe("despiértate");
+    expect(conjugate("lavarse", "imperative", "tu")).toBe("lávate");
+    expect(conjugate("acostarse", "imperative", "el")).toBe("acuéstese");
+    expect(conjugate("levantarse", "imperative", "ellos")).toBe("levántense");
+    expect(conjugate("sentarse", "imperative", "nosotros")).toBe("sentémosnos");
+    expect(conjugate("acostarse", "imperative", "nosotros")).toBe("acostémosnos");
+    expect(conjugate("levantarse", "imperative", "vosotros")).toBe("levantaos");
+    expect(conjugate("ducharse", "imperative", "vosotros")).toBe("duchaos");
+  });
+
+  it("monosyllabic and diacritic imperatives lose no accent placement", () => {
+    expect(conjugate("hacerse", "imperative", "tu")).toBe("hazte");
+    expect(conjugate("ponerse", "imperative", "tu")).toBe("ponte");
+    expect(conjugate("irse", "imperative", "tu")).toBe("vete");
+    expect(conjugate("darse", "imperative", "el")).toBe("dese");
+  });
+
+  it("uses vamos for the nosotros imperative of ir", () => {
+    expect(conjugate("ir", "imperative", "nosotros")).toBe("vamos");
+    expect(conjugate("irse", "imperative", "nosotros")).toBe("vámonos");
   });
 });
 

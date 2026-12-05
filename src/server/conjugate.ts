@@ -16,8 +16,7 @@ export type Tense =
   | "future"
   | "conditional"
   | "presentSubjunctive"
-  | "imperfectSubjunctiveRa"
-  | "imperfectSubjunctiveSe"
+  | "imperfectSubjunctive"
   | "imperative"
   | "negativeImperative"
   | "presentPerfect"
@@ -297,13 +296,11 @@ export function conjugate(verb: string, tense: Tense, person: Person): string {
   }
 
   // Imperfect subjunctive is derived from the preterite — no data tables.
-  if (tense === "imperfectSubjunctiveRa" || tense === "imperfectSubjunctiveSe") {
+  // Canonical form is -ra (dominant in Latin America); -se is accepted too
+  // (see acceptedAlternates).
+  if (tense === "imperfectSubjunctive") {
     const base = reflexiveBase(verb) ?? verb;
-    const form = imperfectSubjunctive(
-      base,
-      tense === "imperfectSubjunctiveRa" ? "ra" : "se",
-      person,
-    );
+    const form = imperfectSubjunctive(base, "ra", person);
     const refl = reflexiveBase(verb);
     return refl ? `${REFLEXIVE_PRONOUN[person]} ${form}` : form;
   }
@@ -375,22 +372,67 @@ const TU_IMPERATIVE: Record<string, string> = {
   salir: "sal", ser: "sé", ir: "ve", venir: "ven",
 };
 
+/** Diacritic-marked monosyllables lose their accent when a pronoun attaches. */
+const DIACRITIC_IMPERATIVES = new Set(["sé", "dé"]);
+
+/**
+ * Attach a reflexive pronoun to an affirmative imperative form, keeping
+ * the original stress: the written accent lands on the stressed vowel,
+ * which is the last vowel of the form's penultimate syllable.
+ *
+ * Vowel runs are split into syllable nuclei: diphthongs (ue, ie, oi —
+ * one weak + one strong) accent their strong vowel; strong+strong runs
+ * are hiatus and split (sea → séase). Monosyllables take no accent
+ * (hazte, vente, tente); diacritics drop (dese, sete); vosotros drops
+ * the -d (levantaos) and accents only -id stems (dormíos).
+ */
+export function attachReflexiveImperative(form: string, pronoun: string): string {
+  if (pronoun === "os") {
+    const stem = form.endsWith("d") ? form.slice(0, -1) : form;
+    if (stem.endsWith("i")) return `${stem.slice(0, -1)}íos`;
+    return `${stem}os`;
+  }
+  if (DIACRITIC_IMPERATIVES.has(form)) {
+    return `${form.slice(0, -1)}e${pronoun}`;
+  }
+  const runs = [...form.matchAll(/[aeiouáéíóúü]+/g)];
+  if (runs.length < 2) return form + pronoun;
+  if (/[áéíóú]/.test(form)) return form + pronoun; // stress already marked (estése)
+  const penult = runs[runs.length - 2][0];
+  const strong = penult.match(/[aeoáéíó]/);
+  const nucleus = strong ? strong[0] : penult[penult.length - 1];
+  const accented = nucleus.replace(/[aeoiu]/, (c) => ({ a: "á", e: "é", i: "í", o: "ó", u: "ú" })[c] ?? c);
+  const start = runs[runs.length - 2].index ?? 0;
+  return (
+    form.slice(0, start + penult.indexOf(nucleus)) +
+    accented +
+    form.slice(start + penult.indexOf(nucleus) + 1) +
+    pronoun
+  );
+}
+
 function imperativeForm(verb: string, person: Person): string {
   const base = reflexiveBase(verb) ?? verb;
+  const refl = reflexiveBase(verb);
   let form: string;
   if (person === "tu") {
     form = TU_IMPERATIVE[base] ?? conjugate(base, "present", "el");
   } else if (person === "el" || person === "ellos" || person === "nosotros") {
-    // usted / ustedes / nosotros come from the present subjunctive.
-    form = conjugate(base, "presentSubjunctive", person);
+    // usted / ustedes / nosotros come from the present subjunctive,
+    // except ir (vamos, not vayamos; reflexive vámonos elides the -os).
+    if (base === "ir" && person === "nosotros") {
+      if (refl) return "vámonos"; // pronoun already included
+      form = "vamos";
+    } else {
+      form = conjugate(base, "presentSubjunctive", person);
+    }
   } else {
     // vosotros: infinitive minus -r plus -d (hablad, tened, sed, id).
     form = `${base.slice(0, -1)}d`;
   }
-  const refl = reflexiveBase(verb);
-  // Affirmative reflexives attach the pronoun (accent handling deferred;
-  // they're excluded from sessions) — negative ones keep it separate.
-  return refl ? `${REFLEXIVE_PRONOUN[person]} ${form}` : form;
+  // Affirmative reflexives attach the pronoun with stress-preserving
+  // accents (levántate, siéntense, vámonos); negative ones keep it first.
+  return refl ? attachReflexiveImperative(form, REFLEXIVE_PRONOUN[person]) : form;
 }
 
 /** Irregular past participles; everything else is -ado/-ido. */
@@ -451,8 +493,7 @@ export const TENSE_CONCEPT: Record<Tense, string> = {
   future: "future-simple",
   conditional: "conditional-simple",
   presentSubjunctive: "subjunctive-regular",
-  imperfectSubjunctiveRa: "imperfect-subjunctive",
-  imperfectSubjunctiveSe: "imperfect-subjunctive",
+  imperfectSubjunctive: "imperfect-subjunctive",
   imperative: "tu-commands",
   negativeImperative: "tu-commands",
   presentPerfect: "present-perfect",
@@ -472,8 +513,7 @@ export const TENSE_EN: Record<Tense, string> = {
   future: "future",
   conditional: "conditional",
   presentSubjunctive: "present subjunctive",
-  imperfectSubjunctiveRa: "imperfect subjunctive (-ra)",
-  imperfectSubjunctiveSe: "imperfect subjunctive (-se)",
+  imperfectSubjunctive: "imperfect subjunctive",
   imperative: "imperative",
   negativeImperative: "negative imperative",
   presentPerfect: "present perfect",
@@ -488,11 +528,25 @@ export const TENSE_EN: Record<Tense, string> = {
 
 export const TENSES: Tense[] = [
   "present", "preterite", "imperfect", "future", "conditional", "presentSubjunctive",
-  "imperfectSubjunctiveRa", "imperfectSubjunctiveSe", "imperative", "negativeImperative",
+  "imperfectSubjunctive", "imperative", "negativeImperative",
   "presentPerfect", "pastPerfect", "futurePerfect", "conditionalPerfect",
   "presentPerfectSubjunctive", "pastPerfectSubjunctive",
   "presentProgressive", "pastProgressive",
 ];
+
+/**
+ * Additional accepted answers beyond conjugate()'s canonical form —
+ * the imperfect subjunctive is drilled as one tense but both -ra and
+ * -se variants are correct Spanish.
+ */
+export function acceptedAlternates(verb: string, tense: Tense, person: Person): string[] {
+  if (tense === "imperfectSubjunctive") {
+    const base = reflexiveBase(verb) ?? verb;
+    const form = imperfectSubjunctive(base, "se", person);
+    return [reflexiveBase(verb) ? `${REFLEXIVE_PRONOUN[person]} ${form}` : form];
+  }
+  return [];
+}
 
 /**
  * Sample a conjugation session: unique verbs, one (tense, person) each,

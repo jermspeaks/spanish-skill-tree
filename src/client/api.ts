@@ -18,11 +18,11 @@ export type ConjugateItem = {
 
 export type ConjugateSession = { items: ConjugateItem[]; availableTenses: string[] };
 
-export type ConjugateCheck = { expected: string; score: number };
+export type ConjugateCheck = { expected: string; alsoAccepted?: string[]; score: number };
 
 export type ConjugateComplete = {
   score: number;
-  results: { verb: string; tense: string; person: string; expected: string; text: string; score: number }[];
+  results: { verb: string; tense: string; person: string; expected: string; alsoAccepted?: string[]; text: string; score: number }[];
 };
 
 export type ReaderStorySummary = {
@@ -160,8 +160,11 @@ export const api = {
       write: { itemId: string; text: string }[];
     },
   ) => request<PracticeSubmitResult>("POST", `/api/practice/${id}/submit`, body),
-  conjugateSession: (limit = 12) =>
-    request<ConjugateSession>("GET", `/api/conjugate/session?limit=${limit}`),
+  conjugateSession: (limit = 12, tenses: string[] = []) =>
+    request<ConjugateSession>(
+      "GET",
+      `/api/conjugate/session?limit=${limit}${tenses.length > 0 ? `&tenses=${tenses.join(",")}` : ""}`,
+    ),
   conjugateCheck: (body: { verb: string; tense: string; person: string; text: string }) =>
     request<ConjugateCheck>("POST", "/api/conjugate/check", body),
   conjugateComplete: (

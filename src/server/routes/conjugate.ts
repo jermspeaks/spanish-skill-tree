@@ -3,6 +3,7 @@ import { z } from "zod";
 import type { AppEnv } from "../middleware/access";
 import { gradeAnswer } from "../grade";
 import {
+  acceptedAlternates,
   conjugate,
   isThirdPersonOnly,
   IMPERATIVE_PERSONS,
@@ -61,15 +62,21 @@ conjugateRoutes.get("/api/conjugate/session", async (c) => {
   const mastered = new Set(
     masteredRes.results.map((r) => r.concept_id),
   );
-  const availableTenses = TENSES.filter((t) => mastered.has(TENSE_CONCEPT[t]));
+  const allAvailable = TENSES.filter((t) => mastered.has(TENSE_CONCEPT[t]));
+  // Optional tense picker: ?tenses=imperfectSubjunctive,imperative
+  const requested = (c.req.query("tenses") ?? "")
+    .split(",")
+    .map((t) => t.trim())
+    .filter((t): t is Tense => tenseSchema.safeParse(t).success);
+  const availableTenses =
+    requested.length > 0 ? allAvailable.filter((t) => requested.includes(t)) : allAvailable;
 
   if (verbs.length === 0 || availableTenses.length === 0) {
     return c.json({ items: [], availableTenses: [] });
   }
 
-  // Sample without repeating a verb; respect gustar-type person limits,
-  // imperative person sets, and imperative reflexive exclusion (attached
-  // pronouns need accent handling we don't do yet).
+  // Sample without repeating a verb; respect gustar-type person limits
+  // and imperative person sets.
   const used = new Set<number>();
   const items: {
     id: string;
@@ -84,12 +91,10 @@ conjugateRoutes.get("/api/conjugate/session", async (c) => {
   const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 
   const isImperative = (t: Tense) => t === "imperative" || t === "negativeImperative";
-  const reflexive = (term: string) => term.toLowerCase().endsWith("se");
   const personsFor = (tense: Tense, term: string): Person[] => {
     if (isThirdPersonOnly(term)) return tense === "imperative" ? [] : ["el", "ellos"];
     if (isImperative(tense)) {
       if (term === "haber") return [];
-      if (tense === "imperative" && reflexive(term)) return [];
       return IMPERATIVE_PERSONS;
     }
     return PERSONS;
@@ -129,12 +134,26 @@ const checkSchema = z.object({
   text: z.string(),
 });
 
+/** Grade one answer against the engine, honoring accepted alternates. */
+function gradeConjugation(r: { verb: string; tense: Tense; person: Person; text: string }) {
+  const expected = conjugate(r.verb, r.tense, r.person);
+  const alsoAccepted = acceptedAlternates(r.verb, r.tense, r.person);
+  const score = Math.max(
+    gradeAnswer(expected, r.text),
+    ...alsoAccepted.map((a) => gradeAnswer(a, r.text)),
+  );
+  return { expected, alsoAccepted, score: Math.round(score * 100) / 100 };
+}
+
 /** Grade one answer against the engine. */
 conjugateRoutes.post("/api/conjugate/check", async (c) => {
   const { verb, tense, person, text } = checkSchema.parse(await c.req.json());
-  const expected = conjugate(verb, tense, person);
-  const score = gradeAnswer(expected, text);
-  return c.json({ expected, score: Math.round(score * 100) / 100 });
+  const g = gradeConjugation({ verb, tense, person, text });
+  return c.json({
+    expected: g.expected,
+    alsoAccepted: g.alsoAccepted,
+    score: g.score,
+  });
 });
 
 const completeSchema = z.object({
@@ -156,9 +175,8 @@ conjugateRoutes.post("/api/conjugate/complete", async (c) => {
   const db = c.env.DB;
 
   const graded = results.map((r) => {
-    const expected = conjugate(r.verb, r.tense, r.person);
-    const score = gradeAnswer(expected, r.text);
-    return { ...r, expected, score: Math.round(score * 100) / 100 };
+    const g = gradeConjugation(r);
+    return { ...r, ...g };
   });
 
   const score =
