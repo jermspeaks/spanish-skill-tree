@@ -48,27 +48,45 @@ function parseDrill(row: DrillRow) {
 }
 
 practiceRoutes.get("/api/practice", async (c) => {
-  const res = await c.env.DB
-    .prepare("SELECT id, title, concept_ids, choice, write, mnemonic FROM rule_drill ORDER BY id")
-    .all();
+  const db = c.env.DB;
+  const [res, masteredRes] = await Promise.all([
+    db.prepare("SELECT id, title, concept_ids, choice, write, mnemonic FROM rule_drill ORDER BY id").all(),
+    db
+      .prepare("SELECT concept_id FROM concept_progress WHERE status = 'mastered'")
+      .all<{ concept_id: string }>(),
+  ]);
   const rows = drillRowSchema.array().parse(res.results);
-  return c.json({
-    rules: rows.map((r) => {
-      const d = parseDrill(r);
-      return {
-        id: d.id,
-        title: d.title,
-        choiceCount: d.choice.length,
-        writeCount: d.write.length,
-      };
-    }),
-  });
+  // Only drills whose lessons are all completed (mastered) — practice
+  // reviews what you've learned, it doesn't preview what you haven't.
+  const mastered = new Set(masteredRes.results.map((r) => r.concept_id));
+  const rules = rows
+    .map(parseDrill)
+    .filter((d) => d.conceptIds.every((id) => mastered.has(id)))
+    .map((d) => ({
+      id: d.id,
+      title: d.title,
+      choiceCount: d.choice.length,
+      writeCount: d.write.length,
+    }));
+  return c.json({ rules });
 });
 
 practiceRoutes.get("/api/practice/:id", async (c) => {
   const row = await loadDrill(c.env.DB, c.req.param("id"));
   if (!row) return c.json({ error: "drill not found" }, 404);
   const d = parseDrill(row);
+
+  // Same gate as the list: only completed lessons practice here.
+  const masteredRes = await c.env.DB
+    .prepare(
+      `SELECT count(*) AS n FROM concept_progress
+       WHERE status = 'mastered' AND concept_id IN (${d.conceptIds.map(() => "?").join(",") || "NULL"})`,
+    )
+    .bind(...d.conceptIds)
+    .first<{ n: number }>();
+  if ((masteredRes?.n ?? 0) < d.conceptIds.length) {
+    return c.json({ error: "drill not unlocked yet" }, 403);
+  }
 
   // Shuffle the fork options per request; item ids stay stable (index in
   // the stored order) so the submit endpoint can re-derive answers.

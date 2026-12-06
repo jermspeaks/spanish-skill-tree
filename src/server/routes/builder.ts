@@ -36,6 +36,8 @@ const conceptRowSchema = z.object({
   id: z.string(),
   introduces_vocab: z.string(),
   status: z.string().nullable(),
+  title: z.string(),
+  sort_key: z.number(),
 });
 
 /** Today's batch: unlearned words, ranked by concept reachability. */
@@ -53,7 +55,7 @@ builderRoutes.get("/api/builder/queue", async (c) => {
       .all(),
     db
       .prepare(
-        `SELECT c.id, c.introduces_vocab, p.status
+        `SELECT c.id, c.introduces_vocab, c.title, c.sort_key, p.status
          FROM concept c LEFT JOIN concept_progress p ON p.concept_id = c.id`,
       )
       .all(),
@@ -72,6 +74,7 @@ builderRoutes.get("/api/builder/queue", async (c) => {
       term: r.term,
       translation: r.translation,
       exampleSentence: r.example_sentence,
+      group: null, // filled in by selectBuilderWords
     }),
   );
   const concepts = conceptRowSchema.array().parse(conceptRes.results).map(
@@ -79,6 +82,8 @@ builderRoutes.get("/api/builder/queue", async (c) => {
       id: r.id,
       introducesVocab: JSON.parse(r.introduces_vocab) as string[],
       status: r.status ?? "locked",
+      title: r.title,
+      sortKey: r.sort_key,
     }),
   );
   const learnedTimestamps = learnedRes.results.map((r) => r.created_at);

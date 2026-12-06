@@ -83,7 +83,7 @@ export function ReadingSession() {
       <div className="reading">
         <h1>Reading</h1>
         <p>Nothing readable yet — master a concept or learn a few more words to unlock sentences.</p>
-        <a href="#/" className="back">← back to star path</a>
+        <a href="#/" className="back">← home</a>
       </div>
     );
   }
@@ -98,7 +98,7 @@ export function ReadingSession() {
           Session done — {got} / {items.length} understood, {claimed} new word
           {claimed === 1 ? "" : "s"} claimed. They'll count as known from now on.
         </p>
-        <a href="#/" className="back">← back to star path</a>
+        <a href="#/" className="back">← home</a>
       </div>
     );
   }

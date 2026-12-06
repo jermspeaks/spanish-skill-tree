@@ -126,7 +126,7 @@ export function WritingSession() {
       <div className="writing">
         <h1>Writing</h1>
         <p>Nothing to write yet — master a concept or learn a few more words first.</p>
-        <a href="#/" className="back">← back to star path</a>
+        <a href="#/" className="back">← home</a>
       </div>
     );
   }
@@ -139,7 +139,7 @@ export function WritingSession() {
           Session done — score {Math.round(summary.score * 100)}%. {summary.used} word
           {summary.used === 1 ? "" : "s"} used correctly; their usage counts went up.
         </p>
-        <a href="#/" className="back">← back to star path</a>
+        <a href="#/" className="back">← home</a>
       </div>
     );
   }

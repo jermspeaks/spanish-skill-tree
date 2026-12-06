@@ -16,10 +16,13 @@ export function parseHash(hash: string): Route {
   if (h === "build") return { name: "builder" };
   if (h === "practice") return { name: "practice" };
   if (h === "conjugate") return { name: "conjugate" };
-  return { name: "map" };
+  if (h === "map") return { name: "map" };
+  // Default (and "#/") is the home page; the star path lives at #/map.
+  return { name: "home" };
 }
 
 export type Route =
+  | { name: "home" }
   | { name: "map" }
   | { name: "lesson"; id: string }
   | { name: "dictionary" }

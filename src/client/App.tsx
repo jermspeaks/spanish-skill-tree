@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { api } from "./api";
 import { StarMap } from "./features/map/StarMap";
+import { HomePage } from "./features/home/HomePage";
 import { LessonPage } from "./features/lesson/LessonPage";
 import { ReviewScreen } from "./features/review/ReviewScreen";
 import { ReadingHub } from "./features/reading/ReadingHub";
@@ -14,6 +15,7 @@ import { Nav } from "./features/nav/Nav";
 import { useRoute } from "./useRoute";
 import type { GraphPayload, LessonPayload } from "../shared/graph";
 import "./features/map/map.css";
+import "./features/home/home.css";
 import "./features/lesson/lesson.css";
 import "./features/review/review.css";
 import "./features/reading/reading.css";
@@ -37,9 +39,9 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    // Refetch when returning to the map (a checkpoint may have mastered
-    // a node); also on first load.
-    if (route.name === "map") {
+    // Refetch when returning home or to the map (a checkpoint may have
+    // mastered a node); also on first load.
+    if (route.name === "map" || route.name === "home") {
       api
         .graph()
         .then(setGraph)
@@ -175,49 +177,58 @@ export default function App() {
     );
   }
 
-  const suggested = (graph?.nodes ?? [])
-    .filter((n) => n.status === "available" || n.status === "in_progress")
-    .sort((a, b) => a.sortKey - b.sortKey);
+  if (route.name === "map") {
+    const suggested = (graph?.nodes ?? [])
+      .filter((n) => n.status === "available" || n.status === "in_progress")
+      .sort((a, b) => a.sortKey - b.sortKey);
+
+    return (
+      <main className="app app--map">
+        <Nav route={route} dueCount={dueCount} />
+        <header className="topbar">
+          <h1>Star path</h1>
+          <span className="subtitle">master a node to unlock the next</span>
+        </header>
+
+        {graph ? (
+          <StarMap
+            graph={graph}
+            onSelect={(n) => {
+              if (n.status !== "locked") {
+                window.location.hash = `#/lesson/${n.id}`;
+              }
+            }}
+          />
+        ) : (
+          <p className="loading">loading star path…</p>
+        )}
+
+        <aside className="suggested">
+          <h2>Suggested next</h2>
+          {suggested.length === 0 && <p className="hint">Nothing unlocked yet — start at the top of the path.</p>}
+          {suggested.map((n) => (
+            <a key={n.id} href={`#/lesson/${n.id}`} className={`suggested-item suggested-item--${n.status}`}>
+              <span className="dot" />
+              <span className="title">{n.title}</span>
+              <span className="state">{STATUS_LABEL[n.status]}</span>
+            </a>
+          ))}
+          {dueCount !== null && dueCount > 0 && (
+            <a href="#/review" className="suggested-item suggested-item--review">
+              <span className="dot" />
+              <span className="title">{dueCount} cards due</span>
+              <span className="state">reviews</span>
+            </a>
+          )}
+        </aside>
+      </main>
+    );
+  }
 
   return (
-    <main className="app app--map">
+    <main className="app app--home">
       <Nav route={route} dueCount={dueCount} />
-      <header className="topbar">
-        <h1>Spanish Star Path</h1>
-        <span className="subtitle">master a node to unlock the next</span>
-      </header>
-
-      {graph ? (
-        <StarMap
-          graph={graph}
-          onSelect={(n) => {
-            if (n.status !== "locked") {
-              window.location.hash = `#/lesson/${n.id}`;
-            }
-          }}
-        />
-      ) : (
-        <p className="loading">loading star path…</p>
-      )}
-
-      <aside className="suggested">
-        <h2>Suggested next</h2>
-        {suggested.length === 0 && <p className="hint">Nothing unlocked yet — start at the top of the path.</p>}
-        {suggested.map((n) => (
-          <a key={n.id} href={`#/lesson/${n.id}`} className={`suggested-item suggested-item--${n.status}`}>
-            <span className="dot" />
-            <span className="title">{n.title}</span>
-            <span className="state">{STATUS_LABEL[n.status]}</span>
-          </a>
-        ))}
-        {dueCount !== null && dueCount > 0 && (
-          <a href="#/review" className="suggested-item suggested-item--review">
-            <span className="dot" />
-            <span className="title">{dueCount} cards due</span>
-            <span className="state">reviews</span>
-          </a>
-        )}
-      </aside>
+      <HomePage graph={graph?.nodes ?? null} dueCount={dueCount} />
     </main>
   );
 }

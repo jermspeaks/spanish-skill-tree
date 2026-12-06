@@ -17,7 +17,7 @@ export function Nav({
 }) {
   const [open, setOpen] = useState(false);
   const links: { href: string; label: string; active: boolean }[] = [
-    { href: "#/", label: "star path", active: route.name === "map" },
+    { href: "#/", label: "home", active: route.name === "home" },
     { href: "#/dictionary", label: "dictionary", active: route.name === "dictionary" },
     { href: "#/reading", label: "reading", active: route.name === "reading" },
     { href: "#/writing", label: "writing", active: route.name === "writing" },
@@ -25,6 +25,7 @@ export function Nav({
     { href: "#/build", label: "build", active: route.name === "builder" },
     { href: "#/practice", label: "practice", active: route.name === "practice" },
     { href: "#/conjugate", label: "conjugate", active: route.name === "conjugate" },
+    { href: "#/map", label: "star path", active: route.name === "map" },
   ];
 
   const onNavigate = () => setOpen(false);

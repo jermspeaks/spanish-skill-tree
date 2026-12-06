@@ -12,13 +12,13 @@ const DAY = 86_400_000;
 const NOW = Date.UTC(2026, 11, 4, 12, 0, 0);
 
 function candidate(id: number, term: string): BuilderCandidate {
-  return { id, term, translation: `${term} (en)`, exampleSentence: `${term} ejemplo.` };
+  return { id, term, translation: `${term} (en)`, exampleSentence: `${term} ejemplo.`, group: null };
 }
 
 const concepts: ConceptStatus[] = [
-  { id: "mastered-c", introducesVocab: ["la familia", "el café"], status: "mastered" },
-  { id: "current-c", introducesVocab: ["gustar"], status: "in_progress" },
-  { id: "locked-c", introducesVocab: ["el subjuntivo"], status: "locked" },
+  { id: "mastered-c", introducesVocab: ["la familia", "el café"], status: "mastered", title: "Family", sortKey: 10 },
+  { id: "current-c", introducesVocab: ["gustar"], status: "in_progress", title: "Gustar verbs", sortKey: 20 },
+  { id: "locked-c", introducesVocab: ["el subjuntivo"], status: "locked", title: "Subjunctive", sortKey: 30 },
 ];
 
 describe("rankFor", () => {
@@ -34,7 +34,7 @@ describe("rankFor", () => {
 });
 
 describe("selectBuilderWords", () => {
-  it("puts reached-concept words first, both groups by id", () => {
+  it("puts reached-concept words first, grouped by theme in curriculum order", () => {
     const cands = [
       candidate(4, "el subjuntivo"), // locked concept
       candidate(2, "gustar"), // in-progress concept
@@ -42,7 +42,29 @@ describe("selectBuilderWords", () => {
       candidate(3, "orphan"),
     ];
     const picked = selectBuilderWords(cands, concepts, { limit: 10 });
-    expect(picked.map((c) => c.id)).toEqual([1, 2, 3, 4]);
+    // reached themes first (curriculum order), then unreached: locked
+    // words keep their theme's position, orphans trail.
+    expect(picked.map((c) => c.id)).toEqual([1, 2, 4, 3]);
+    expect(picked.find((c) => c.id === 1)?.group).toBe("Family");
+    expect(picked.find((c) => c.id === 2)?.group).toBe("Gustar verbs");
+    expect(picked.find((c) => c.id === 3)?.group).toBeNull();
+    expect(picked.find((c) => c.id === 4)?.group).toBe("Subjunctive");
+  });
+
+  it("keeps words of one theme contiguous, spanning multiple terms", () => {
+    const cands = [
+      candidate(5, "el café"),
+      candidate(2, "gustar"),
+      candidate(1, "la familia"),
+      candidate(3, "el subjuntivo"),
+      candidate(4, "orphan"),
+    ];
+    const picked = selectBuilderWords(cands, concepts, { limit: 10 });
+    // Family group: la familia (1) and el café (5) adjacent; locked-concept
+    // words still sort by their concept's position; orphans trail.
+    const ids = picked.map((c) => c.id);
+    expect(Math.abs(ids.indexOf(1) - ids.indexOf(5))).toBe(1);
+    expect(ids).toEqual([1, 5, 2, 3, 4]);
   });
 
   it("respects the limit", () => {

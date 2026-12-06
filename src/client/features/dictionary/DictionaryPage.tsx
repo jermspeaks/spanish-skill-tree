@@ -47,7 +47,7 @@ export function DictionaryPage() {
 
   return (
     <div className="dictionary">
-      <a href="#/" className="back">← back to star path</a>
+      <a href="#/" className="back">← home</a>
       <h1>Dictionary</h1>
       <p className="hint">
         {entries.length} words. Completing lessons and exercises grows this — proficiency comes from use, not exposure.

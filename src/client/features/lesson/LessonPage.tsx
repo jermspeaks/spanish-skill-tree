@@ -16,7 +16,7 @@ export function LessonPage({ lesson }: { lesson: LessonPayload }) {
   return (
     <article className="lesson">
       <a href="#/" className="back">
-        ← back to star path
+        ← home
       </a>
       <header>
         <span className={`kind kind--${lesson.kind}`}>

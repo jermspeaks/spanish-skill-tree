@@ -129,7 +129,7 @@ export function ConjugationScreen() {
       <div className="conjugate">
         <h1>Conjugation</h1>
         <p>{phase.message}</p>
-        <a href="#/" className="back">← back to star path</a>
+        <a href="#/" className="back">← home</a>
       </div>
     );
   }
@@ -154,7 +154,7 @@ export function ConjugationScreen() {
         </ul>
         <a href="#/conjugate" className="back">← another round</a>
         <br />
-        <a href="#/" className="back">← back to star path</a>
+        <a href="#/" className="back">← home</a>
       </div>
     );
   }

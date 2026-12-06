@@ -1,0 +1,80 @@
+/* Home — the major page: next lessons + completed history. */
+
+.home {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding-bottom: 4rem;
+}
+
+.home-section {
+  margin-top: 1.6rem;
+}
+
+.home-section h2 {
+  font-size: 1rem;
+  color: #8f97ab;
+  margin: 0 0 0.7rem;
+}
+
+/* Reuse the suggested-item look for lesson rows */
+.lesson-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.75rem 1rem;
+  background: #1a1f2c;
+  border: 1px solid #2a3142;
+  border-radius: 12px;
+  margin-bottom: 0.5rem;
+  color: #dfe3ec;
+  text-decoration: none;
+}
+
+.lesson-row:hover {
+  border-color: #4a5266;
+}
+
+.lesson-row .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #6b7385;
+  flex: none;
+}
+
+.lesson-row--available .dot {
+  background: #7fd1a8;
+}
+
+.lesson-row--in_progress .dot {
+  background: #ffd75e;
+}
+
+.lesson-row--mastered .dot {
+  background: #4a5266;
+}
+
+.lesson-row--review .dot {
+  background: #e88;
+}
+
+.lesson-row .title {
+  flex: 1;
+}
+
+.lesson-row .state {
+  font-size: 0.78rem;
+  color: #8f97ab;
+}
+
+.map-link {
+  display: inline-block;
+  margin-top: 1.8rem;
+  font-size: 0.85rem;
+  color: #6b7385;
+  text-decoration: none;
+}
+
+.map-link:hover {
+  color: #dfe3ec;
+}

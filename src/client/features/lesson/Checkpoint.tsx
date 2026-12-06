@@ -92,7 +92,7 @@ export function Checkpoint({
             Try again
           </button>
         )}
-        <a href="#/" className="back">← back to star path</a>
+        <a href="#/" className="back">← home</a>
       </section>
     );
   }

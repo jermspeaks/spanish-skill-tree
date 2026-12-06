@@ -80,7 +80,7 @@ export function BuilderScreen() {
           Every word in the dictionary already has a card — {learnedToday} introduced today.
           Come back tomorrow, or learn the next grammar node to unlock more words.
         </p>
-        <a href="#/" className="back">← back to star path</a>
+        <a href="#/" className="back">← home</a>
       </div>
     );
   }
@@ -95,7 +95,7 @@ export function BuilderScreen() {
         </p>
         <a href="#/review" className="stat-link">→ review queue</a>
         <br />
-        <a href="#/" className="back">← back to star path</a>
+        <a href="#/" className="back">← home</a>
       </div>
     );
   }
@@ -120,7 +120,7 @@ export function BuilderScreen() {
           if (e.key === "Enter" || e.key === " ") setRevealed(true);
         }}
       >
-        <p className="card-prompt">New word</p>
+        <p className="card-prompt">{current.group ? `New word · ${current.group}` : "New word"}</p>
         <p className="card-question">{current.term}</p>
         {revealed && (
           <>

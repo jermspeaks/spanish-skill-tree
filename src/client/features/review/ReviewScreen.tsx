@@ -56,7 +56,7 @@ export function ReviewScreen() {
       <div className="review">
         <h1>Reviews</h1>
         <p>Nothing due right now. The queue refills as cards come due.</p>
-        <a href="#/" className="back">← back to star path</a>
+        <a href="#/" className="back">← home</a>
       </div>
     );
   }
@@ -68,7 +68,7 @@ export function ReviewScreen() {
         <p className="done">
           Session done — {graded.good} good, {graded.again} to relearn. See you when the next card comes due.
         </p>
-        <a href="#/" className="back">← back to star path</a>
+        <a href="#/" className="back">← home</a>
       </div>
     );
   }

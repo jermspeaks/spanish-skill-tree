@@ -141,7 +141,7 @@ export function PracticeScreen() {
             </button>
           ))}
         </div>
-        <a href="#/" className="back">← back to star path</a>
+        <a href="#/" className="back">← home</a>
       </div>
     );
   }
@@ -165,7 +165,7 @@ export function PracticeScreen() {
         <button className="grade" onClick={() => setPhase({ name: "loading" })}>
           back to the list
         </button>{" "}
-        <a href="#/" className="back">← back to star path</a>
+        <a href="#/" className="back">← home</a>
       </div>
     );
   }
