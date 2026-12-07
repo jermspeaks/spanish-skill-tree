@@ -95,7 +95,8 @@ Reading exercises scale with the graph:
 Lessons end in **practice**, not a carbon-copy checkpoint: authored
 typed-answer exercises (`content/exercises.ts`), one question at a time
 (fill-in-the-blank and EN→ES translation), instant feedback, pass ≥ 0.8
-→ mastered, which unlocks dependents.
+→ mastered, which unlocks dependents. Coverage is complete: all 132
+concepts have authored families (548 families, 1,122 items).
 
 - **Families.** Each family (`ExerciseFamily`) drills ONE scenario the
   lesson teaches — its `scenario` names it ("mío/tuyo after ser",
@@ -112,9 +113,8 @@ typed-answer exercises (`content/exercises.ts`), one question at a time
   missed scenario, rotating by miss count; a correct answer clears it.
 - **Coverage rule.** Every usage pattern a lesson teaches should have a
   family — coverage is the authoring contract, not just item count.
-  Concepts without authored exercises yet fall back to typed vocab
-  recall (no example leak); authoring the remaining concepts is tracked
-  in `docs/follow-up-ideas.md`.
+  **Coverage is complete** (132/132 concepts, 2026-12); new concepts
+  added to the graph must ship with their families in the same change.
 
 ## Content sources (extracted textbooks)
 
