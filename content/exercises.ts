@@ -1122,4 +1122,1013 @@ export const exercises: Record<string, ExerciseFamily[]> = {
       ],
     },
   ],
+
+  "irregular-yo-present": [
+    {
+      id: "go-yo",
+      scenario: "-go yo forms (hago, pongo, salgo)",
+      kind: "fill",
+      base: { prompt: "Yo ___ la comida. (hacer)", answer: "hago", hint: "Regular everywhere except yo: hago, pongo, salgo, traigo." },
+      variations: [
+        { prompt: "Yo ___ la mesa. (poner)", answer: "pongo", en: "I set the table." },
+        { prompt: "Yo ___ de la escuela a las cinco. (salir)", answer: "salgo", en: "I leave the school at five." },
+      ],
+    },
+    {
+      id: "zco-yo",
+      scenario: "-zco after a vowel (conozco, conduzco)",
+      kind: "fill",
+      base: { prompt: "Yo ___ a tu hermano. (conocer)", answer: "conozco", hint: "After a vowel the yo takes -zco: conozco, conduzco." },
+      variations: [
+        { prompt: "Yo ___ (conducir) el coche de mi madre.", answer: "conduzco", en: "I drive my mother's car." },
+      ],
+    },
+    {
+      id: "se-doy",
+      scenario: "the odd two: sé and doy",
+      kind: "fill",
+      base: { prompt: "Yo ___ dónde está el hotel. (saber)", answer: "sé", hint: "saber → sé (with accent); dar → doy." },
+      variations: [
+        { prompt: "Yo ___ mi teléfono a mi hermano. (dar)", answer: "doy", en: "I give my phone to my brother." },
+      ],
+    },
+    {
+      id: "oigo",
+      scenario: "oír: oigo, oyes…",
+      kind: "fill",
+      base: { prompt: "Yo ___ la música. (oír)", answer: "oigo", hint: "oír: oigo, oyes, oye, oímos, oís, oyen." },
+      variations: [
+        { prompt: "Yo no ___ nada. (oír)", answer: "oigo", en: "I don't hear anything." },
+      ],
+    },
+    {
+      id: "translate-irregular-yo",
+      scenario: "irregular yo in a full sentence",
+      kind: "translate",
+      base: { prompt: "I know where the hotel is.", answer: "Sé dónde está el hotel." },
+      variations: [
+        { prompt: "I make the food and set the table.", answer: "Hago la comida y pongo la mesa." },
+      ],
+    },
+  ],
+
+  "direct-object-pronouns": [
+    {
+      id: "replace-masc",
+      scenario: "lo replaces a masculine thing, before the verb",
+      kind: "fill",
+      base: { prompt: "No encuentro el pan. → No ___ encuentro.", answer: "lo", hint: "The thing the verb acts on: ask 'what?'. lo/la/los/las copy the THING, not the speaker." },
+      variations: [
+        { prompt: "¿El libro? ___ leo en la noche.", answer: "Lo", en: "The book? I read it at night." },
+      ],
+    },
+    {
+      id: "replace-fem",
+      scenario: "la replaces a feminine thing or person",
+      kind: "fill",
+      base: { prompt: "¿Dónde está Marisa? No ___ veo.", answer: "la", hint: "Marisa is feminine → la, before the verb." },
+      variations: [
+        { prompt: "La casa? No ___ veo.", answer: "la", en: "The house? I don't see it." },
+      ],
+    },
+    {
+      id: "replace-plural",
+      scenario: "los/las for plural things (mixed group → los)",
+      kind: "fill",
+      base: { prompt: "¿Amas a tus padres? —Sí, ___ quiero.", answer: "los", hint: "Plural: los (masc or mixed), las (fem)." },
+      variations: [
+        { prompt: "¿Las mesas? No ___ veo.", answer: "las", en: "The tables? I don't see them." },
+      ],
+    },
+    {
+      id: "infinitive-attach",
+      scenario: "after an infinitive the pronoun attaches (comerlo)",
+      kind: "translate",
+      base: { prompt: "I want to read it tonight.", answer: "Quiero leerlo esta noche.", accept: ["Lo quiero leer esta noche."], hint: "Before the conjugated verb (lo quiero leer) or attached to the infinitive (querer leerlo) — both correct." },
+      variations: [
+        { prompt: "I want to eat it now.", answer: "Quiero comerlo ahora.", accept: ["Lo quiero comer ahora."] },
+      ],
+    },
+    {
+      id: "translate-dop",
+      scenario: "direct object pronoun in a full sentence",
+      kind: "translate",
+      base: { prompt: "I don't see her.", answer: "No la veo." },
+      variations: [
+        { prompt: "I don't know (it).", answer: "No lo sé." },
+      ],
+    },
+  ],
+
+  "indirect-object-pronouns": [
+    {
+      id: "me-te",
+      scenario: "me/te for to me / to you",
+      kind: "fill",
+      base: { prompt: "Mi madre ___ escribe. (to me)", answer: "me", hint: "IO pronouns mark the to-whom: me, te, le, nos, os, les — no gender." },
+      variations: [
+        { prompt: "Mi madre ___ escribe. (to you)", answer: "te", en: "My mother writes to you." },
+      ],
+    },
+    {
+      id: "le-les",
+      scenario: "le/les — no gender, only person + number",
+      kind: "fill",
+      base: { prompt: "Luis ___ ha regalado un reloj. (to her)", answer: "le", hint: "le = to him / to her / to you (formal); les = to them / to you all." },
+      variations: [
+        { prompt: "___ hablo español. (to them)", answer: "Les", en: "I speak Spanish to them." },
+      ],
+    },
+    {
+      id: "le-doubling",
+      scenario: "le + a + person keeps both (clarity doubling)",
+      kind: "fill",
+      base: { prompt: "___ leo un libro a mi hijo. (to him)", answer: "Le", hint: "Le is ambiguous — Spanish keeps the noun too: le leo un libro A MI HIJO. Normal, not redundant." },
+      variations: [
+        { prompt: "Les hablo ___ mis amigos. (to them — my friends)", answer: "a", en: "I speak Spanish to my friends." },
+      ],
+    },
+    {
+      id: "translate-iop",
+      scenario: "IO pronoun in a full sentence",
+      kind: "translate",
+      base: { prompt: "I want to write to her.", answer: "Quiero escribirle.", accept: ["Le quiero escribir."], hint: "Before the verb or attached to the infinitive — both correct." },
+      variations: [
+        { prompt: "My mother writes to me.", answer: "Mi madre me escribe." },
+      ],
+    },
+  ],
+
+  "gustar-verbs": [
+    {
+      id: "gusta-singular",
+      scenario: "gusta with one thing (the thing is the subject)",
+      kind: "fill",
+      base: { prompt: "Me ___ el café.", answer: "gusta", hint: "Gustar = to be pleasing. The LIKED thing is the subject: one thing → gusta." },
+      variations: [
+        { prompt: "No ___ trabajar mañana. (to me)", answer: "gusta", en: "I don't like working tomorrow — infinitives are always singular." },
+      ],
+    },
+    {
+      id: "gustan-plural",
+      scenario: "gustan with several things",
+      kind: "fill",
+      base: { prompt: "Me ___ los gatos.", answer: "gustan", hint: "Several things → gustan." },
+      variations: [
+        { prompt: "Me ___ los libros. (I like)", answer: "gustan", en: "I like books." },
+      ],
+    },
+    {
+      id: "encanta",
+      scenario: "encantar — the same construction, bigger feeling",
+      kind: "fill",
+      base: { prompt: "Me ___ la comida española. (I love)", answer: "encanta", hint: "encantar rides the same rails: me encanta (one), me encantan (many)." },
+      variations: [
+        { prompt: "Me ___ los pasteles. (I love)", answer: "encantan", en: "I love pastries." },
+      ],
+    },
+    {
+      id: "doler",
+      scenario: "doler — the hurt twin (me duele la cabeza)",
+      kind: "fill",
+      base: { prompt: "Me ___ la cabeza. (hurts)", answer: "duele", hint: "doler works like gustar: the hurting thing is the subject — me duele, me duelen." },
+      variations: [
+        { prompt: "Me ___ los pies. (hurt)", answer: "duelen", en: "My feet hurt." },
+      ],
+    },
+    {
+      id: "a-person",
+      scenario: "a + person for clarity with the gustar family",
+      kind: "fill",
+      base: { prompt: "___ mi hijo le encantan los pasteles.", answer: "A", hint: "With people, name them with a: A mi hijo le encanta…" },
+      variations: [
+        { prompt: "___ mi madre le gusta el café.", answer: "A", en: "My mother likes coffee." },
+      ],
+    },
+    {
+      id: "translate-gustar",
+      scenario: "gustar in a full sentence",
+      kind: "translate",
+      base: { prompt: "I love Spanish food.", answer: "Me encanta la comida española." },
+      variations: [
+        { prompt: "She doesn't like working.", answer: "No le gusta trabajar." },
+      ],
+    },
+  ],
+
+  "estar-progressive": [
+    {
+      id: "gerund-ando",
+      scenario: "-ar → -ando",
+      kind: "fill",
+      base: { prompt: "Estoy ___ (trabajar) ahora.", answer: "trabajando", hint: "estar + gerund: -ar → -ando, -er/-ir → -iendo." },
+      variations: [
+        { prompt: "Estoy ___ (hablar) con mi madre.", answer: "hablando", en: "I'm talking with my mother." },
+      ],
+    },
+    {
+      id: "gerund-iendo",
+      scenario: "-er/-ir → -iendo",
+      kind: "fill",
+      base: { prompt: "Estamos ___ (comer) en el restaurante.", answer: "comiendo", hint: "comer → comiendo, escribir → escribiendo." },
+      variations: [
+        { prompt: "Estoy ___ (escribir) un libro.", answer: "escribiendo", en: "I'm writing a book." },
+      ],
+    },
+    {
+      id: "gerund-boots",
+      scenario: "boot verbs keep their change (durmiendo, pidiendo); leer → leyendo",
+      kind: "fill",
+      base: { prompt: "El perro está ___ (dormir).", answer: "durmiendo", hint: "dormir → durmiendo (o→ue survives); pedir → pidiendo; leer → leyendo." },
+      variations: [
+        { prompt: "Estoy ___ (leer) una novela.", answer: "leyendo", en: "I'm reading a novel." },
+      ],
+    },
+    {
+      id: "state-verbs-trap",
+      scenario: "state verbs take the plain present, never the progressive",
+      kind: "translate",
+      base: { prompt: "I have a dog.", answer: "Tengo un perro.", hint: "tener, querer, saber, conocer don't go progressive: tengo, never estoy teniendo." },
+      variations: [
+        { prompt: "I know the city.", answer: "Conozco la ciudad." },
+      ],
+    },
+    {
+      id: "translate-progressive",
+      scenario: "right-now action in a full sentence",
+      kind: "translate",
+      base: { prompt: "What are you doing?", answer: "¿Qué estás haciendo?" },
+      variations: [
+        { prompt: "The dog is sleeping.", answer: "El perro está durmiendo." },
+      ],
+    },
+  ],
+
+  "combined-object-pronouns": [
+    {
+      id: "io-do-order",
+      scenario: "IO first, DO second: me lo, te la, nos los",
+      kind: "fill",
+      base: { prompt: "Mi madre da un café a mí. → ___ da por la mañana.", answer: "Me lo", accept: ["me lo"], hint: "Indirect first, direct second: me lo, te la, nos los." },
+      variations: [
+        { prompt: "Te doy el libro. → ___ doy.", answer: "Te lo", accept: ["te lo"], en: "I give you the book → I give it to you." },
+      ],
+    },
+    {
+      id: "le-becomes-se",
+      scenario: "le/les → se before lo/la/los/las",
+      kind: "fill",
+      base: { prompt: "Le doy el libro a mi hijo. → ___ doy.", answer: "Se lo", accept: ["se lo"], hint: "le lo doesn't exist — two l-words can't stack: le becomes SE." },
+      variations: [
+        { prompt: "Les he dado el teléfono. → ___ he dado.", answer: "Se lo", accept: ["se lo"], en: "I've given them the phone → I've given it to them." },
+      ],
+    },
+    {
+      id: "se-lo-clarity",
+      scenario: "an a-phrase says who se is",
+      kind: "fill",
+      base: { prompt: "¿El libro? Se lo doy ___ mi hijo.", answer: "a", hint: "se hides who — restore the person with a: se lo doy A MI HIJO." },
+      variations: [
+        { prompt: "Se lo escribo ___ mi madre. (to my mother)", answer: "a", en: "I write it to my mother." },
+      ],
+    },
+    {
+      id: "translate-combined",
+      scenario: "both pronouns in a full sentence",
+      kind: "translate",
+      base: { prompt: "I give it to my son.", answer: "Se lo doy a mi hijo.", accept: ["Se lo doy."] },
+      variations: [
+        { prompt: "I want to give it to him.", answer: "Quiero dárselo.", accept: ["Se lo quiero dar."], hint: "Both pronouns attach to the infinitive: dar + se + lo → dárselo." },
+      ],
+    },
+  ],
+
+  "preterite-regular": [
+    {
+      id: "preterite-ar",
+      scenario: "-ar preterite: é, aste, ó, amos, asteis, aron",
+      kind: "fill",
+      base: { prompt: "Ayer ___ (trabajar, yo) en la escuela.", answer: "trabajé", hint: "One completed event: trabajé, trabajaste, trabajó — the é and ó carry accents." },
+      variations: [
+        { prompt: "Ellos ___ (hablar) con mi madre.", answer: "hablaron", en: "They spoke with my mother." },
+        { prompt: "Nosotros ___ (trabajar) el sábado.", answer: "trabajamos", en: "We worked on Saturday." },
+      ],
+    },
+    {
+      id: "preterite-er-ir",
+      scenario: "-er and -ir share one table: í, iste, ió, imos, isteis, ieron",
+      kind: "fill",
+      base: { prompt: "Ayer ___ (comer, yo) sopa.", answer: "comí", hint: "-er and -ir are identical in the preterite: comí, viví; comiste, viviste." },
+      variations: [
+        { prompt: "___ (vivir, tú) dos años en California?", answer: "Viviste", en: "Did you live in California for two years?" },
+        { prompt: "Ella ___ (comer) pan.", answer: "comió", en: "She ate bread." },
+      ],
+    },
+    {
+      id: "spelling-fixes",
+      scenario: "yo-form spelling fixes: -car→qué, -gar→gué, -zar→cé",
+      kind: "fill",
+      base: { prompt: "Yo ___ (empezar) la escuela en 2010.", answer: "empecé", hint: "Just to keep the sound: sacar → saqué, llegar → llegué, empezar → empecé." },
+      variations: [
+        { prompt: "Yo ___ (llegar) tarde.", answer: "llegué", en: "I arrived late." },
+      ],
+    },
+    {
+      id: "translate-preterite-regular",
+      scenario: "a finished event in a full sentence",
+      kind: "translate",
+      base: { prompt: "Yesterday I ate soup and bread.", answer: "Ayer comí sopa y pan." },
+      variations: [
+        { prompt: "I lived in California for two years.", answer: "Viví dos años en California." },
+      ],
+    },
+  ],
+
+  "preterite-irregulars": [
+    {
+      id: "fui-fue",
+      scenario: "ser and ir are identical in the preterite (fui, fue, fueron)",
+      kind: "fill",
+      base: { prompt: "Ayer ___ a la escuela. (ir)", answer: "fui", hint: "ser and ir share one preterite: fui, fuiste, fue, fuimos, fuisteis, fueron — context decides." },
+      variations: [
+        { prompt: "Ayer ___ mi cumpleaños. (ser)", answer: "fue", en: "Yesterday was my birthday." },
+      ],
+    },
+    {
+      id: "uv-family",
+      scenario: "the uv/u family: tuve, pude, puse, supe — no accents",
+      kind: "fill",
+      base: { prompt: "___ un problema con el coche. (tener, yo)", answer: "Tuve", hint: "estuve, tuve, pude, puse, supe — same endings, no accents anywhere." },
+      variations: [
+        { prompt: "No ___ ir. (poder, yo)", answer: "pude", en: "I couldn't go." },
+        { prompt: "No ___ la respuesta. (saber, él)", answer: "supo", en: "He didn't know the answer." },
+      ],
+    },
+    {
+      id: "hice-hizo",
+      scenario: "hice/hizo — the z keeps the s-sound",
+      kind: "fill",
+      base: { prompt: "Yo ___ la comida en casa. (hacer)", answer: "hice", hint: "hice, hiciste, hizo (never hizo with z-sound broken), hicimos, hicieron." },
+      variations: [
+        { prompt: "Él ___ la comida.", answer: "hizo", en: "He made the food." },
+      ],
+    },
+    {
+      id: "preterite-boots",
+      scenario: "boot verbs in the preterite: pidió, durmió; leer → leyó",
+      kind: "fill",
+      base: { prompt: "___ un café. (pedir, yo)", answer: "Pedí", hint: "e→i and o→u appear only in the boot: pidió, durmió, leyó." },
+      variations: [
+        { prompt: "El perro ___ en la cama anoche. (dormir)", answer: "durmió", en: "The dog slept in the bed last night." },
+      ],
+    },
+    {
+      id: "translate-preterite-irregulars",
+      scenario: "preterite irregulars in a full sentence",
+      kind: "translate",
+      base: { prompt: "I couldn't go to the cinema.", answer: "No pude ir al cine." },
+      variations: [
+        { prompt: "We went to the cinema.", answer: "Fuimos al cine." },
+      ],
+    },
+  ],
+
+  "imperfect": [
+    {
+      id: "aba-endings",
+      scenario: "-ar imperfect: -aba (accent only in ábamos)",
+      kind: "fill",
+      base: { prompt: "Antes, mi madre ___ (trabajar) en la escuela.", answer: "trabajaba", hint: "-aba everywhere: trabajaba, trabajabas… only nosotros takes the accent (trabajábamos)." },
+      variations: [
+        { prompt: "Antes ___ (hablar, nosotros) español en casa.", answer: "hablábamos", en: "We used to speak Spanish at home." },
+      ],
+    },
+    {
+      id: "ia-endings",
+      scenario: "-er/-ir imperfect: -ía",
+      kind: "fill",
+      base: { prompt: "Mi madre ___ (leer) novelas en la noche.", answer: "leía", hint: "comía, vivía, leía — only three irregular verbs in the whole tense (ser, ir, ver)." },
+      variations: [
+        { prompt: "Mi familia ___ (vivir) en California.", answer: "vivía", en: "My family used to live in California." },
+      ],
+    },
+    {
+      id: "imperfect-trio",
+      scenario: "the irregular trio: era, iba, veía",
+      kind: "fill",
+      base: { prompt: "Cuando ___ pequeño... (ser, yo)", answer: "era", hint: "ser → era; ir → iba; ver → veía. That's the whole irregular list." },
+      variations: [
+        { prompt: "Todos los días nosotros ___ al parque. (ir)", answer: "íbamos", en: "Every day we went to the park." },
+      ],
+    },
+    {
+      id: "translate-imperfect",
+      scenario: "background past in a full sentence",
+      kind: "translate",
+      base: { prompt: "When I was little, we lived in a small house.", answer: "Cuando era pequeño, vivíamos en una casa pequeña.", accept: ["Cuando era pequeña, vivíamos en una casa pequeña."] },
+      variations: [
+        { prompt: "My mother always read at night.", answer: "Mi madre siempre leía en la noche." },
+      ],
+    },
+  ],
+
+  "preterite-vs-imperfect": [
+    {
+      id: "habit-vs-event",
+      scenario: "habit (imperfect) meets one-time event (preterite)",
+      kind: "fill",
+      base: { prompt: "Siempre ___ sopa; ayer ___ pan. (comer)", answer: "comía, comí", accept: ["comía, comí"], hint: "Imperfect = background/habit; preterite = the finished event." },
+      variations: [
+        { prompt: "Antes ___ mucho; ayer no ___ nada. (trabajar)", answer: "trabajaba, trabajé", accept: ["trabajaba, trabajé"], en: "I used to work a lot; yesterday I didn't work at all." },
+      ],
+    },
+    {
+      id: "description-vs-event",
+      scenario: "description and ongoing state take imperfect",
+      kind: "fill",
+      base: { prompt: "Cuando ___ pequeño, mi familia ___ en California.", answer: "era, vivía", accept: ["era, vivía"], hint: "Description + ongoing state → both imperfect." },
+      variations: [
+        { prompt: "Anoche ___ en casa. (estar — one finished evening)", answer: "estuve", en: "Last night I was at home." },
+      ],
+    },
+    {
+      id: "collision",
+      scenario: "the imperfect sets the scene, the preterite is the event inside it",
+      kind: "fill",
+      base: { prompt: "Estaba durmiendo cuando ___ mi hermano. (llegar)", answer: "llegó", hint: "Background (estaba durmiendo) + event (llegó)." },
+      variations: [
+        { prompt: "Leía cuando ___ mi madre. (llegar)", answer: "llegó", en: "I was reading when my mother arrived." },
+      ],
+    },
+    {
+      id: "translate-fork",
+      scenario: "choosing the camera in a full sentence",
+      kind: "translate",
+      base: { prompt: "I was sleeping when my brother arrived.", answer: "Estaba durmiendo cuando llegó mi hermano." },
+      variations: [
+        { prompt: "Last week I read two novels.", answer: "La semana pasada leí dos novelas." },
+      ],
+    },
+  ],
+
+  "present-perfect": [
+    {
+      id: "haber-forms",
+      scenario: "haber: he, has, ha, hemos, habéis, han",
+      kind: "fill",
+      base: { prompt: "Hoy ___ trabajado en la escuela. (yo)", answer: "he", hint: "haber + participle: he, has, ha, hemos, habéis, han." },
+      variations: [
+        { prompt: "Mi madre ___ comido bien esta semana.", answer: "ha", en: "My mother has eaten well this week." },
+        { prompt: "Ellos ___ visto la película.", answer: "han", en: "They have seen the film." },
+      ],
+    },
+    {
+      id: "participle-invariable",
+      scenario: "participles never agree (-ado/-ido, hecho, visto)",
+      kind: "fill",
+      base: { prompt: "Ellas han ___ (comer).", answer: "comido", hint: "The participle never changes: han comido — even with ellas." },
+      variations: [
+        { prompt: "He ___ la comida. (hacer)", answer: "hecho", en: "I have made the food." },
+      ],
+    },
+    {
+      id: "perfect-window",
+      scenario: "open time windows take the perfect (hoy, esta semana, alguna vez)",
+      kind: "translate",
+      base: { prompt: "I have already worked today.", answer: "Ya he trabajado hoy.", hint: "The window (today) is still open → perfect." },
+      variations: [
+        { prompt: "Have you ever eaten in this restaurant?", answer: "¿Has comido alguna vez en este restaurante?" },
+      ],
+    },
+  ],
+
+  "future-simple": [
+    {
+      id: "future-endings",
+      scenario: "the whole infinitive + é, ás, á, emos, éis, án",
+      kind: "fill",
+      base: { prompt: "___ (hablar, yo) español mañana.", answer: "Hablaré", hint: "One ending set for all verbs: hablaré, comeré? no — comeré IS the pattern: infinitive + é." },
+      variations: [
+        { prompt: "El año que viene ___ (vivir, yo) en California.", answer: "viviré", en: "Next year I'll live in California." },
+      ],
+    },
+    {
+      id: "future-stems",
+      scenario: "irregular stems: tendré, haré, podré, diré…",
+      kind: "fill",
+      base: { prompt: "Mañana ___ frío. (hacer)", answer: "hará", hint: "Shortened stems, not rebuilt: har-, tend-, podr-, dir-, saldr-." },
+      variations: [
+        { prompt: "___ (tener, yo) treinta años el mes que viene.", answer: "Tendré", en: "I'll be thirty next month." },
+      ],
+    },
+    {
+      id: "translate-future",
+      scenario: "prediction in a full sentence",
+      kind: "translate",
+      base: { prompt: "I will study Spanish next year.", answer: "Estudiaré español el año que viene." },
+      variations: [
+        { prompt: "I'll be able to go tomorrow.", answer: "Podré ir mañana." },
+      ],
+    },
+  ],
+
+  "conditional-simple": [
+    {
+      id: "conditional-endings",
+      scenario: "future stems + ía, ías, ía…",
+      kind: "fill",
+      base: { prompt: "___ (comer, yo) en el restaurante, pero está cerrado.", answer: "comería", hint: "Same stems as the future; endings become ía: hablaría, tendría, haría." },
+      variations: [
+        { prompt: "Nosotros ___ (vivir) en California.", answer: "viviríamos", en: "We would live in California." },
+      ],
+    },
+    {
+      id: "gustaria",
+      scenario: "me gustaría / me encantaría — the polite request",
+      kind: "fill",
+      base: { prompt: "Me ___ comer en el restaurante. (I would love)", answer: "encantaría", hint: "Me gustaría = I would like; me encantaría = I would love." },
+      variations: [
+        { prompt: "Me ___ un café. (I would like)", answer: "gustaría", en: "I would like a coffee." },
+      ],
+    },
+    {
+      id: "translate-conditional",
+      scenario: "would in a full sentence",
+      kind: "translate",
+      base: { prompt: "I would like to eat at the restaurant.", answer: "Me gustaría comer en el restaurante." },
+      variations: [
+        { prompt: "It would be better warm.", answer: "Estaría mejor caliente." },
+      ],
+    },
+  ],
+
+  "tu-commands": [
+    {
+      id: "affirmative-regular",
+      scenario: "affirmative tú = third-person present",
+      kind: "fill",
+      base: { prompt: "___ la caja, por favor. (abrir — tú)", answer: "Abre", hint: "Positive tú commands are just the 3rd-person present: habla, come, vive, abre." },
+      variations: [
+        { prompt: "___ la sopa. (comer)", answer: "Come", en: "Eat the soup." },
+      ],
+    },
+    {
+      id: "irregular-shorties",
+      scenario: "the eight: di, haz, ve, pon, sal, sé, ten, ven",
+      kind: "fill",
+      base: { prompt: "___ la comida en casa. (hacer — tú)", answer: "Haz", hint: "di, haz, ve, pon, sal, sé, ten, ven." },
+      variations: [
+        { prompt: "___ paciencia. (tener)", answer: "Ten", en: "Have patience." },
+        { prompt: "___ el teléfono en la mesa. (poner)", answer: "Pon", en: "Put the phone on the table." },
+      ],
+    },
+    {
+      id: "negative-subjunctive",
+      scenario: "negative tú = subjunctive, vowel flips (abre → no abras)",
+      kind: "fill",
+      base: { prompt: "No ___ la caja. (abrir)", answer: "abras", hint: "-ar verbs → no -es; -er/-ir verbs → no -as. The vowel flips from the affirmative." },
+      variations: [
+        { prompt: "No ___ español. (hablar)", answer: "hables", en: "Don't speak Spanish." },
+      ],
+    },
+    {
+      id: "pronoun-attach",
+      scenario: "pronouns attach to affirmative commands (levántate)",
+      kind: "fill",
+      base: { prompt: "___ a las siete. (levantarse — tú)", answer: "Levántate", hint: "Pronoun hangs on the end and the accent moves back: levanta + te → levántate." },
+      variations: [
+        { prompt: "___ las manos. (lavarse — tú)", answer: "Lávate", en: "Wash your hands." },
+      ],
+    },
+    {
+      id: "translate-commands",
+      scenario: "command in a full sentence",
+      kind: "translate",
+      base: { prompt: "Eat the soup.", answer: "Come la sopa." },
+      variations: [
+        { prompt: "Don't speak English.", answer: "No hables inglés." },
+      ],
+    },
+  ],
+
+  "present-uses": [
+    {
+      id: "scheduled-present",
+      scenario: "the present for agreed near-future plans",
+      kind: "fill",
+      base: { prompt: "Mañana ___ al médico.", answer: "voy", hint: "Plans already on the calendar stay in the present: mañana voy al médico." },
+      variations: [
+        { prompt: "El autobús ___ a las ocho. (salir)", answer: "sale", en: "The bus leaves at eight." },
+      ],
+    },
+    {
+      id: "desde-present",
+      scenario: "desde + point → plain present (I've lived … since)",
+      kind: "fill",
+      base: { prompt: "___ en California desde 1998. (I've lived — NOT he vivido)", answer: "Vivo", hint: "Time that started in the past and still runs stays in the PRESENT: vivo desde 1998." },
+      variations: [
+        { prompt: "___ español desde enero. (estudiar, yo)", answer: "Estudio", en: "I've been studying Spanish since January." },
+      ],
+    },
+    {
+      id: "desde-hace",
+      scenario: "desde hace + duration → plain present (I've been … for)",
+      kind: "fill",
+      base: { prompt: "___ español desde hace tres meses. (estudiar, yo)", answer: "Estudio", hint: "desde = since (a point); desde hace = for (a duration up to now). Both plain present." },
+      variations: [
+        { prompt: "___ aquí desde hace dos años. (trabajar, yo)", answer: "Trabajo", en: "I've been working here for two years." },
+      ],
+    },
+    {
+      id: "translate-present-uses",
+      scenario: "desde patterns in a full sentence",
+      kind: "translate",
+      base: { prompt: "I've studied Spanish since January.", answer: "Estudio español desde enero." },
+      variations: [
+        { prompt: "I've been working here for three months.", answer: "Trabajo aquí desde hace tres meses." },
+      ],
+    },
+  ],
+
+  "subjunctive-regular": [
+    {
+      id: "subj-ar",
+      scenario: "-ar verbs swap to e-endings",
+      kind: "fill",
+      base: { prompt: "Espero que ___ (trabajar, tú) mañana.", answer: "trabajes", hint: "-ar takes e-endings: trabaje, trabajes… (the opposite of the indicative)." },
+      variations: [
+        { prompt: "Espero que ___ (hablar, nosotros) español.", answer: "hablemos", en: "I hope we speak Spanish." },
+      ],
+    },
+    {
+      id: "subj-er-ir",
+      scenario: "-er/-ir verbs swap to a-endings",
+      kind: "fill",
+      base: { prompt: "Quiero que ___ (comer, tú) bien.", answer: "comas", hint: "-er/-ir take a-endings: coma, comas, comamos, coman." },
+      variations: [
+        { prompt: "Espero que ___ (vivir, tú) aquí.", answer: "vivas", en: "I hope you live here." },
+      ],
+    },
+    {
+      id: "subj-small-irregulars",
+      scenario: "esté, dé, sea, vea — accents on top of regular endings",
+      kind: "fill",
+      base: { prompt: "Puede que ___ en casa. (estar)", answer: "esté", hint: "estar → esté; dar → dé; ser → sea; ver → vea." },
+      variations: [
+        { prompt: "Espero que la comida ___ buena. (ser)", answer: "sea", en: "I hope the food is good." },
+      ],
+    },
+    {
+      id: "translate-subjunctive",
+      scenario: "wish trigger + subjunctive in a full sentence",
+      kind: "translate",
+      base: { prompt: "I hope you eat well.", answer: "Espero que comas bien." },
+      variations: [
+        { prompt: "I want you to speak Spanish.", answer: "Quiero que hables español." },
+      ],
+    },
+  ],
+
+  "future-forms-contrast": [
+    {
+      id: "plan-ir-a",
+      scenario: "current plans → ir a + infinitive",
+      kind: "fill",
+      base: { prompt: "Este año ___ (estudiar, nosotros — plan) español.", answer: "vamos a estudiar", hint: "Near, planned → ir a: vamos a estudiar." },
+      variations: [
+        { prompt: "Esta noche ___ (comer, yo — plan) en casa.", answer: "voy a comer", en: "Tonight I'm going to eat at home." },
+      ],
+    },
+    {
+      id: "far-future",
+      scenario: "farther-out events and predictions → simple future",
+      kind: "fill",
+      base: { prompt: "El año que viene ___ (vivir, yo) en California.", answer: "viviré", hint: "Farther out or speculative → simple future: viviré, hará frío." },
+      variations: [
+        { prompt: "Creo que ___ frío mañana. (hacer)", answer: "hará", en: "I think it'll be cold tomorrow." },
+      ],
+    },
+    {
+      id: "scheduled",
+      scenario: "scheduled, on the calendar → plain present",
+      kind: "fill",
+      base: { prompt: "Mañana ___ al cine. (ir, yo — on the calendar)", answer: "voy", hint: "Already scheduled → present: mañana voy al cine." },
+      variations: [
+        { prompt: "El tren ___ a las ocho. (salir)", answer: "sale", en: "The train leaves at eight." },
+      ],
+    },
+    {
+      id: "translate-contrast",
+      scenario: "stacking the three futures in one sentence",
+      kind: "translate",
+      base: { prompt: "This year I'm going to work, but next year I'll study.", answer: "Este año voy a trabajar, pero el año que viene estudiaré." },
+      variations: [
+        { prompt: "Tomorrow I'm going to the cinema.", answer: "Mañana voy al cine." },
+      ],
+    },
+  ],
+
+  "perfect-vs-preterite": [
+    {
+      id: "open-window",
+      scenario: "open windows (hoy, esta semana) take the perfect",
+      kind: "fill",
+      base: { prompt: "Esta semana ___ leído una novela. (yo)", answer: "he", hint: "The window is still open → perfect: he leído." },
+      variations: [
+        { prompt: "Hoy ___ comido bien. (nosotros)", answer: "hemos", en: "Today we've eaten well." },
+      ],
+    },
+    {
+      id: "closed-window",
+      scenario: "closed windows (ayer, la semana pasada) take the preterite",
+      kind: "fill",
+      base: { prompt: "La semana pasada ___ dos novelas. (leer, yo)", answer: "leí", hint: "The window is closed → preterite: leí, comí, trabajé." },
+      variations: [
+        { prompt: "Ayer ___ (trabajar, yo) en casa.", answer: "trabajé", en: "Yesterday I worked at home." },
+      ],
+    },
+    {
+      id: "translate-window",
+      scenario: "the window question in a full sentence",
+      kind: "translate",
+      base: { prompt: "What have you read this week?", answer: "¿Qué has leído esta semana?" },
+      variations: [
+        { prompt: "What did you eat yesterday?", answer: "¿Qué comiste ayer?" },
+      ],
+    },
+  ],
+
+  "imperfect-subjunctive": [
+    {
+      id: "ra-derivation",
+      scenario: "ellos preterite minus -ron + -ra",
+      kind: "fill",
+      base: { prompt: "Quería que ___ (escribir, tú) ayer.", answer: "escribieras", hint: "trabajaron → trabajara; the endings carry no written accents (except nosotros: habláramos)." },
+      variations: [
+        { prompt: "Esperaba que mi madre ___ (hacer) la comida.", answer: "hiciera", en: "I was hoping my mother would make the food." },
+      ],
+    },
+    {
+      id: "ra-irregular-stems",
+      scenario: "same stems as the preterite irregulars: tuviera, fuera, estuviera",
+      kind: "fill",
+      base: { prompt: "Si ___ dinero... (tener, yo)", answer: "tuviera", hint: "tuviera, estuviera, hiciera, pudiera, quisiera, viniera, fuera — the preterite stems ride along." },
+      variations: [
+        { prompt: "Quería que ___ mi amigo. (ser, él)", answer: "fuera", en: "I wanted him to be my friend." },
+      ],
+    },
+    {
+      id: "past-doubt",
+      scenario: "past wishes, doubt, unreal conditions",
+      kind: "fill",
+      base: { prompt: "Quizá ___ cansado. (estar, él)", answer: "estuviera", hint: "Past wishes, doubt, unreal if-clauses all pull the imperfect subjunctive." },
+      variations: [
+        { prompt: "Me encantaría que ___ (venir, tú).", answer: "vinieras", en: "I'd love it if you came." },
+      ],
+    },
+    {
+      id: "translate-imperfect-subj",
+      scenario: "past wish in a full sentence",
+      kind: "translate",
+      base: { prompt: "I wanted you to come.", answer: "Quería que vinieras." },
+      variations: [
+        { prompt: "Maybe he was tired.", answer: "Quizá estuviera cansado.", accept: ["Quizá estaba cansado."] },
+      ],
+    },
+  ],
+
+  "definite-article-uses": [
+    {
+      id: "titles",
+      scenario: "el with titles when talking ABOUT someone (dropped when addressing)",
+      kind: "fill",
+      base: { prompt: "___ señor Alonso es mi jefe.", answer: "El", hint: "Titles take the article when talking about someone; drop it in person: Buenos días, señor Alonso." },
+      variations: [
+        { prompt: "___ doctora Ríos trabaja aquí.", answer: "La", en: "Doctor Ríos works here." },
+      ],
+    },
+    {
+      id: "hour-weekday",
+      scenario: "a las + hour; el + weekday; los + habitual weekday",
+      kind: "fill",
+      base: { prompt: "___ domingos trabajo en casa.", answer: "Los", hint: "los domingos = every Sunday; el lunes = this coming Monday; a las nueve = at nine." },
+      variations: [
+        { prompt: "___ lunes voy al cine.", answer: "El", en: "On Monday I'm going to the cinema." },
+      ],
+    },
+    {
+      id: "instruments-sports",
+      scenario: "tocar EL piano, but jugar AL fútbol",
+      kind: "fill",
+      base: { prompt: "Mi hermana toca ___ piano.", answer: "el", hint: "Instruments take el: tocar el piano. Sports take a: jugar al fútbol." },
+      variations: [
+        { prompt: "Jugar ___ fútbol es divertido.", answer: "al", en: "Playing football is fun." },
+      ],
+    },
+    {
+      id: "translate-article-uses",
+      scenario: "the article's extra jobs in a sentence",
+      kind: "translate",
+      base: { prompt: "On Saturdays I play the piano.", answer: "Los sábados toco el piano." },
+      variations: [
+        { prompt: "The party is at nine.", answer: "La fiesta es a las nueve." },
+      ],
+    },
+  ],
+
+  "indefinite-determiners": [
+    {
+      id: "todos",
+      scenario: "todo/toda/todos/todas — the whole group",
+      kind: "fill",
+      base: { prompt: "___ mis libros están en casa.", answer: "Todos", hint: "todo agrees: todos mis libros, toda la familia." },
+      variations: [
+        { prompt: "___ la familia vive aquí.", answer: "Toda", en: "The whole family lives here." },
+      ],
+    },
+    {
+      id: "algun-ningun",
+      scenario: "algún/ningún shorten before masculine singular",
+      kind: "fill",
+      base: { prompt: "___ día viviré en California. (someday)", answer: "Algún", hint: "algún libro, ningún gato — the -o drops before a masculine singular noun." },
+      variations: [
+        { prompt: "___ gato duerme en la mesa. (not a single one)", answer: "Ningún", en: "No cat sleeps on the table." },
+      ],
+    },
+    {
+      id: "otro",
+      scenario: "otro = another one — never with an article",
+      kind: "fill",
+      base: { prompt: "Quiero ___ sopa, por favor. (another)", answer: "otra", hint: "otro libro — NEVER un otro libro. English 'another' already contains 'an'." },
+      variations: [
+        { prompt: "Enséñeme ___ libros. (other ones — different)", answer: "otros", en: "Show me other books." },
+      ],
+    },
+    {
+      id: "translate-determiners",
+      scenario: "group words in a full sentence",
+      kind: "translate",
+      base: { prompt: "Another coffee, please.", answer: "Otro café, por favor." },
+      variations: [
+        { prompt: "Someday I'll live in California.", answer: "Algún día viviré en California." },
+      ],
+    },
+  ],
+
+  "reflexive-pronouns": [
+    {
+      id: "reflexive-pronoun-forms",
+      scenario: "me, te, se, nos, os, se — doer and receiver are the same",
+      kind: "fill",
+      base: { prompt: "Ricardo ___ afeita todas las mañanas.", answer: "se", hint: "me ducho, te lavas, se afeita, nos acostamos, os levantáis, se levantan." },
+      variations: [
+        { prompt: "Nosotros ___ acostamos a las diez.", answer: "nos", en: "We go to bed at ten." },
+      ],
+    },
+    {
+      id: "body-article-clicks",
+      scenario: "body parts take el/la — the reflexive pronoun already says whose",
+      kind: "fill",
+      base: { prompt: "Me lavo ___ pelo.", answer: "el", hint: "Not mi pelo — me lavo EL pelo: the pronoun marks the owner, the article marks the part." },
+      variations: [
+        { prompt: "Se pone ___ chaqueta.", answer: "la", en: "He puts on his jacket." },
+      ],
+    },
+    {
+      id: "reciprocal",
+      scenario: "nos/se can mean each other",
+      kind: "fill",
+      base: { prompt: "___ queremos mucho.", answer: "Nos", hint: "nos queremos = we love each other (or ourselves) — context decides." },
+      variations: [
+        { prompt: "___ vemos mañana. (each other — we)", answer: "Nos", en: "We'll see each other tomorrow." },
+      ],
+    },
+    {
+      id: "translate-reflexive-pronouns",
+      scenario: "reflexive pronouns in a full sentence",
+      kind: "translate",
+      base: { prompt: "We get up late.", answer: "Nos levantamos tarde." },
+      variations: [
+        { prompt: "She washes her hands.", answer: "Se lava las manos." },
+      ],
+    },
+  ],
+
+  "place-prepositions": [
+    {
+      id: "position-pairs",
+      scenario: "encima de / debajo de / dentro de",
+      kind: "fill",
+      base: { prompt: "El libro está ___ la mesa. (on top of)", answer: "encima de", hint: "They're phrases, not single words — the de follows: encima de, debajo de, dentro de." },
+      variations: [
+        { prompt: "El gato está ___ la silla. (under)", answer: "debajo de", en: "The cat is under the chair." },
+      ],
+    },
+    {
+      id: "cerca-lejos",
+      scenario: "cerca de / lejos de (and del contraction)",
+      kind: "fill",
+      base: { prompt: "Vivimos ___ la escuela. (near)", answer: "cerca de", hint: "cerca de la escuela; cerca DEL centro (de + el)." },
+      variations: [
+        { prompt: "El cine está cerca ___ centro.", answer: "del", en: "The cinema is near downtown." },
+      ],
+    },
+    {
+      id: "estar-location-prep",
+      scenario: "location compounds ride with estar",
+      kind: "fill",
+      base: { prompt: "El coche está ___ la casa. (far from)", answer: "lejos de", hint: "Location is estar territory: está lejos de…" },
+      variations: [
+        { prompt: "El hotel está ___ del centro. (next to — al lado)", answer: "al lado", en: "The hotel is next to downtown.", accept: ["al lado"] },
+      ],
+    },
+    {
+      id: "translate-place-preps",
+      scenario: "compound prepositions in a sentence",
+      kind: "translate",
+      base: { prompt: "We live near the cinema.", answer: "Vivimos cerca del cine." },
+      variations: [
+        { prompt: "The cat is inside the box.", answer: "El gato está dentro de la caja." },
+      ],
+    },
+  ],
+
+  "demonstratives": [
+    {
+      id: "three-distances",
+      scenario: "este (near me) / ese (near you) / aquel (far from both)",
+      kind: "fill",
+      base: { prompt: "___ gato es negro. (this)", answer: "Este", hint: "este/esta here; ese/esa there (by you); aquel/aquella far from both." },
+      variations: [
+        { prompt: "___ libro es viejo. (that one — far away)", answer: "Aquel", en: "That book (over there) is old." },
+      ],
+    },
+    {
+      id: "demonstrative-agreement",
+      scenario: "full agreement, with a noun or alone",
+      kind: "fill",
+      base: { prompt: "___ chica es amiga de Ana. (that girl — near you)", answer: "Esa", hint: "Ese/esa agree with the noun; they also stand alone: ¿este o ese?" },
+      variations: [
+        { prompt: "___ casas son pequeñas. (those — far from both)", answer: "Aquellas", en: "Those houses (far away) are small." },
+      ],
+    },
+    {
+      id: "time-pointing",
+      scenario: "este año (now) / ese año (that mentioned past) / aquel verano (remote)",
+      kind: "fill",
+      base: { prompt: "___ año estudio mucho. (this year)", answer: "Este", hint: "Time points too: este año = now; aquel verano = a remote past." },
+      variations: [
+        { prompt: "___ verano trabajé mucho. (that summer — remote)", answer: "Aquel", en: "That summer I worked a lot." },
+      ],
+    },
+    {
+      id: "translate-demonstratives",
+      scenario: "demonstratives in a full sentence",
+      kind: "translate",
+      base: { prompt: "This house is small and that one (near you) is big.", answer: "Esta casa es pequeña y esa es grande." },
+      variations: [
+        { prompt: "This year I'm studying a lot.", answer: "Este año estudio mucho." },
+      ],
+    },
+  ],
+
+  "quantity-words": [
+    {
+      id: "mucho-poco",
+      scenario: "mucho/poco with full agreement",
+      kind: "fill",
+      base: { prompt: "No tengo ___ tiempo. (a lot)", answer: "mucho", hint: "mucho/a, muchos/as agree with the noun: mucho tiempo, muchas personas." },
+      variations: [
+        { prompt: "Tengo ___ tiempo. (little)", answer: "poco", en: "I have little time." },
+        { prompt: "Hay ___ personas. (many)", answer: "muchas", en: "There are many people." },
+      ],
+    },
+    {
+      id: "demasiado-suficiente",
+      scenario: "demasiado (too much) and suficiente(s)",
+      kind: "fill",
+      base: { prompt: "Hay ___ gente en el cine. (too much)", answer: "demasiada", hint: "demasiado agrees: demasiada gente; suficiente pan, suficientes sillas." },
+      variations: [
+        { prompt: "Hay ___ sillas. (enough)", answer: "suficientes", en: "There are enough chairs." },
+      ],
+    },
+    {
+      id: "alguien-nadie",
+      scenario: "alguien/algo vs nadie/nada",
+      kind: "fill",
+      base: { prompt: "___ está en casa. (someone)", answer: "Alguien", hint: "alguien = someone; algo = something; nadie = no one; nada = nothing." },
+      variations: [
+        { prompt: "No hay ___ en casa. (no one)", answer: "nadie", en: "There's no one at home." },
+      ],
+    },
+    {
+      id: "translate-quantity",
+      scenario: "quantity words in a full sentence",
+      kind: "translate",
+      base: { prompt: "I have little time.", answer: "Tengo poco tiempo." },
+      variations: [
+        { prompt: "Someone is at home.", answer: "Alguien está en casa." },
+      ],
+    },
+  ],
 };

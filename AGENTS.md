@@ -24,6 +24,7 @@ The extraction pipeline (scripts, commands, draft→live promotion workflow, OCR
 - `docs/content-plan.md` — curriculum structure, star path, authoring format.
 - `docs/build-plan.md` — current phase and what "done" means per phase. Check this before large changes.
 - `docs/development.md` — commands, conventions, testing, deploy checklist.
+- `docs/discovery.md` — requested-but-unscheduled design work (light mode). Read it before restyling anything.
 - `docs/follow-up-ideas.md` — parked ideas. Do not implement from this doc unless asked.
 
 ## Stack (do not substitute)
