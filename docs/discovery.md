@@ -1,10 +1,11 @@
 # Discovery — design notes & future surface work
 
-Ideas parked here have been explicitly requested or agreed, but aren't
-scheduled yet. When one gets picked up, promote it to its own section in
-`build-plan.md` (or `content-plan.md` for content work).
+Design detail for backlog items lives here once picked up; the ranked
+backlog itself is in `docs/follow-up-ideas.md`. When an item becomes the
+next thing to build, promote it to its own section in `build-plan.md`
+(or `content-plan.md` for content work).
 
-## Light mode (requested 2026-12)
+## Light mode (next up — backlog #1)
 
 The app is currently dark-only. Light mode is planned — treat these as
 constraints discovered while building dark-only:
@@ -28,12 +29,6 @@ constraints discovered while building dark-only:
   works for both.
 - `prefers-color-scheme` media query is the natural default; a manual
   toggle stored in localStorage can follow.
-- Writer: exercise cards, reader (tap-to-gloss + inline translations),
-  and the conjugation feedback are the highest-traffic surfaces — QA
-  light mode there first.
-
-## Also on the radar (from learner feedback)
-
-- Server-side cache for Wiktionary lookups (each lookup refetches).
-- Per-group quotas for the vocabulary builder when one theme dominates
-  the daily batch.
+- QA priority: exercise cards, reader (tap-to-gloss + inline
+  translations), and conjugation feedback — the highest-traffic
+  surfaces — first.
