@@ -9,6 +9,7 @@ import { WritingSession } from "./features/writing/WritingSession";
 import { StatsPage } from "./features/stats/StatsPage";
 import { BuilderScreen } from "./features/builder/BuilderScreen";
 import { PracticeScreen } from "./features/practice/PracticeScreen";
+import { MistakesScreen } from "./features/practice/MistakesScreen";
 import { ConjugationScreen } from "./features/conjugate/ConjugationScreen";
 import { DictionaryPage } from "./features/dictionary/DictionaryPage";
 import { Nav } from "./features/nav/Nav";
@@ -155,6 +156,15 @@ export default function App() {
       <main className="app">
         <Nav route={route} dueCount={dueCount} />
         <PracticeScreen />
+      </main>
+    );
+  }
+
+  if (route.name === "mistakes") {
+    return (
+      <main className="app">
+        <Nav route={route} dueCount={dueCount} />
+        <MistakesScreen />
       </main>
     );
   }

@@ -141,6 +141,9 @@ export function PracticeScreen() {
             </button>
           ))}
         </div>
+        <a href="#/fix" className="stat-link" style={{ marginTop: "1rem" }}>
+          → fix mistakes (fresh variations of what you missed)
+        </a>
         <a href="#/" className="back">← home</a>
       </div>
     );

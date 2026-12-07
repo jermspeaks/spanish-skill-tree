@@ -202,3 +202,9 @@
     font-size: 0.8rem;
   }
 }
+
+/* reuse stat-link inside practice list */
+.practice .stat-link {
+  display: inline-block;
+  font-size: 0.85rem;
+}

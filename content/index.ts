@@ -7,6 +7,7 @@ import { concepts, edges } from "./graph";
 import { lessons } from "./lessons";
 import { vocab } from "./vocab";
 import { sentences } from "./sentences";
+import { exercises } from "./exercises";
 
 /**
  * The full validated content bundle. Single source of truth for what gets
@@ -31,6 +32,7 @@ export function buildBundle(): ContentBundle {
     edges,
     vocab,
     sentences,
+    exercises,
   };
 
   const parsed = contentBundleSchema.safeParse(bundle);

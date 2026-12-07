@@ -15,6 +15,7 @@ export function parseHash(hash: string): Route {
   if (h === "stats") return { name: "stats" };
   if (h === "build") return { name: "builder" };
   if (h === "practice") return { name: "practice" };
+  if (h === "fix") return { name: "mistakes" };
   if (h === "conjugate") return { name: "conjugate" };
   if (h === "map") return { name: "map" };
   // Default (and "#/") is the home page; the star path lives at #/map.
@@ -32,6 +33,7 @@ export type Route =
   | { name: "stats" }
   | { name: "builder" }
   | { name: "practice" }
+  | { name: "mistakes" }
   | { name: "conjugate" };
 
 export function useRoute(): Route {

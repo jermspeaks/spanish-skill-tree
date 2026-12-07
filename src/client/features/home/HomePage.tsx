@@ -1,3 +1,5 @@
+import { useEffect, useState } from "react";
+import { api } from "../../api";
 import { type GraphNode } from "../../../shared/graph";
 
 const STATUS_LABEL: Record<string, string> = {
@@ -16,6 +18,14 @@ export function HomePage({
   graph: GraphNode[] | null;
   dueCount: number | null;
 }) {
+  const [missCount, setMissCount] = useState<number | null>(null);
+  useEffect(() => {
+    api
+      .mistakesQueue()
+      .then((r) => setMissCount(r.items.length))
+      .catch(() => setMissCount(null));
+  }, []);
+
   const next = (graph ?? [])
     .filter((n) => n.status === "available" || n.status === "in_progress")
     .sort((a, b) => a.sortKey - b.sortKey)
@@ -50,6 +60,14 @@ export function HomePage({
           <span className="dot" />
           <span className="title">{dueCount} cards due</span>
           <span className="state">reviews</span>
+        </a>
+      )}
+
+      {missCount !== null && missCount > 0 && (
+        <a href="#/fix" className="lesson-row lesson-row--review">
+          <span className="dot" />
+          <span className="title">{missCount} exercises to fix</span>
+          <span className="state">mistakes</span>
         </a>
       )}
 

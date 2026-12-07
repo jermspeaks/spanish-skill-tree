@@ -2,7 +2,6 @@ import { Hono } from "hono";
 import { z } from "zod";
 import type { AppEnv } from "../middleware/access";
 import { containsTerm } from "../grade";
-import { conceptRowSchema } from "./checkpoint";
 import {
   gradeWriting,
   selectWriting,
@@ -30,6 +29,12 @@ const vocabRowSchema = z.object({
   example_sentence: z.string().nullable(),
   state: z.number().nullable(),
   due: z.number().nullable(),
+});
+
+const conceptRowSchema = z.object({
+  id: z.string(),
+  title: z.string(),
+  examples: z.string(),
 });
 
 const examplePairSchema = z.object({ es: z.string(), en: z.string() });

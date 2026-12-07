@@ -70,6 +70,21 @@ for (const d of parsedDrills) {
   );
 }
 
+// Exercises are stateless content: rebuild them wholesale (the miss bank
+// is app state and is never touched here). Every item gets a row; the
+// base (variant 0) runs in the lesson, variations feed mistake practice.
+statements.push("DELETE FROM exercise;");
+for (const [conceptId, families] of Object.entries(bundle.exercises)) {
+  families.forEach((f, idx) => {
+    [f.base, ...f.variations].forEach((item, variant) => {
+      const exId = `${conceptId}:${f.id}#${variant}`;
+      statements.push(
+        `INSERT INTO exercise (id, concept_id, idx, family_id, variant, kind, scenario, prompt, answer, accept, en, hint) VALUES ('${esc(exId)}', '${esc(conceptId)}', ${idx}, '${esc(f.id)}', ${variant}, '${f.kind}', '${esc(f.scenario)}', '${esc(item.prompt)}', '${esc(item.answer)}', '${esc(JSON.stringify(item.accept))}', ${item.en ? `'${esc(item.en)}'` : "NULL"}, ${item.hint ? `'${esc(item.hint)}'` : "NULL"});`,
+      );
+    });
+  });
+}
+
 const sql = statements.join("\n");
 const dir = mkdtempSync(join(tmpdir(), "ssp-sync-"));
 const file = join(dir, "content.sql");

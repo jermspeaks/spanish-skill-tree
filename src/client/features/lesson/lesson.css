@@ -310,3 +310,38 @@
     min-width: 10rem;
   }
 }
+
+/* Exercise card: one question at a time, typed answer */
+.exercise-card {
+  border: 1px solid #2c3547;
+  border-radius: 12px;
+  padding: 1.1rem;
+  background: #161b26;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.exercise-card--done {
+  border-color: #3a4358;
+}
+
+.exercise-kind {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7385;
+  margin: 0;
+}
+
+.exercise-prompt {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.exercise-en {
+  color: #8f97ab;
+  font-size: 0.9rem;
+  margin: 0;
+}

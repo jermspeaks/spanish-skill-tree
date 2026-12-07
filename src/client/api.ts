@@ -95,6 +95,28 @@ async function request<T>(method: string, path: string, body?: unknown): Promise
 export const api = {
   graph: () => request<GraphPayload>("GET", "/api/graph"),
   lesson: (id: string) => request<LessonPayload>("GET", `/api/lesson/${id}`),
+  exercises: (conceptId: string) =>
+    request<ExercisePayload>("GET", `/api/concept/${conceptId}/exercises`),
+  checkExercise: (conceptId: string, itemId: string, text: string) =>
+    request<{ expected: string; score: number }>(
+      "POST",
+      `/api/concept/${conceptId}/exercises/check`,
+      { itemId, text },
+    ),
+  submitExercises: (
+    conceptId: string,
+    answers: { itemId: string; text: string }[],
+  ) =>
+    request<ExerciseResult>("POST", `/api/concept/${conceptId}/exercises`, { answers }),
+  mistakesQueue: () => request<{ items: MistakeItem[] }>("GET", "/api/practice/mistakes"),
+  submitMistakes: (
+    answers: { familyId: string; conceptId: string; text: string }[],
+  ) =>
+    request<{ results: { familyId: string; expected: string; got: string; score: number }[] }>(
+      "POST",
+      "/api/practice/mistakes",
+      { answers },
+    ),
   me: () => request<{ email: string }>("GET", "/api/me"),
   vocabulary: () => request<{ entries: VocabEntry[] }>("GET", "/api/vocabulary"),
   reviewQueue: (limit = 20) =>
@@ -109,13 +131,6 @@ export const api = {
   }) => request<{ id: number }>("POST", "/api/vocabulary", body),
   grade: (vocabId: number, grade: 1 | 2 | 3 | 4) =>
     request<{ card: unknown }>("POST", `/api/vocabulary/${vocabId}/review`, { grade }),
-  checkpoint: (conceptId: string) =>
-    request<CheckpointPayload>("GET", `/api/concept/${conceptId}/checkpoint`),
-  submitCheckpoint: (
-    conceptId: string,
-    answers: { itemId: string; text: string }[],
-  ) =>
-    request<CheckpointResult>("POST", `/api/concept/${conceptId}/checkpoint`, { answers }),
   readingSession: (limit = 10) =>
     request<{ items: ReadingItem[] }>("GET", `/api/reading/session?limit=${limit}`),
   completeReading: (
@@ -223,15 +238,28 @@ export type StatsPayload = {
   ts: number;
 };
 
-type CheckpointPayload = {
+type ExercisePayload = {
   conceptId: string;
   title: string;
-  items: { id: string; kind: string; prompt: string; example: string | null }[];
+  fallback: boolean;
+  items: { id: string; kind: string; prompt: string; en: string | null; hint: string | null }[];
 };
 
-export type CheckpointResult = {
+export type ExerciseResult = {
   score: number;
   mastered: boolean;
   results: { itemId: string; kind: string; expected: string; got: string; score: number }[];
   unlocked: { id: string; title: string }[];
+};
+
+export type MistakeItem = {
+  id: string;
+  kind: string;
+  prompt: string;
+  en: string | null;
+  hint: string | null;
+  scenario: string;
+  conceptId: string;
+  conceptTitle: string;
+  familyId: string;
 };
