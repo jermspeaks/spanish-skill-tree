@@ -17,7 +17,8 @@ Content lives in `content/` as typed, zod-validated TS/JSON, versioned in git:
 ```
 content/
 ├── graph.ts          # concept nodes + prerequisite edges (single source of truth)
-├── lessons/*.ts      # lesson bodies: markdown + examples + checkpoint spec
+├── lessons/*.ts      # lesson bodies: markdown + examples + vocab
+├── exercises.ts      # authored exercise families per concept (see Practice & mastery)
 ├── vocab/*.ts        # seed vocabulary per theme, with example sentences
 └── sentences.ts      # reading sentence bank, tagged with vocab + concepts required
 ```
@@ -89,11 +90,31 @@ Reading exercises scale with the graph:
 2. **Guided production**: fill prompts using specific required words (checks uses_count).
 3. **Free production**: short paragraph prompts; graded against reference answer + self-review; your unknown words get harvested into the dictionary.
 
-## Checkpoints & mastery
+## Practice & mastery
 
-- Each concept has a checkpoint: a mixed exercise (conjugation drill + mini-translation + one reading sentence using the concept).
-- Mastery = checkpoint score ≥ 0.8. Mastery unlocks dependents. `mastery` decays subtly and spaced checkpoints keep nodes warm — the map visually dims when concepts need review.
-- The "suggested next" panel (like Khan's left rail) = due reviews + available checkpoints ranked by graph position.
+Lessons end in **practice**, not a carbon-copy checkpoint: authored
+typed-answer exercises (`content/exercises.ts`), one question at a time
+(fill-in-the-blank and EN→ES translation), instant feedback, pass ≥ 0.8
+→ mastered, which unlocks dependents.
+
+- **Families.** Each family (`ExerciseFamily`) drills ONE scenario the
+  lesson teaches — its `scenario` names it ("mío/tuyo after ser",
+  "el before stressed a-"). The `base` item runs in the lesson;
+  `variations` are the same scenario on fresh sentences.
+- **No carbon copies.** `buildBundle` rejects any exercise whose prompt
+  or answer duplicates a lesson example — practice must ask fresh
+  questions. Fill prompts must contain `___`; translate prompts are the
+  English sentence (no `en` field).
+- **Grading.** `src/server/exercises.ts::gradeExercise` — authored
+  `answer` + `accept` alternates, accent-miss = 0.9, else word overlap.
+- **Mistake bank.** Missed items land in `exercise_miss` (migration
+  0008); mistake practice (`#/fix`) serves a fresh VARIATION of the
+  missed scenario, rotating by miss count; a correct answer clears it.
+- **Coverage rule.** Every usage pattern a lesson teaches should have a
+  family — coverage is the authoring contract, not just item count.
+  Concepts without authored exercises yet fall back to typed vocab
+  recall (no example leak); authoring the remaining concepts is tracked
+  in `docs/follow-up-ideas.md`.
 
 ## Content sources (extracted textbooks)
 
