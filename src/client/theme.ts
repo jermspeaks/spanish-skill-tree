@@ -1,11 +1,14 @@
 /**
  * Theme switching: data-theme="light" | "dark" on <html>.
- * The inline script in index.html resolves the stored preference
- * (or the system setting) before first paint; this module owns
- * changes after that. No "auto" state persists — the toggle picks a
- * side; delete the localStorage key to follow the system again.
+ * The inline script in index.html resolves the choice (or the system
+ * setting) before first paint; this module owns changes after that.
+ *
+ * The toggle cycles three choices: system → light → dark → system.
+ * "system" removes the stored key so the app follows the OS setting
+ * (live) — the inline script resolves it the same way.
  */
 export type Theme = "light" | "dark";
+export type ThemeChoice = Theme | "system";
 
 const KEY = "ssp-theme";
 
@@ -13,31 +16,45 @@ function systemTheme(): Theme {
   return window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
 }
 
-export function storedTheme(): Theme | null {
+function resolved(choice: ThemeChoice): Theme {
+  return choice === "system" ? systemTheme() : choice;
+}
+
+export function getChoice(): ThemeChoice {
   const t = localStorage.getItem(KEY);
-  return t === "light" || t === "dark" ? t : null;
+  return t === "light" || t === "dark" ? t : "system";
 }
 
+/** The palette actually on screen. */
 export function currentTheme(): Theme {
-  return storedTheme() ?? systemTheme();
+  return resolved(getChoice());
 }
 
-export function setTheme(t: Theme) {
-  localStorage.setItem(KEY, t);
+function apply(t: Theme) {
   document.documentElement.dataset.theme = t;
 }
 
-export function toggleTheme(): Theme {
-  const next = currentTheme() === "light" ? "dark" : "light";
-  setTheme(next);
+export function setChoice(choice: ThemeChoice) {
+  if (choice === "system") {
+    localStorage.removeItem(KEY);
+  } else {
+    localStorage.setItem(KEY, choice);
+  }
+  apply(resolved(choice));
+}
+
+export function cycleTheme(): ThemeChoice {
+  const next: ThemeChoice =
+    getChoice() === "system" ? "light" : getChoice() === "light" ? "dark" : "system";
+  setChoice(next);
   return next;
 }
 
-/** Follow system changes while the user hasn't picked a side. */
+/** Follow system changes while the user is on "system". */
 export function watchSystemTheme() {
-  if (storedTheme()) return;
+  if (getChoice() !== "system") return;
   const mq = window.matchMedia("(prefers-color-scheme: light)");
   mq.addEventListener("change", () => {
-    document.documentElement.dataset.theme = systemTheme();
+    if (getChoice() === "system") apply(systemTheme());
   });
 }

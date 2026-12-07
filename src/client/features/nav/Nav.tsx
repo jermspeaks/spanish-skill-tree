@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useRoute } from "../../useRoute";
 import type { Route } from "../../useRoute";
-import { currentTheme, toggleTheme, type Theme } from "../../theme";
+import { cycleTheme, getChoice, type ThemeChoice } from "../../theme";
 
 /**
  * One hash router instance drives App; this just renders nav links.
@@ -17,7 +17,12 @@ export function Nav({
   dueCount: number | null;
 }) {
   const [open, setOpen] = useState(false);
-  const [theme, setThemeState] = useState<Theme>(currentTheme());
+  const [choice, setChoice] = useState<ThemeChoice>(getChoice());
+  const nextLabel: Record<ThemeChoice, string> = {
+    system: "light",
+    light: "dark",
+    dark: "system",
+  };
   const links: { href: string; label: string; active: boolean }[] = [
     { href: "#/", label: "home", active: route.name === "home" },
     { href: "#/dictionary", label: "dictionary", active: route.name === "dictionary" },
@@ -31,7 +36,7 @@ export function Nav({
   ];
 
   const onNavigate = () => setOpen(false);
-  const onToggleTheme = () => setThemeState(toggleTheme());
+  const onCycleTheme = () => setChoice(cycleTheme());
 
   return (
     <nav className={`nav ${open ? "nav--open" : ""}`}>
@@ -66,14 +71,14 @@ export function Nav({
         <button
           type="button"
           className="nav-theme"
-          title={theme === "light" ? "switch to dark" : "switch to light"}
-          aria-label={theme === "light" ? "switch to dark mode" : "switch to light mode"}
+          title={`theme: ${choice} — click for ${nextLabel[choice]}`}
+          aria-label={`theme is ${choice}; switch to ${nextLabel[choice]} mode`}
           onClick={() => {
-            onToggleTheme();
+            onCycleTheme();
             setOpen(false);
           }}
         >
-          {theme === "light" ? "☾ dark" : "☀ light"}
+          {choice === "light" ? "☀ light" : choice === "dark" ? "☾ dark" : "◐ system"}
         </button>
       </div>
     </nav>

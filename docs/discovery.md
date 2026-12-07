@@ -22,11 +22,11 @@ The app supports both palettes. What shipped, and the standing rules:
   `--on-accent`, chip borders (`--ok-deep` etc.), star-map node tokens,
   and washes (`--overlay`, `--hover-wash`, `--shadow`, glows).
 - **Switching:** `data-theme="light"|"dark"` on `<html>`, resolved by a
-  tiny inline script in `index.html` before first paint (no flash) —
-  stored choice in `localStorage("ssp-theme")`, else the system
-  preference (followed live until the user picks a side). Toggle lives
-  in the nav (`src/client/theme.ts`); delete the stored key to return
-  to system-following.
+  tiny inline script in `index.html` before first paint (no flash). The
+  nav toggle cycles **system → light → dark → system**
+  (`src/client/theme.ts`): "system" removes the stored
+  `localStorage("ssp-theme")` key and follows the OS setting live;
+  light/dark pin a side.
 - **Status colors kept their affordances in light mode:** dim text
   stayed a step darker than background; "mastered" gold became a dark
   gold as text but kept a visible gold as fill/stroke; map node fills
