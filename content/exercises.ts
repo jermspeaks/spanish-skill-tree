@@ -3536,4 +3536,1834 @@ export const exercises: Record<string, ExerciseFamily[]> = {
       ],
     },
   ],
+
+  "c1-article-uses": [
+    {
+      id: "category-vs-specific",
+      scenario: "category objects stay bare; specific ones keep the article",
+      kind: "fill",
+      base: { prompt: "¿Dónde están ___ llaves? (the specific ones I lost)", answer: "las", hint: "C1 sharpens the contrast: the category (patatas y huevos) stays bare; the specific lost keys take las." },
+      variations: [
+        { prompt: "___ llaves están en la mesa. (my specific keys)", answer: "Las", en: "The keys are on the table." },
+      ],
+    },
+    {
+      id: "designation-verbs",
+      scenario: "designation verbs drop the article (hacer, nombrar, declarar)",
+      kind: "fill",
+      base: { prompt: "La han ___ directora. (made)", answer: "hecho", hint: "After hacer/nombrar/elegir, the role complement takes no article: la han hecho directora." },
+      variations: [
+        { prompt: "Nos nombraron ___. (representatives)", answer: "representantes", en: "They named us representatives." },
+      ],
+    },
+    {
+      id: "unique-article",
+      scenario: "the unique one keeps its article (El Presidente, el sol)",
+      kind: "fill",
+      base: { prompt: "___ Presidente está preocupado.", answer: "El", hint: "There's exactly one — the article marks uniqueness, not just gender." },
+      variations: [
+        { prompt: "___ luna es bonita esta noche.", answer: "La", en: "The moon is pretty tonight." },
+      ],
+    },
+    {
+      id: "translate-article-uses",
+      scenario: "the unique article in a full sentence",
+      kind: "translate",
+      base: { prompt: "The moon is beautiful.", answer: "La luna es bonita." },
+      variations: [
+        { prompt: "The sun is hot.", answer: "El sol está caliente." },
+      ],
+    },
+  ],
+
+  "c1-article-value": [
+    {
+      id: "un-picasso",
+      scenario: "un/una before a name = a work BY that person",
+      kind: "fill",
+      base: { prompt: "En el museo hay ___ Picasso. (one painting by him)", answer: "un", hint: "un Picasso = a painting by Picasso; un no counts people, it counts works." },
+      variations: [
+        { prompt: "Hay ___ Velázquez en esta sala.", answer: "un", en: "There's a Velázquez in this room." },
+      ],
+    },
+    {
+      id: "un-intensifier",
+      scenario: "un/una as an intensifier: es una santa",
+      kind: "fill",
+      base: { prompt: "Mi madre es ___ santa. (a total saint)", answer: "una", hint: "un/una can mean 'a real/total…': es una santa — praise, not counting." },
+      variations: [
+        { prompt: "Es ___ señor problema. (a hell of a problem)", answer: "un", en: "It's a real problem." },
+      ],
+    },
+    {
+      id: "family-plural",
+      scenario: "los + surname = the family",
+      kind: "fill",
+      base: { prompt: "___ Garcías viven en la ciudad. (the Garcías — family)", answer: "Los", hint: "Family-style plural: los Garcías, los García Ríos." },
+      variations: [
+        { prompt: "___ Pérez están aquí. (the Pérez family)", answer: "Los", en: "The Pérezes are here." },
+      ],
+    },
+    {
+      id: "translate-article-value",
+      scenario: "article-on-names in a full sentence",
+      kind: "translate",
+      base: { prompt: "The Garcías live here.", answer: "Los Garcías viven aquí." },
+      variations: [
+        { prompt: "My mother is a saint.", answer: "Mi madre es una santa." },
+      ],
+    },
+  ],
+
+  "c1-article-lo": [
+    {
+      id: "amount-exclamation",
+      scenario: "el/la + noun + que — the amount exclamation",
+      kind: "fill",
+      base: { prompt: "¡___ sed que tengo! (how thirsty I am)", answer: "La", hint: "The article measures the amount: ¡El frío que hacía!, ¡La sed que tengo!" },
+      variations: [
+        { prompt: "¡___ calor que hace hoy! (how hot)", answer: "El", en: "How hot it is today!" },
+      ],
+    },
+    {
+      id: "la-de",
+      scenario: "la de + noun multiplies (what a heap of)",
+      kind: "fill",
+      base: { prompt: "¡___ de libros que tiene! (what a lot of books)", answer: "La", hint: "La de + noun = what a (heap/lot) of…" },
+      variations: [
+        { prompt: "¡___ de gente que había! (what a crowd)", answer: "La", en: "What a lot of people there were!" },
+      ],
+    },
+    {
+      id: "lo-quality",
+      scenario: "lo + adjective/adverb — the quality exclamation",
+      kind: "fill",
+      base: { prompt: "No sabes ___ lista que es. (how smart)", answer: "lo", hint: "lo + adjective: no sabes lo lista que es — you don't know HOW smart." },
+      variations: [
+        { prompt: "¡___ mal que conduce! (how badly)", answer: "Lo", en: "How badly he drives!" },
+      ],
+    },
+    {
+      id: "lo-abstract",
+      scenario: "lo + adjective alone = the thing that is (Lo importante)",
+      kind: "fill",
+      base: { prompt: "___ importante es estudiar. (what matters)", answer: "Lo", hint: "lo + adjective names the abstract quality: lo importante, lo difícil." },
+      variations: [
+        { prompt: "___ difícil es aceptarlo. (the hard thing)", answer: "Lo", en: "The hard thing is accepting it." },
+      ],
+    },
+    {
+      id: "translate-lo",
+      scenario: "the abstract lo in a full sentence",
+      kind: "translate",
+      base: { prompt: "You have no idea how smart she is.", answer: "No sabes lo lista que es." },
+      variations: [
+        { prompt: "What a lot of books he has!", answer: "¡La de libros que tiene!" },
+      ],
+    },
+  ],
+
+  "c1-demonstratives-values": [
+    {
+      id: "esta-ana",
+      scenario: "este + name = complaint or fondness",
+      kind: "fill",
+      base: { prompt: "¡___ Ana! Siempre llega tarde. (that Ana!)", answer: "Esta", hint: "este/esta + name expresses moderate complaint or admiration." },
+      variations: [
+        { prompt: "¡___ Arroyo es encantador! (this Arroyo fellow)", answer: "Este", en: "This Arroyo fellow is charming." },
+      ],
+    },
+    {
+      id: "pejorative-ese",
+      scenario: "este/ese can put someone down",
+      kind: "fill",
+      base: { prompt: "Este tío es ___ (tonto — silly)", answer: "tonto", hint: "With a downgraded tone: ¡Este tío es tonto! — Ese amigo tuyo no me gusta nada." },
+      variations: [
+        { prompt: "Ese amigo ___ no me gusta nada. (of yours)", answer: "tuyo", en: "I don't like that friend of yours at all." },
+      ],
+    },
+    {
+      id: "postposed-article",
+      scenario: "behind the noun the demonstrative needs the article (El tío ese)",
+      kind: "fill",
+      base: { prompt: "El tío ___ está loco. (that guy — behind the noun)", answer: "ese", hint: "Front: ese tío. Behind: EL tío ese — the article carries the definiteness." },
+      variations: [
+        { prompt: "La niña ___ no tiene ni idea. (that girl — behind the noun)", answer: "esa", en: "That girl has no idea." },
+      ],
+    },
+    {
+      id: "translate-demonstratives-c1",
+      scenario: "postposed demonstratives in a full sentence",
+      kind: "translate",
+      base: { prompt: "That girl has no idea.", answer: "La niña esa no tiene ni idea." },
+      variations: [
+        { prompt: "That Ana! She's always late.", answer: "¡Esta Ana! Siempre llega tarde." },
+      ],
+    },
+  ],
+
+  "c1-adjective-values": [
+    {
+      id: "state-change-verbs",
+      scenario: "parece / resultar / seguir + agreeing adjective",
+      kind: "fill",
+      base: { prompt: "El café ___ frío. (seems)", answer: "parece", hint: "State-and-change verbs take agreeing adjectives: parece, resulta, sigue, permanece." },
+      variations: [
+        { prompt: "Esa casa es nueva, pero ___ antigua. (seems)", answer: "parece", en: "That house is new, but it looks old." },
+      ],
+    },
+    {
+      id: "volverse-quedarse",
+      scenario: "volverse (become) and quedarse + adjective",
+      kind: "fill",
+      base: { prompt: "Julián se ha vuelto ___. (lazy)", answer: "perezoso", hint: "volverse = to become (it agrees); se quedaron dormidos = they fell asleep." },
+      variations: [
+        { prompt: "Se ___ dormidos. (they fell asleep — quedarse)", answer: "quedaron", en: "They fell asleep." },
+      ],
+    },
+    {
+      id: "front-position-set",
+      scenario: "the short front set: buena, mejor, peor, primer…",
+      kind: "fill",
+      base: { prompt: "Es ___ persona. (a good person — adjective in front)", answer: "una buena", hint: "bueno/malo/mejor/peor/primer/último ride in front: una buena persona." },
+      variations: [
+        { prompt: "Es ___ profesora que tengo. (the best — front)", answer: "la mejor", en: "She's the best teacher I have." },
+      ],
+    },
+    {
+      id: "translate-adjectives-c1",
+      scenario: "verb-adjectives in a full sentence",
+      kind: "translate",
+      base: { prompt: "That car seems old.", answer: "Ese coche parece viejo." },
+      variations: [
+        { prompt: "My brother seems serious.", answer: "Mi hermano parece serio." },
+      ],
+    },
+  ],
+
+  "c1-modifiers": [
+    {
+      id: "degree-ladder",
+      scenario: "muy / bastante / algo / poco / nada",
+      kind: "fill",
+      base: { prompt: "Ernesto no es ___ listo. (not at all)", answer: "nada", hint: "The ladder: muy (+++) · bastante (++) · algo (+) · poco (−) · nada (−−)." },
+      variations: [
+        { prompt: "El café está ___ caliente. (quite — bastante)", answer: "bastante", en: "The coffee is quite hot." },
+      ],
+    },
+    {
+      id: "todo-agrees-subject",
+      scenario: "todo + adjective = completely, agreeing with the SUBJECT",
+      kind: "fill",
+      base: { prompt: "Llegué ___ mojada. (completely — feminine speaker)", answer: "toda", hint: "todo agrees with the SUBJECT, not the adjective's logic: llegué toda mojada." },
+      variations: [
+        { prompt: "Los coches llegaron ___ llenos de barro.", answer: "todo", en: "The cars arrived all covered in mud." },
+      ],
+    },
+    {
+      id: "todo-noun-essence",
+      scenario: "todo + noun = the essence of (todo corazón)",
+      kind: "fill",
+      base: { prompt: "Mi madre es ___ corazón. (all heart)", answer: "todo", hint: "The noun names what the person is made of: todo corazón, todo risas." },
+      variations: [
+        { prompt: "Margarita era todo ___. (all smiles — risas)", answer: "risas", en: "Margarita was all smiles." },
+      ],
+    },
+    {
+      id: "translate-modifiers",
+      scenario: "intensifiers in a full sentence",
+      kind: "translate",
+      base: { prompt: "She is all smiles.", answer: "Es toda risas." },
+      variations: [
+        { prompt: "I arrived completely soaked.", answer: "Llegué toda mojada." },
+      ],
+    },
+  ],
+
+  "c1-possessives-lo-mio": [
+    {
+      id: "el-mio",
+      scenario: "el mío — the specific thing that's mine",
+      kind: "fill",
+      base: { prompt: "Mi coche está roto. → ___ está roto. (mine)", answer: "El mío", hint: "el mío / la mía stands in for the thing: el mío está roto." },
+      variations: [
+        { prompt: "La mía es grande. (mine — a house)", answer: "La mía", en: "Mine (the house) is big." },
+      ],
+    },
+    {
+      id: "lo-mio",
+      scenario: "lo mío — the abstract mine (music is my thing)",
+      kind: "fill",
+      base: { prompt: "___ es la música. (music is my thing)", answer: "Lo mío", hint: "No noun behind it — lo mío names what's mine in the abstract." },
+      variations: [
+        { prompt: "___ es cocinar. (cooking is my thing)", answer: "Lo mío", en: "Cooking is my thing." },
+      ],
+    },
+    {
+      id: "typical-possessive",
+      scenario: "mi/su marking the usual — my usual armchair, my usual beer",
+      kind: "fill",
+      base: { prompt: "Prefiero ver el fútbol en casa, en ___ sillón. (my usual)", answer: "mi", hint: "The possessive characterizes rather than owns: mi sillón, mi cerveza, mis buenas razones." },
+      variations: [
+        { prompt: "Tenía ___ buenas razones. (my own)", answer: "mis", en: "I had my own good reasons." },
+      ],
+    },
+    {
+      id: "translate-lo-mio",
+      scenario: "C1 possessives in a full sentence",
+      kind: "translate",
+      base: { prompt: "Ours is small.", answer: "El nuestro es pequeño." },
+      variations: [
+        { prompt: "Cooking is my thing.", answer: "Lo mío es cocinar." },
+      ],
+    },
+  ],
+
+  "c1-distributives": [
+    {
+      id: "todas-article",
+      scenario: "todas + las/mis/estas + noun",
+      kind: "fill",
+      base: { prompt: "___ las habitaciones tienen ventanas. (all the rooms)", answer: "Todas", hint: "todas + article + noun: todas las habitaciones, todos mis libros." },
+      variations: [
+        { prompt: "___ mis libros están aquí.", answer: "Todos", en: "All my books are here." },
+      ],
+    },
+    {
+      id: "standalone-todos",
+      scenario: "standalone a todos / te los puedes llevar todos",
+      kind: "fill",
+      base: { prompt: "Te los puedes llevar ___. (all of them)", answer: "todos", hint: "When context fills the gap, todo stands alone: os espero a todos." },
+      variations: [
+        { prompt: "Os espero a ___. (all of you)", answer: "todos", en: "I'm waiting for all of you." },
+      ],
+    },
+    {
+      id: "todo-generic",
+      scenario: "todo + singular noun, no article = the whole class",
+      kind: "fill",
+      base: { prompt: "___ hombre quiere ser libre. (every man)", answer: "Todo", hint: "Singular + no article = the abstract class: todo hombre quiere ser libre." },
+      variations: [
+        { prompt: "___ niño juega. (every child)", answer: "Todo", en: "Every child plays." },
+      ],
+    },
+    {
+      id: "de-todo",
+      scenario: "preposition + todo = everything in that domain",
+      kind: "fill",
+      base: { prompt: "Sabe ___ todo. (about everything)", answer: "de", hint: "de todo, para todo, con todo — the preposition opens the domain." },
+      variations: [
+        { prompt: "Sirve ___ todo. (it serves for anything)", answer: "para", en: "It serves for anything." },
+      ],
+    },
+    {
+      id: "sendos",
+      scenario: "sendos = one each, exactly one per head",
+      kind: "fill",
+      base: { prompt: "Les dio ___ regalos a los niños. (one each)", answer: "sendos", hint: "sendos = apiece, NOT several: one gift per child." },
+      variations: [
+        { prompt: "Les dieron ___ entradas a los niños. (one each)", answer: "sendas", en: "They gave the children one ticket each.", accept: ["sendas"] },
+      ],
+    },
+    {
+      id: "translate-distributives",
+      scenario: "distributives in a full sentence",
+      kind: "translate",
+      base: { prompt: "Take all of them.", answer: "Te los puedes llevar todos." },
+      variations: [
+        { prompt: "He knows about everything.", answer: "Sabe de todo." },
+      ],
+    },
+  ],
+
+  "c1-ser-estar-values": [
+    {
+      id: "temporary-on-purpose",
+      scenario: "estar makes a permanent-sounding fact temporary on purpose",
+      kind: "fill",
+      base: { prompt: "Este año ___ muy ocupado. (this year only)", answer: "estoy", hint: "estar picks out the situation, not the essence: soy soltera, pero estoy feliz." },
+      variations: [
+        { prompt: "Mi madre ___ contenta hoy. (unusually so)", answer: "está", en: "My mother is happy today (unusually so)." },
+      ],
+    },
+    {
+      id: "identity-stays-ser",
+      scenario: "identification is always ser, even when temporary-sounding",
+      kind: "fill",
+      base: { prompt: "Esta va a ___ nuestra habitación. (be — it identifies)", answer: "ser", hint: "The photo identifies → ser: este soy yo; esta va a ser nuestra habitación." },
+      variations: [
+        { prompt: "Este soy ___ cuando era pequeño. (me — identity)", answer: "yo", en: "This is me when I was little." },
+      ],
+    },
+    {
+      id: "complaint-reading",
+      scenario: "estar highlights the deviation from the usual",
+      kind: "fill",
+      base: { prompt: "La sopa ___ fría. (and that's annoying)", answer: "está", hint: "Está frío (annoying state) vs es frío (a cold dish by nature)." },
+      variations: [
+        { prompt: "El café ___ frío, y quiero uno caliente.", answer: "está", en: "The coffee is cold (and that's a problem)." },
+      ],
+    },
+    {
+      id: "translate-ser-estar-c1",
+      scenario: "the two cameras in a full sentence",
+      kind: "translate",
+      base: { prompt: "This year I'm very busy.", answer: "Este año estoy muy ocupado." },
+      variations: [
+        { prompt: "I'm single, but I'm happy.", answer: "Soy soltera, pero estoy feliz.", accept: ["Soy soltero, pero estoy feliz."] },
+      ],
+    },
+  ],
+
+  "c1-present-values": [
+    {
+      id: "historical-present",
+      scenario: "the historical present: past told as present",
+      kind: "fill",
+      base: { prompt: "Colón ___ en 1451. (is born — historical present)", answer: "nace", hint: "Narrative past told in the present: Colón nace en 1451, llega a América." },
+      variations: [
+        { prompt: "En 1492 ___ a América. (llega — the vivid past)", answer: "llega", en: "In 1492 he reaches America." },
+      ],
+    },
+    {
+      id: "hace-que",
+      scenario: "hace + time + que = how long it hasn't happened",
+      kind: "fill",
+      base: { prompt: "___ dos años que no la veo. (it's been two years)", answer: "Hace", hint: "hace… que + present: Hace dos años que no la veo — English reaches for the perfect; Spanish stays present." },
+      variations: [
+        { prompt: "Hace mucho que no ___ tacos. (como)", answer: "como", en: "I haven't eaten tacos in a long time." },
+      ],
+    },
+    {
+      id: "translate-present-values",
+      scenario: "hace… que in a full sentence",
+      kind: "translate",
+      base: { prompt: "I haven't been to California in five years.", answer: "Hace cinco años que no voy a California." },
+      variations: [
+        { prompt: "I haven't seen her in two years.", answer: "Hace dos años que no la veo." },
+      ],
+    },
+  ],
+
+  "c1-progressives": [
+    {
+      id: "pronouns-ride-front",
+      scenario: "object pronouns ride before estar",
+      kind: "fill",
+      base: { prompt: "___ estamos cuidando los gatos a Clara. (to her)", answer: "Le", hint: "The progressive takes pronouns like any conjugated verb — before estar: le estamos cuidando." },
+      variations: [
+        { prompt: "Lo ___ escribiendo ahora. (I'm — estoy)", answer: "estoy", en: "I'm writing it now." },
+      ],
+    },
+    {
+      id: "annoyance-reading",
+      scenario: "estar + gerund + siempre = a repeated action that irritates",
+      kind: "fill",
+      base: { prompt: "Está ___ llegando tarde. (always — and it bothers me)", answer: "siempre", hint: "siempre + simple present = neutral; siempre + progressive = complaint." },
+      variations: [
+        { prompt: "Está siempre ___ (perder — losing the keys).", answer: "perdiendo", en: "He's always losing the keys." },
+      ],
+    },
+    {
+      id: "fast-narration",
+      scenario: "fast-action narration stays in the simple present",
+      kind: "fill",
+      base: { prompt: "Alberto ___ la pelota. (passes — sports commentary)", answer: "pasa", hint: "Commentary and quick sequences don't use the progressive — too slow." },
+      variations: [
+        { prompt: "Se ___ por la banda y centra. (adentra — moves in)", answer: "adentra", en: "He moves down the wing and centers." },
+      ],
+    },
+    {
+      id: "translate-progressives-c1",
+      scenario: "the C1 progressive in a full sentence",
+      kind: "translate",
+      base: { prompt: "We're looking after her cats.", answer: "Le estamos cuidando los gatos." },
+      variations: [
+        { prompt: "He's always arriving late.", answer: "Está siempre llegando tarde." },
+      ],
+    },
+  ],
+
+  "c1-past-system": [
+    {
+      id: "four-cameras",
+      scenario: "the four past cameras: hice, hacía, he hecho, estaba haciendo",
+      kind: "fill",
+      base: { prompt: "Anoche ___ a Sofía. (vi — the event)", answer: "vi", hint: "hice = event · hacía = background · he hecho = open window · estaba haciendo = interrupted scene." },
+      variations: [
+        { prompt: "Cuando ___ ruso, fui dos veces a Rusia. (estudiar — background)", answer: "estudiaba", en: "When I was studying Russian, I went to Russia twice." },
+      ],
+    },
+    {
+      id: "sequences-preterite",
+      scenario: "chained finished actions run in preterite",
+      kind: "fill",
+      base: { prompt: "Llegué a casa, me ___ una aspirina y me acosté.", answer: "tomé", hint: "One, then the next, then the next — all preterite." },
+      variations: [
+        { prompt: "Llegué a casa y me ___. (I went to bed — acostarse)", answer: "acosté", en: "I got home and went to bed." },
+      ],
+    },
+    {
+      id: "scene-vs-event",
+      scenario: "the imperfect paints the scene the preterite walks through",
+      kind: "fill",
+      base: { prompt: "Cuando llegamos, las calles ___ desiertas. (estar — the scene)", answer: "estaban", hint: "Arrival = event (llegamos); empty streets = scene (estaban)." },
+      variations: [
+        { prompt: "Cuando vivíamos en Viena, ___ a la ópera. (ir — habit)", answer: "íbamos", en: "When we lived in Vienna, we went to the opera." },
+      ],
+    },
+    {
+      id: "translate-past-system",
+      scenario: "choosing the camera in a full sentence",
+      kind: "translate",
+      base: { prompt: "Last night I saw Sofía.", answer: "Anoche vi a Sofía." },
+      variations: [
+        { prompt: "I got home and went to bed.", answer: "Llegué a casa y me acosté." },
+      ],
+    },
+  ],
+
+  "c1-pluscuamperfecto-values": [
+    {
+      id: "explanation-tense",
+      scenario: "había + participle EXPLAINS a past state",
+      kind: "fill",
+      base: { prompt: "¿Por qué te detuvieron? ___ robado en una tienda.", answer: "Había", hint: "The earlier past explains the later one: se había robado → te detuvieron." },
+      variations: [
+        { prompt: "No había luz porque se ___ averiado un enchufe.", answer: "había", en: "There was no light because a socket had broken." },
+      ],
+    },
+    {
+      id: "time-line-test",
+      scenario: "which past action finished first takes había",
+      kind: "fill",
+      base: { prompt: "Cuando me avisó, yo ya ___ firmado el contrato.", answer: "había", hint: "Firmado (1) came before avisó (2) → había firmado." },
+      variations: [
+        { prompt: "Cuando llegué, ya ___ comido. (haber)", answer: "había", en: "When I arrived, I had already eaten." },
+      ],
+    },
+    {
+      id: "translate-pluscuamperfecto-c1",
+      scenario: "the explanation tense in a full sentence",
+      kind: "translate",
+      base: { prompt: "When he called me, I had already signed.", answer: "Cuando me llamó, ya había firmado." },
+      variations: [
+        { prompt: "He had spent all the money.", answer: "Se había gastado todo el dinero." },
+      ],
+    },
+  ],
+
+  "c1-duration-expressions": [
+    {
+      id: "llevar-duration",
+      scenario: "llevar carries time: llevo dos años en California",
+      kind: "fill",
+      base: { prompt: "___ dos años en California. (I've been)", answer: "Llevo", hint: "Present of llevar + time = how long you've been in a state." },
+      variations: [
+        { prompt: "¿Cuánto tiempo ___ aquí? (do you have — llevas)", answer: "llevas", en: "How long have you been here?" },
+      ],
+    },
+    {
+      id: "llevar-gerund",
+      scenario: "llevar + time + gerund = ongoing activity",
+      kind: "fill",
+      base: { prompt: "Llevo una semana ___ español. (studying)", answer: "estudiando", hint: "Gerund for ongoing (estudiando), participle for settled state (jubilado)." },
+      variations: [
+        { prompt: "Llevo dos años ___. (retired — jubilado)", answer: "jubilado", en: "I've been retired for two years." },
+      ],
+    },
+    {
+      id: "hacia-que",
+      scenario: "hacía + time + que + imperfect = past duration",
+      kind: "fill",
+      base: { prompt: "___ dos años que conocía a Sonia. (I had known)", answer: "Hacía", hint: "The present's hace… que shifted one tense back: hacía dos años que…" },
+      variations: [
+        { prompt: "¡Hacía un siglo que no nos ___! (veíamos)", answer: "veíamos", en: "It had been forever since we'd seen each other." },
+      ],
+    },
+    {
+      id: "translate-duration",
+      scenario: "duration expressions in a full sentence",
+      kind: "translate",
+      base: { prompt: "I had known her for two years when we married.", answer: "Hacía dos años que la conocía cuando nos casamos." },
+      variations: [
+        { prompt: "I've been studying Spanish for a week.", answer: "Llevo una semana estudiando español." },
+      ],
+    },
+  ],
+
+  "c1-future-values": [
+    {
+      id: "future-conjecture",
+      scenario: "the simple future guesses about NOW (Estará enfermo)",
+      kind: "fill",
+      base: { prompt: "No ha venido. — ___ enfermo. (he's probably)", answer: "Estará", hint: "No date given → the future conjectures about the present: estará, costará." },
+      variations: [
+        { prompt: "Está todo cerrado. — ___ de vacaciones. (they're probably)", answer: "Estarán", en: "Everything's closed — they're probably on vacation." },
+      ],
+    },
+    {
+      id: "compound-future",
+      scenario: "habrá + participle = finished before a future moment",
+      kind: "fill",
+      base: { prompt: "En diciembre, ya ___ nacido el niño. (will have been born)", answer: "habrá", hint: "habrá/habré + participle: an action completed before another future moment." },
+      variations: [
+        { prompt: "Cuando llegues, yo ya ___ comido. (haber)", answer: "habré", en: "By the time you arrive, I'll have eaten." },
+      ],
+    },
+    {
+      id: "translate-future-values",
+      scenario: "future values in a full sentence",
+      kind: "translate",
+      base: { prompt: "He's probably sick.", answer: "Estará enfermo." },
+      variations: [
+        { prompt: "By December the baby will have been born.", answer: "En diciembre ya habrá nacido el niño." },
+      ],
+    },
+  ],
+
+  "c1-conditional-values": [
+    {
+      id: "conditional-past-conjecture",
+      scenario: "the simple conditional guesses about the PAST",
+      kind: "fill",
+      base: { prompt: "¿Dónde está Alberto? — ___ en el jardín. (he was probably)", answer: "Estaría", hint: "Same job the future does for the present — the conditional conjectures the past: estaría en el jardín." },
+      variations: [
+        { prompt: "¿Cuántos años tenías? — ___ once. (I'd guess)", answer: "tendría", en: "How old were you? — I'd guess eleven." },
+      ],
+    },
+    {
+      id: "compound-conditional",
+      scenario: "habría + participle = unreal past result",
+      kind: "fill",
+      base: { prompt: "Yo ___ trabajado en California. (would have)", answer: "habría", hint: "habría/habríamos + participle: would have… (but didn't)." },
+      variations: [
+        { prompt: "Con otro entrenador no ___ ganado. (we wouldn't have won)", answer: "habríamos", en: "With another coach we wouldn't have won." },
+      ],
+    },
+    {
+      id: "translate-conditional-values",
+      scenario: "unreal past in a full sentence",
+      kind: "translate",
+      base: { prompt: "We wouldn't have won.", answer: "No habríamos ganado." },
+      variations: [
+        { prompt: "I would have worked in California.", answer: "Yo habría trabajado en California." },
+      ],
+    },
+  ],
+
+  "c1-wish-formulas": [
+    {
+      id: "ojala",
+      scenario: "¡Ojalá…! + subjunctive — the strongest wish",
+      kind: "fill",
+      base: { prompt: "¡Ojalá ___ en casa! (estar — they)", answer: "estén", hint: "ojalá + whatever subjunctive form the person needs: ojalá estén, ojalá tengas." },
+      variations: [
+        { prompt: "¡Ojalá ___ suerte mañana! (tener — you)", answer: "tengas", en: "I hope you have luck tomorrow!" },
+      ],
+    },
+    {
+      id: "que-wish",
+      scenario: "¡Que + subjunctive! — the third-person wish",
+      kind: "fill",
+      base: { prompt: "¡___ tengas buen viaje! (may you have)", answer: "Que", hint: "Drop the verb entirely — que carries the wish: ¡Que tengas buen viaje!" },
+      variations: [
+        { prompt: "¡Que no les ___ nada! (pase — may nothing happen)", answer: "pase", en: "May nothing happen to them!" },
+      ],
+    },
+    {
+      id: "translate-wish-formulas",
+      scenario: "wish formulas in a full sentence",
+      kind: "translate",
+      base: { prompt: "May nothing happen to them!", answer: "¡Que no les pase nada!" },
+      variations: [
+        { prompt: "I hope they're home!", answer: "¡Ojalá estén en casa!" },
+      ],
+    },
+  ],
+
+  "c1-subjunctive-values": [
+    {
+      id: "need-triggers",
+      scenario: "necesito que + subjunctive",
+      kind: "fill",
+      base: { prompt: "Necesito que me ___ (ayudar — you help me).", answer: "ayudes", hint: "Same shape as quiero que: trigger + que + subjunctive." },
+      variations: [
+        { prompt: "Necesito que ___ (venir, tú) mañana.", answer: "vengas", en: "I need you to come tomorrow." },
+      ],
+    },
+    {
+      id: "feelings-c1",
+      scenario: "bother and shame: molesta que, lástima que",
+      kind: "fill",
+      base: { prompt: "Es una ___ que dejes de trabajar. (shame)", answer: "lástima", hint: "es una lástima que, me molesta que, me pone nervioso que — all subjunctive." },
+      variations: [
+        { prompt: "¿Te ___ que fume? (does it bother you)", answer: "molesta", en: "Does it bother you if I smoke?" },
+      ],
+    },
+    {
+      id: "approval-c1",
+      scenario: "me parece bien que + subjunctive",
+      kind: "fill",
+      base: { prompt: "Me ___ bien que protesten. (seems — approval)", answer: "parece", hint: "Approval also pulls it: me parece bien que…" },
+      variations: [
+        { prompt: "Me pone nervioso que ___ (gritar — you shout).", answer: "grites", en: "It makes me nervous that you shout." },
+      ],
+    },
+    {
+      id: "translate-subj-values",
+      scenario: "C1 triggers in a full sentence",
+      kind: "translate",
+      base: { prompt: "I need you to come.", answer: "Necesito que vengas." },
+      variations: [
+        { prompt: "It's a shame that you're quitting.", answer: "Es una lástima que dejes de trabajar." },
+      ],
+    },
+  ],
+
+  "c1-opinion-moods": [
+    {
+      id: "past-assert",
+      scenario: "past reporting asserts → indicative",
+      kind: "fill",
+      base: { prompt: "Pensé que ___ en casa. (estabas — I thought you WERE)", answer: "estabas", hint: "Asserted → indicative, even in the past: pensé que estabas." },
+      variations: [
+        { prompt: "Pensé que ___ difícil. (ser — it was — I thought)", answer: "era", en: "I thought it was difficult." },
+      ],
+    },
+    {
+      id: "past-deny",
+      scenario: "past reporting denies → imperfect subjunctive",
+      kind: "fill",
+      base: { prompt: "No pensé que ___ en casa. (estar — you)", answer: "estuvieras", hint: "Denied → imperfect subjunctive: no pensé que estuvieras." },
+      variations: [
+        { prompt: "No pensé que ___ difícil. (ser)", answer: "fuera", en: "I didn't think it was difficult." },
+      ],
+    },
+    {
+      id: "perfect-zone",
+      scenario: "recent past: creo que han / no creo que hayan",
+      kind: "fill",
+      base: { prompt: "No creo que ___ tenido suerte. (haber — they)", answer: "hayan", hint: "Perfect indicative asserts (han tenido); perfect subjunctive denies (no creo que hayan)." },
+      variations: [
+        { prompt: "Creo que ___ tenido suerte. (haber — they have)", answer: "han", en: "I think they've had luck." },
+      ],
+    },
+    {
+      id: "translate-opinion-moods",
+      scenario: "the mood fork across time in a full sentence",
+      kind: "translate",
+      base: { prompt: "I didn't think you were at home.", answer: "No pensé que estuvieras en casa." },
+      variations: [
+        { prompt: "I thought you were at home.", answer: "Pensé que estabas en casa." },
+      ],
+    },
+  ],
+
+  "c1-imperfect-subjunctive-values": [
+    {
+      id: "past-wish-value",
+      scenario: "past wishes in the imperfect subjunctive",
+      kind: "fill",
+      base: { prompt: "Siento que no ___ venir anoche. (poder — you all)", answer: "pudierais", hint: "The tense ignores the clock: past wish, present complaint, future hypothetical." },
+      variations: [
+        { prompt: "Quería que me ___ (ayudar, tú).", answer: "ayudaras", en: "I wanted you to help me." },
+      ],
+    },
+    {
+      id: "ojala-past",
+      scenario: "¡Ojalá + imperfect subjunctive! for past regret",
+      kind: "fill",
+      base: { prompt: "¡Ojalá lo ___! (aprobar — he had passed)", answer: "aprobara", hint: "Past regret: ojalá lo aprobara — he didn't." },
+      variations: [
+        { prompt: "¡Ojalá ___ más joven! (ser — if only I were)", answer: "fuera", en: "If only I were younger!" },
+      ],
+    },
+    {
+      id: "quien-ni-que",
+      scenario: "¡Quién fuera…! and ¡Ni que…!",
+      kind: "fill",
+      base: { prompt: "¡___ fuera más joven! (if only I were younger)", answer: "Quién", hint: "¡Quién fuera…! = if only I were; ¡Ni que estuviésemos en invierno! = as if…" },
+      variations: [
+        { prompt: "¡Ni que ___ en invierno! (estar — we)", answer: "estuviésemos", en: "As if it were winter!", accept: ["estuviéramos"] },
+      ],
+    },
+    {
+      id: "translate-imp-subj-values",
+      scenario: "the loose tense in a full sentence",
+      kind: "translate",
+      base: { prompt: "If only I were younger!", answer: "¡Quién fuera más joven!" },
+      variations: [
+        { prompt: "I wanted you to help me.", answer: "Quería que me ayudaras." },
+      ],
+    },
+  ],
+
+  "c1-compound-subjunctive": [
+    {
+      id: "haya-perfect",
+      scenario: "perfect subjunctive: haya + participle",
+      kind: "fill",
+      base: { prompt: "¡Ojalá ___ regresado ya mis padres! (hayan)", answer: "hayan", hint: "subjunctive haber + participle: ojalá hayan regresado — recent past, uncertain." },
+      variations: [
+        { prompt: "Es imposible que lo ___ hecho él. (haya)", answer: "haya", en: "It's impossible that he did it." },
+      ],
+    },
+    {
+      id: "hubiera-pluperfect",
+      scenario: "pluperfect subjunctive: hubiera + participle",
+      kind: "fill",
+      base: { prompt: "¡Ojalá ___ ganado! (hubiera — if only he had won)", answer: "hubiera", hint: "imperfect-subjunctive haber + participle: regret about what didn't happen." },
+      variations: [
+        { prompt: "¡Ojalá te ___ hecho caso! (hubiera — I had listened)", answer: "hubiera", en: "If only I had listened to you!" },
+      ],
+    },
+    {
+      id: "si-hubiera",
+      scenario: "si + pluperfect subjunctive → habría",
+      kind: "fill",
+      base: { prompt: "Si ___ estudiado, habría aprobado. (hubiera)", answer: "hubiera", hint: "The si-clause of every unreal past: si hubiera estudiado, habría aprobado." },
+      variations: [
+        { prompt: "Si hubieras estudiado, ___ aprobado. (habrías)", answer: "habrías", en: "If you had studied, you would have passed." },
+      ],
+    },
+    {
+      id: "translate-compound-subj",
+      scenario: "compound subjunctives in a full sentence",
+      kind: "translate",
+      base: { prompt: "If only I had listened to you!", answer: "¡Ojalá te hubiera hecho caso!" },
+      variations: [
+        { prompt: "I hope you've done it well.", answer: "Espero que lo hayas hecho bien." },
+      ],
+    },
+  ],
+
+  "c1-subjunctive-future-value": [
+    {
+      id: "alguien-que-hable",
+      scenario: "undefined noun → relative goes subjunctive",
+      kind: "fill",
+      base: { prompt: "Necesitan ___ que hable español. (someone — no one specific)", answer: "alguien", hint: "The person/amount doesn't exist yet → subjunctive: alguien que hable." },
+      variations: [
+        { prompt: "Busco una chica que ___ francés. (hable — some girl who speaks it)", answer: "hable", en: "I'm looking for a girl who speaks French." },
+      ],
+    },
+    {
+      id: "indicative-contrast",
+      scenario: "defined noun → indicative (the person is real)",
+      kind: "fill",
+      base: { prompt: "Conozco a alguien que ___ español. (habla — the person is real)", answer: "habla", hint: "I know the person → indicative: alguien que habla." },
+      variations: [
+        { prompt: "Compra todo el pan que ___ (necesitar — however much you need).", answer: "necesites", en: "Buy all the bread you need." },
+      ],
+    },
+    {
+      id: "cuando-quieras",
+      scenario: "unrealized time keeps the subjunctive (cuando quieras)",
+      kind: "fill",
+      base: { prompt: "Ven ___ quieras. (whenever)", answer: "cuando", hint: "No moment fixed → subjunctive: cuando quieras, cuando puedas." },
+      variations: [
+        { prompt: "Ven cuando ___ (poder — you can — whenever).", answer: "puedas", en: "Come whenever you can." },
+      ],
+    },
+    {
+      id: "translate-indeterminate",
+      scenario: "the indeterminate subjunctive in a full sentence",
+      kind: "translate",
+      base: { prompt: "I know someone who speaks Spanish.", answer: "Conozco a alguien que habla español." },
+      variations: [
+        { prompt: "They need someone who speaks Spanish.", answer: "Necesitan alguien que hable español." },
+      ],
+    },
+  ],
+
+  "c1-pronoun-values": [
+    {
+      id: "contrast-forces-pronoun",
+      scenario: "the pronoun appears only for contrast or clarification",
+      kind: "fill",
+      base: { prompt: "___ no tenemos móvil. (WE — contrast)", answer: "Nosotros", hint: "The ending already says who — pronouns appear only for contrast (nosotros…) or clarification." },
+      variations: [
+        { prompt: "¿Cuándo acabaste ___ la carrera? (tú — clarifying who)", answer: "tú", en: "When did YOU finish your degree?" },
+      ],
+    },
+    {
+      id: "unknown-agent",
+      scenario: "never ellos for an unknown subject — use se or a noun",
+      kind: "fill",
+      base: { prompt: "___ me han llamado. (someone unknown — Se)", answer: "Se", hint: "Their calling me ≠ Ellos me han llamado. Unknown agents: se me ha llamado / unos vecinos…" },
+      variations: [
+        { prompt: "___ vecinos me han llamado. (some neighbors — a noun)", answer: "Unos", en: "Some neighbors have called me." },
+      ],
+    },
+    {
+      id: "mismo-ello",
+      scenario: "él mismo (himself) and ello (a whole idea)",
+      kind: "fill",
+      base: { prompt: "___ mismo lo hizo. (HE did it himself)", answer: "Él", hint: "él mismo = emphasis on identity; ello = a neuter 'it' for a whole idea." },
+      variations: [
+        { prompt: "No quiero hablar más de ___. (it — the whole idea)", answer: "ello", en: "I don't want to talk about it anymore." },
+      ],
+    },
+    {
+      id: "translate-pronoun-values",
+      scenario: "pronoun emphasis in a full sentence",
+      kind: "translate",
+      base: { prompt: "I'm going to talk about it (the whole idea).", answer: "Voy a hablar de ello." },
+      variations: [
+        { prompt: "He did it himself.", answer: "Él mismo lo hizo.", accept: ["Lo hizo él mismo."] },
+      ],
+    },
+  ],
+
+  "c1-object-pronouns-values": [
+    {
+      id: "caer-bien",
+      scenario: "caer bien/mal + IO — the like/dislike idiom",
+      kind: "fill",
+      base: { prompt: "¿Os ___ bien mis amigos? (do you like them)", answer: "caen", hint: "caer bien/mal + IO pronoun = to land well/badly with someone — fixed chunks like gustar." },
+      variations: [
+        { prompt: "Me ___ mal que grites. (it bothers me)", answer: "cae", en: "I don't like it when you shout." },
+      ],
+    },
+    {
+      id: "hacer-caso",
+      scenario: "hacer caso + IO = pay attention to",
+      kind: "fill",
+      base: { prompt: "No ___ hace caso nadie. (pay attention to them)", answer: "les", hint: "hacer caso a alguien → hacerle caso: no les hace caso nadie." },
+      variations: [
+        { prompt: "___ hace caso. (pay attention to me)", answer: "Me", en: "Pay attention to me." },
+      ],
+    },
+    {
+      id: "impersonal-le",
+      scenario: "impersonal se + le is the polite standard",
+      kind: "fill",
+      base: { prompt: "___ le ve muy bien. (Se — impersonal + le)", answer: "Se", hint: "Inside impersonal se constructions, le/les is the polite standard everywhere." },
+      variations: [
+        { prompt: "___ han regalado unas entradas. (me)", answer: "Me", en: "They've given me some tickets." },
+      ],
+    },
+    {
+      id: "translate-object-values",
+      scenario: "the IO idioms in a full sentence",
+      kind: "translate",
+      base: { prompt: "Nobody pays them any attention.", answer: "No les hace caso nadie." },
+      variations: [
+        { prompt: "Do you like my friends?", answer: "¿Os caen bien mis amigos?" },
+      ],
+    },
+  ],
+
+  "c1-reflexive-values": [
+    {
+      id: "accidental-se",
+      scenario: "se + IO + verb = things that happen to you (se me olvidó)",
+      kind: "fill",
+      base: { prompt: "Se ___ olvidó el libro. (me — it happened to me)", answer: "me", hint: "The accidental se: no blame, no agency — the event lands on you: se me olvidó." },
+      variations: [
+        { prompt: "Se ___ cayó el vaso. (us — the glass fell on us)", answer: "nos", en: "We dropped the glass (it fell on us)." },
+      ],
+    },
+    {
+      id: "benefit-se",
+      scenario: "the se marks whose benefit — even if someone else does it",
+      kind: "fill",
+      base: { prompt: "Los Virizuela se han ___ un chalé en la sierra. (hecho — built for themselves)", answer: "hecho", hint: "The builder built it; the se marks whose: se han hecho un chalé." },
+      variations: [
+        { prompt: "Tengo que ___ el pelo. (cortarme — the hairdresser cuts it)", answer: "cortarme", en: "I have to get my hair cut." },
+      ],
+    },
+    {
+      id: "si-consigo",
+      scenario: "para sí / consigo — the third-person self",
+      kind: "fill",
+      base: { prompt: "Lo hizo para ___. (himself)", answer: "sí", hint: "After prepositions, third-person self = sí: para sí, con + sí → consigo." },
+      variations: [
+        { prompt: "Se llevó las llaves ___. (with him — consigo)", answer: "consigo", en: "He took the keys with him." },
+      ],
+    },
+    {
+      id: "translate-reflexive-values",
+      scenario: "the C1 reflexives in a full sentence",
+      kind: "translate",
+      base: { prompt: "The glass fell on us.", answer: "Se nos cayó el vaso." },
+      variations: [
+        { prompt: "I have to get my hair cut.", answer: "Tengo que cortarme el pelo." },
+      ],
+    },
+  ],
+
+  "c1-se-constructions": [
+    {
+      id: "impersonal-se-c1",
+      scenario: "impersonal se — and its subjunctive clause (se esperaba que lloviera)",
+      kind: "fill",
+      base: { prompt: "Cada vez ___ trabaja más y se gana menos.", answer: "se", hint: "se + third singular: se trabaja más — and it can pull a clause: se esperaba que lloviera." },
+      variations: [
+        { prompt: "___ esperaba que lloviera. (it was expected)", answer: "Se", en: "It was expected that it would rain." },
+      ],
+    },
+    {
+      id: "prohibition-la-gente",
+      scenario: "verbs that carry se can't go impersonal — la gente escapes",
+      kind: "fill",
+      base: { prompt: "___ gente se ducha mucho aquí. (La — not se)", answer: "La", hint: "~se ducha mucho is wrong — the verb already has se. La gente is the escape hatch." },
+      variations: [
+        { prompt: "___ gente trabaja mucho aquí. (people)", answer: "La", en: "People work a lot here." },
+      ],
+    },
+    {
+      id: "passive-se",
+      scenario: "passive se — the agent disappears",
+      kind: "fill",
+      base: { prompt: "___ necesitan extras. (are needed)", answer: "Se", hint: "se + verb + object: se necesitan extras — newspapers and instructions speak this way." },
+      variations: [
+        { prompt: "Se acusó ___ los detenidos de robo. (a — the person marker)", answer: "a", en: "The detained were accused of theft." },
+      ],
+    },
+    {
+      id: "translate-se-constructions",
+      scenario: "se constructions in a full sentence",
+      kind: "translate",
+      base: { prompt: "The detained were accused of theft.", answer: "Se acusó a los detenidos de robo." },
+      variations: [
+        { prompt: "Spanish is spoken here.", answer: "Se habla español aquí." },
+      ],
+    },
+  ],
+
+  "c1-relative-clauses": [
+    {
+      id: "restrictive-vs-explicative",
+      scenario: "the comma decides: restrictive (no comma) vs explicative (commas)",
+      kind: "fill",
+      base: { prompt: "¿Habéis visto los documentos ___ estaban en mi mesa? (that — identifies which)", answer: "que", hint: "Restrictive identifies which one — no comma. Explicative adds color — commas: Mi madre, que vive…" },
+      variations: [
+        { prompt: "Mi madre, ___ vive en California, habla español.", answer: "que", en: "My mother, who lives in California, speaks Spanish." },
+      ],
+    },
+    {
+      id: "article-que",
+      scenario: "after a preposition que grows an article (con la que)",
+      kind: "fill",
+      base: { prompt: "la chica ___ trabajo es de California. (with whom — con la que)", answer: "con la que", hint: "con/para/de + que needs the article: con la que; the heavier el cual/la cual is written register." },
+      variations: [
+        { prompt: "el libro ___ hablamos es bueno. (about which — del que)", answer: "del que", en: "the book we're talking about" },
+      ],
+    },
+    {
+      id: "cuyo",
+      scenario: "cuyo = the possessive relative, agreeing with the thing possessed",
+      kind: "fill",
+      base: { prompt: "Tengo un amigo ___ padre es fotógrafo. (whose)", answer: "cuyo", hint: "cuyo padre, cuya casa, cuyos libros — it agrees with the THING, formal register." },
+      variations: [
+        { prompt: "una escritora ___ libros son famosos (whose books)", answer: "cuyos", en: "a writer whose books are famous" },
+      ],
+    },
+    {
+      id: "translate-relatives-c1",
+      scenario: "C1 relatives in a full sentence",
+      kind: "translate",
+      base: { prompt: "Julián, who is younger than me, wants to retire.", answer: "Julián, que es más joven que yo, quiere jubilarse." },
+      variations: [
+        { prompt: "I have a friend whose father is a photographer.", answer: "Tengo un amigo cuyo padre es fotógrafo." },
+      ],
+    },
+  ],
+
+  "c1-interrogatives-values": [
+    {
+      id: "general-vs-specific",
+      scenario: "quién/qué general; cuál among specific options",
+      kind: "fill",
+      base: { prompt: "¿___ es tu profesor? (which — among options)", answer: "Cuál", hint: "General → quién/qué; specific from a set → cuál: ¿cuál es tu profesor?" },
+      variations: [
+        { prompt: "¿___ arquitecto trabajas? (with which architect)", answer: "Con qué", en: "Which architect do you work with?" },
+      ],
+    },
+    {
+      id: "por-que-no-suggestion",
+      scenario: "¿Por qué no…? = the invitation, not the reason question",
+      kind: "fill",
+      base: { prompt: "¿___ no llamamos a Lola? (why don't we)", answer: "Por qué", hint: "Indicative inside — it's an invitation: ¿por qué no llamamos a Lola?" },
+      variations: [
+        { prompt: "¿Por qué no ___ al cine? (vamos — shall we)", answer: "vamos", en: "Why don't we go to the cinema?" },
+      ],
+    },
+    {
+      id: "diablos-temper",
+      scenario: "interrogative + diablos/demonios = the temper",
+      kind: "fill",
+      base: { prompt: "¿Quién ___ te ha vendido este coche? (the devil)", answer: "diablos", hint: "diablos/demonios vent: ¿Quién diablos…?, ¿Dónde demonios…?" },
+      variations: [
+        { prompt: "¿Dónde ___ vive Mónica? (on earth)", answer: "demonios", en: "Where on earth does Mónica live?" },
+      ],
+    },
+    {
+      id: "translate-interrogatives-c1",
+      scenario: "C1 questions in a full sentence",
+      kind: "translate",
+      base: { prompt: "Where on earth does Mónica live?", answer: "¿Dónde demonios vive Mónica?" },
+      variations: [
+        { prompt: "Why don't we call Lola?", answer: "¿Por qué no llamamos a Lola?" },
+      ],
+    },
+  ],
+
+  "c1-exclamatives": [
+    {
+      id: "quien-iba-a",
+      scenario: "¡Quién iba a pensar…! — the surprise formula",
+      kind: "fill",
+      base: { prompt: "¡___ iba a pensar eso! (who would have thought)", answer: "Quién", hint: "Quién + iba a / podría + infinitive = who'd have thought / if only one could." },
+      variations: [
+        { prompt: "¡Quién ___ estar allí! (pudiera — if only one could)", answer: "pudiera", en: "If only one could be there!" },
+      ],
+    },
+    {
+      id: "que-de",
+      scenario: "¡Qué de…! and ¡Cuánta…! — quantity outbursts",
+      kind: "fill",
+      base: { prompt: "¡Qué ___ niños! (what a lot of)", answer: "de", hint: "¡Qué de niños! — the de multiplies the quantity." },
+      variations: [
+        { prompt: "¡___ gente! (how many people — cuánta)", answer: "Cuánta", en: "So many people!" },
+      ],
+    },
+    {
+      id: "vaya-noun",
+      scenario: "¡Vaya + noun! — the all-purpose exclaimer",
+      kind: "fill",
+      base: { prompt: "¡___ casa! (what a house)", answer: "Vaya", hint: "Vaya sticks before the noun: ¡Vaya casa! — admiration or disgust, tone decides." },
+      variations: [
+        { prompt: "¡___ día! (what a day)", answer: "Vaya", en: "What a day!" },
+      ],
+    },
+    {
+      id: "translate-exclamatives",
+      scenario: "exclamatives in a full sentence",
+      kind: "translate",
+      base: { prompt: "How many books!", answer: "¡Cuántos libros!" },
+      variations: [
+        { prompt: "What a day!", answer: "¡Vaya día!" },
+      ],
+    },
+  ],
+
+  "c1-mente-adverbs": [
+    {
+      id: "tilde-survives",
+      scenario: "-mente keeps the adjective's accent (fácilmente)",
+      kind: "fill",
+      base: { prompt: "Me lo dijo ___ (clearly — claro)", answer: "claramente", hint: "Feminine adjective + mente; fácil → fácilmente keeps its accent." },
+      variations: [
+        { prompt: "___ que no. (evidently — Evidentemente)", answer: "Evidentemente", en: "Evidently not." },
+      ],
+    },
+    {
+      id: "stacked-mente",
+      scenario: "stacked adverbs share one -mente tail (lenta y claramente)",
+      kind: "fill",
+      base: { prompt: "Habla ___ y claramente. (slowly — lenta)", answer: "lenta", hint: "Only the last one dresses up: lenta y claramente — never lentamente y claramente." },
+      variations: [
+        { prompt: "Lo hace ___ y rápidamente. (carefully — cuidadosa)", answer: "cuidadosa", en: "He does it carefully and quickly." },
+      ],
+    },
+    {
+      id: "mente-degree",
+      scenario: "-mente scales adjectives too (locamente enamorados)",
+      kind: "fill",
+      base: { prompt: "Están ___ enamorados. (madly — loca)", answer: "locamente", hint: "-mente also scales: locamente enamorados, profundamente interesado." },
+      variations: [
+        { prompt: "Están profundamente ___ (interesado — interested).", answer: "interesados", en: "They're deeply interested." },
+      ],
+    },
+    {
+      id: "translate-mente-c1",
+      scenario: "-mente adverbs in a full sentence",
+      kind: "translate",
+      base: { prompt: "She opened the door easily.", answer: "Abrió la puerta fácilmente." },
+      variations: [
+        { prompt: "Evidently, no.", answer: "Evidentemente que no." },
+      ],
+    },
+  ],
+
+  "c1-imperative-values": [
+    {
+      id: "nosotros-command",
+      scenario: "the nosotros imperative IS the nosotros subjunctive",
+      kind: "fill",
+      base: { prompt: "___ (pensar — let's think)", answer: "Pensemos", hint: "pensemos, no nos precipitemos — the first-person plural imperative is the subjunctive form." },
+      variations: [
+        { prompt: "___ (comer — let's eat)", answer: "Comamos", en: "Let's eat." },
+      ],
+    },
+    {
+      id: "negative-nosotros",
+      scenario: "negative nosotros keeps no + subjunctive",
+      kind: "fill",
+      base: { prompt: "No ___ precipitemos. (nos — let's not rush)", answer: "nos", hint: "Same machinery: no nos precipitemos, no nos levantemos." },
+      variations: [
+        { prompt: "No nos ___ (levantar — let's not get up).", answer: "levantemos", en: "Let's not get up." },
+      ],
+    },
+    {
+      id: "vamos-a-replacement",
+      scenario: "vamos a + infinitive replaces most nosotros commands",
+      kind: "fill",
+      base: { prompt: "___ a estudiar. (let's — spoken Latin America)", answer: "Vamos", hint: "In speech, vamos a + infinitive does the job of pensemos, comamos…" },
+      variations: [
+        { prompt: "___ a comer. (let's eat — spoken)", answer: "Vamos", en: "Let's eat." },
+      ],
+    },
+    {
+      id: "interjection-mira-venga",
+      scenario: "Mira / Venga / Anda — the attention getters",
+      kind: "fill",
+      base: { prompt: "___, creo que tienes razón. (Look)", answer: "Mira", hint: "mira/oye open sentences; ¡Anda! ¡Venga! ¡Fíjate! carry conversational warmth." },
+      variations: [
+        { prompt: "¡___, vamos! (Come on — Venga)", answer: "Venga", en: "Come on, let's go!" },
+      ],
+    },
+    {
+      id: "translate-imperative-values",
+      scenario: "the C1 imperative in a full sentence",
+      kind: "translate",
+      base: { prompt: "Let's not rush.", answer: "No nos precipitemos." },
+      variations: [
+        { prompt: "Look, I think you're right.", answer: "Mira, creo que tienes razón." },
+      ],
+    },
+  ],
+
+  "c1-infinitive-compound": [
+    {
+      id: "infinitive-as-idea",
+      scenario: "the infinitive is the verb's idea, any person, any time",
+      kind: "fill",
+      base: { prompt: "___ es mi sueño. (to be happy — ser feliz)", answer: "Ser feliz", hint: "Any person, any time — context decides: ser feliz, no querer, no saber." },
+      variations: [
+        { prompt: "Es peor no ___ que no saber. (querer — wanting)", answer: "querer", en: "Not wanting is worse than not knowing." },
+      ],
+    },
+    {
+      id: "compound-infinitive",
+      scenario: "haber + participle packs a whole past clause into two words",
+      kind: "fill",
+      base: { prompt: "___ estudiado fue un error. (not having — No haber)", answer: "No haber", hint: "The compound infinitive: no haber estudiado = not having studied." },
+      variations: [
+        { prompt: "Eso te pasa por ___ querido engañarme. (haber — for having tried)", answer: "haber", en: "That's what you get for having tried to trick me." },
+      ],
+    },
+    {
+      id: "translate-inf-compound",
+      scenario: "the compound infinitive in a full sentence",
+      kind: "translate",
+      base: { prompt: "That's what you get for having tried to trick me.", answer: "Eso te pasa por haber querido engañarme." },
+      variations: [
+        { prompt: "Not having studied was a mistake.", answer: "No haber estudiado fue un error." },
+      ],
+    },
+  ],
+
+  "c1-infinitive-constructions": [
+    {
+      id: "formal-gustar-family",
+      scenario: "nos complace invitarlos — the formal register",
+      kind: "fill",
+      base: { prompt: "Nos ___ invitarlos. (complace — we're pleased)", answer: "complace", hint: "The gustar family dresses up: nos complace, me interesa saber más." },
+      variations: [
+        { prompt: "Me ___ saber más. (interesa — I'm interested in)", answer: "interesa", en: "I'm interested in knowing more." },
+      ],
+    },
+    {
+      id: "merecer",
+      scenario: "merecer + infinitive (same subject) / que + subjunctive (different)",
+      kind: "fill",
+      base: { prompt: "___ ganar. (they deserved to — merecieron)", answer: "Merecieron", hint: "Same person → infinitive: merecieron ganar. Different → que + subj: mereces que te den." },
+      variations: [
+        { prompt: "Mereces que te ___ un premio. (den — they give you)", answer: "den", en: "You deserve to be given a prize." },
+      ],
+    },
+    {
+      id: "creo-infinitive",
+      scenario: "creo + infinitive — the neutral middle (creo tener razón)",
+      kind: "fill",
+      base: { prompt: "Creo ___ razón. (tener — I believe myself to be)", answer: "tener", hint: "Three shapes: creo tener (formal), creo que tengo (asserted), no creo que tenga (denied)." },
+      variations: [
+        { prompt: "No creo que ___ razón. (tener — denied → subjunctive)", answer: "tenga", en: "I don't think she's right." },
+      ],
+    },
+    {
+      id: "tener-que-past",
+      scenario: "tener que conjugated through time (tuve que, tenía que)",
+      kind: "fill",
+      base: { prompt: "___ ir. (I had to — tuve)", answer: "Tuve que", hint: "The obligation rides any tense: tuve que ir, tenía que quedarme." },
+      variations: [
+        { prompt: "Tenía que ___ hasta las diez. (quedarme)", answer: "quedarme", en: "I had to stay until ten." },
+      ],
+    },
+    {
+      id: "translate-inf-constructions",
+      scenario: "C1 infinitive constructions in a full sentence",
+      kind: "translate",
+      base: { prompt: "I had to go.", answer: "Tuve que ir." },
+      variations: [
+        { prompt: "I think I'm right.", answer: "Creo tener razón." },
+      ],
+    },
+  ],
+
+  "c1-infinitive-prepositions": [
+    {
+      id: "sin-por-infinitive",
+      scenario: "prepositions take the bare infinitive (sin querer, por no querer)",
+      kind: "fill",
+      base: { prompt: "Lo hice ___ querer. (without meaning to)", answer: "sin", hint: "Preposition + bare infinitive: sin querer, por no querer." },
+      variations: [
+        { prompt: "Eso te pasa ___ no querer ayudarme. (for — por)", answer: "por", en: "That's what you get for not wanting to help." },
+      ],
+    },
+    {
+      id: "infinitive-own-subject",
+      scenario: "the infinitive takes its own subject (antes de casarse ella)",
+      kind: "fill",
+      base: { prompt: "Conocí a Eva antes de ___ ella. (casarse — before SHE married)", answer: "casarse", hint: "The infinitive can have its own subject: antes de casarse ELLA." },
+      variations: [
+        { prompt: "Antes de ___ , cena. (salir tú — before you leave)", answer: "salir", en: "Before you leave, have dinner." },
+      ],
+    },
+    {
+      id: "verb-prep-infinitive",
+      scenario: "the glue pairs at full strength: negarse a, cansarse de",
+      kind: "fill",
+      base: { prompt: "Se niega ___ (obedecer — the preposition)", answer: "a", hint: "negarse A, ofrecerse A, cansarse DE, acostumbrarse A + infinitive." },
+      variations: [
+        { prompt: "Me canso de ___ (explicártelo — explaining it)", answer: "explicártelo", en: "I get tired of explaining it to you." },
+      ],
+    },
+    {
+      id: "special-meanings",
+      scenario: "romper a (burst out), llegar a (manage to)",
+      kind: "fill",
+      base: { prompt: "Rompió a ___. (llorar — burst out crying)", answer: "llorar", hint: "romper a + inf = burst out; llegar a + inf = manage to (surprisingly)." },
+      variations: [
+        { prompt: "Llegué a ___ cariño. (tomarle — I even grew fond)", answer: "tomarle", en: "I even grew fond of him." },
+      ],
+    },
+    {
+      id: "translate-inf-prepositions",
+      scenario: "infinitive + preposition in a full sentence",
+      kind: "translate",
+      base: { prompt: "She burst out crying.", answer: "Rompió a llorar." },
+      variations: [
+        { prompt: "He refuses to obey.", answer: "Se niega a obedecer." },
+      ],
+    },
+  ],
+
+  "c1-participle-values": [
+    {
+      id: "ser-passive",
+      scenario: "ser + participle = the true passive, agreeing",
+      kind: "fill",
+      base: { prompt: "La muralla árabe fue ___ (destruida).", answer: "destruida", hint: "The participle copies the subject: fue destruida — agent may or may not appear." },
+      variations: [
+        { prompt: "La casa fue ___ (destruida).", answer: "destruida", en: "The house was destroyed." },
+      ],
+    },
+    {
+      id: "tener-participle",
+      scenario: "tener + participle agrees with the OBJECT (tengo ahorrados mil euros)",
+      kind: "fill",
+      base: { prompt: "Tengo ___ mil euros. (ahorrados — agreeing with the object)", answer: "ahorrados", hint: "tener keeps the result on the shelf: tengo ahorrados mil euros, tengo las manos manchadas." },
+      variations: [
+        { prompt: "Tengo las manos ___ (manchadas — stained).", answer: "manchadas", en: "My hands are all stained." },
+      ],
+    },
+    {
+      id: "participle-agreement",
+      scenario: "as an adjective it agrees, as always",
+      kind: "fill",
+      base: { prompt: "Mira los platos: todos ___ (roto → plural)", answer: "rotos", hint: "agreement everywhere: cansado, sorprendida, rotos, hechas." },
+      variations: [
+        { prompt: "¡Siempre ___! (cansado — he says)", answer: "cansado", en: "Always tired!" },
+      ],
+    },
+    {
+      id: "translate-participle-c1",
+      scenario: "participle values in a full sentence",
+      kind: "translate",
+      base: { prompt: "I have a thousand euros saved.", answer: "Tengo ahorrados mil euros." },
+      variations: [
+        { prompt: "The wall was destroyed.", answer: "La muralla fue destruida." },
+      ],
+    },
+  ],
+
+  "c1-gerund-values": [
+    {
+      id: "one-word-answer",
+      scenario: "the gerund answers ¿qué haces? with no verb form",
+      kind: "fill",
+      base: { prompt: "¿Qué haces? — ___ un poco. (Estudiando)", answer: "Estudiando", hint: "The gerund alone answers: ¿Qué haces? — Estudiando." },
+      variations: [
+        { prompt: "¿Qué haces? — ___ (leer — reading)", answer: "Leyendo", en: "Reading." },
+      ],
+    },
+    {
+      id: "estar-through-time",
+      scenario: "estar + gerund through every tense (estábamos trabajando)",
+      kind: "fill",
+      base: { prompt: "Cuando Tomás enfermó, ___ trabajando en Madrid. (estábamos)", answer: "estábamos", hint: "The surrounding circumstance of a past event: estábamos trabajando." },
+      variations: [
+        { prompt: "He ___ limpiando. (estado — I've been cleaning)", answer: "estado", en: "I've been cleaning." },
+      ],
+    },
+    {
+      id: "compound-gerund",
+      scenario: "habiendo + participle — the earlier action as an adverbial",
+      kind: "fill",
+      base: { prompt: "___ estudiado mucho, aprobó. (having studied — Habiendo)", answer: "Habiendo", hint: "habiendo + participle: having studied a lot, he passed. Written register." },
+      variations: [
+        { prompt: "Habiendo ___ (comer → eaten — having eaten)", answer: "comido", en: "Having eaten, we left." },
+      ],
+    },
+    {
+      id: "translate-gerund-c1",
+      scenario: "gerund values in a full sentence",
+      kind: "translate",
+      base: { prompt: "Having studied a lot, he passed.", answer: "Habiendo estudiado mucho, aprobó." },
+      variations: [
+        { prompt: "I've been cleaning.", answer: "He estado limpiando." },
+      ],
+    },
+  ],
+
+  "c1-relatives-advanced": [
+    {
+      id: "restrictive-defines",
+      scenario: "restrictive clauses define — no commas ever",
+      kind: "fill",
+      base: { prompt: "Compro la fruta ___ está buena. (that — only that fruit)", answer: "que", hint: "The clause IS the definition: una persona que hace trucos — remove it and the noun stops pointing." },
+      variations: [
+        { prompt: "Un prestidigitador es una persona que ___ trucos. (hace)", answer: "hace", en: "A magician is a person who does tricks." },
+      ],
+    },
+    {
+      id: "explicative-comments",
+      scenario: "explicative clauses comment — commas, and often judgments",
+      kind: "fill",
+      base: { prompt: "Julián, ___ es más joven que yo, quiere jubilarse.", answer: "que", hint: "Commas mark it: Julián, que es más joven que yo — extra info, often judgment." },
+      variations: [
+        { prompt: "Mi madre, ___ vive en California, habla español.", answer: "que", en: "My mother, who lives in California, speaks Spanish." },
+      ],
+    },
+    {
+      id: "lo-que-neuter",
+      scenario: "lo que turns a whole clause into a thing",
+      kind: "fill",
+      base: { prompt: "___ me molesta es el ruido. (what bothers me)", answer: "Lo que", hint: "No noun behind it — the whole idea becomes the antecedent: lo que me molesta." },
+      variations: [
+        { prompt: "Hago ___ quiero. (what — lo que)", answer: "lo que", en: "I do what I want." },
+      ],
+    },
+    {
+      id: "translate-relatives-advanced",
+      scenario: "advanced relatives in a full sentence",
+      kind: "translate",
+      base: { prompt: "What bothers me is the noise.", answer: "Lo que me molesta es el ruido." },
+      variations: [
+        { prompt: "I do what I want.", answer: "Hago lo que quiero." },
+      ],
+    },
+  ],
+
+  "c1-time-clauses": [
+    {
+      id: "antes-despues-infinitive",
+      scenario: "same subject → antes de + infinitive",
+      kind: "fill",
+      base: { prompt: "Voy al gimnasio antes de ___ (desayunar).", answer: "desayunar", hint: "Same subject → infinitive: antes de desayunar." },
+      variations: [
+        { prompt: "Después de ___ , dormí. (cenar — after eating)", answer: "cenar", en: "After eating, I slept." },
+      ],
+    },
+    {
+      id: "antes-de-que",
+      scenario: "different subject, not yet real → antes de que + subjunctive",
+      kind: "fill",
+      base: { prompt: "Te lo digo antes de que me lo ___ (preguntes).", answer: "preguntes", hint: "antes de que is ALWAYS ahead of reality → subjunctive." },
+      variations: [
+        { prompt: "Sal antes de que ___ (llegar — he arrives).", answer: "llegue", en: "Leave before he arrives." },
+      ],
+    },
+    {
+      id: "en-cuanto",
+      scenario: "en cuanto: future → subjunctive; habitual → indicative",
+      kind: "fill",
+      base: { prompt: "___ llegue, comemos. (as soon as)", answer: "En cuanto", hint: "en cuanto + subjunctive (future); en cuanto oye el timbre, abre (habitual)." },
+      variations: [
+        { prompt: "En cuanto ___ el timbre, abre. (oír — habitual)", answer: "oye", en: "As soon as he hears the bell, he opens." },
+      ],
+    },
+    {
+      id: "hasta-que-families",
+      scenario: "después de que / hasta que follow the same unrealized rule",
+      kind: "fill",
+      base: { prompt: "Espero ___ llegues. (until)", answer: "hasta que", hint: "hasta que, después de que — subjunctive for the future, indicative for the past." },
+      variations: [
+        { prompt: "Después de que ___ , hablamos. (llegar — not yet real)", answer: "llegue", en: "After he arrives, we'll talk." },
+      ],
+    },
+    {
+      id: "translate-time-c1",
+      scenario: "C1 time clauses in a full sentence",
+      kind: "translate",
+      base: { prompt: "I'll wait until you arrive.", answer: "Espero hasta que llegues." },
+      variations: [
+        { prompt: "I go to the gym before breakfast.", answer: "Voy al gimnasio antes de desayunar." },
+      ],
+    },
+  ],
+
+  "c1-place-manner-clauses": [
+    {
+      id: "donde-clause-head",
+      scenario: "donde introduces full place clauses (donde no haya)",
+      kind: "fill",
+      base: { prompt: "Aparca ___ no haya una señal. (wherever)", answer: "donde", hint: "Indeterminate place → subjunctive: donde no haya — same rule as alguien que hable." },
+      variations: [
+        { prompt: "Puedes sentarte ___ quieras. (wherever)", answer: "donde", en: "You can sit wherever you like." },
+      ],
+    },
+    {
+      id: "preposition-donde",
+      scenario: "de donde / por donde / hasta donde — departure, route, destination",
+      kind: "fill",
+      base: { prompt: "___ donde hemos dejado el coche. (from where)", answer: "De", hint: "de donde = from where; por donde = along where; hasta donde = as far as." },
+      variations: [
+        { prompt: "Vamos ___ donde están los niños. (to where — a/adonde)", answer: "a", en: "We're going to where the kids are." },
+      ],
+    },
+    {
+      id: "como-manner",
+      scenario: "como = the way that (manner, indicative when real)",
+      kind: "fill",
+      base: { prompt: "Cocina ___ cocinaba su madre. (the way)", answer: "como", hint: "como = the way that: cocina como cocinaba su madre." },
+      variations: [
+        { prompt: "Lo hace ___ quiere. (the way — como)", answer: "como", en: "He does it the way he wants." },
+      ],
+    },
+    {
+      id: "translate-place-manner",
+      scenario: "place and manner clauses in a full sentence",
+      kind: "translate",
+      base: { prompt: "Park wherever there's no sign.", answer: "Aparca donde no haya una señal." },
+      variations: [
+        { prompt: "She cooks the way her mother used to.", answer: "Cocina como cocinaba su madre." },
+      ],
+    },
+  ],
+
+  "c1-cause-clauses": [
+    {
+      id: "ya-que-puesto-que",
+      scenario: "ya que / puesto que — the formal given-that",
+      kind: "fill",
+      base: { prompt: "___ que trabajas aquí, ayúdanos. (given that — formal)", answer: "Ya", hint: "ya que / puesto que = given that — always indicative." },
+      variations: [
+        { prompt: "___ que trabajan todos, no tienen problemas. (Gracias — thanks to)", answer: "Gracias", en: "They have no problems thanks to everyone working." },
+      ],
+    },
+    {
+      id: "es-que",
+      scenario: "es que — the spoken excuse",
+      kind: "fill",
+      base: { prompt: "—¿Por qué no vienes? —___ que no me gusta.", answer: "Es", hint: "The most conversational cause: es que + the real reason, defensive flavor included." },
+      variations: [
+        { prompt: "—¿Por qué llegas tarde? —___ que se me olvidó el libro.", answer: "Es", en: "Why are you late? —It's just that I forgot the book." },
+      ],
+    },
+    {
+      id: "cause-indicative",
+      scenario: "causes are facts — always indicative",
+      kind: "fill",
+      base: { prompt: "Te perdono ___ me caes simpático. (because)", answer: "porque", hint: "porque, ya que, puesto que, gracias a que — all indicative." },
+      variations: [
+        { prompt: "No salimos ___ hace frío.", answer: "porque", en: "We're not going out because it's cold." },
+      ],
+    },
+    {
+      id: "translate-cause-c1",
+      scenario: "cause clauses in a full sentence",
+      kind: "translate",
+      base: { prompt: "Given that you work here, help us.", answer: "Ya que trabajas aquí, ayúdanos." },
+      variations: [
+        { prompt: "It's just that I don't like it.", answer: "Es que no me gusta." },
+      ],
+    },
+  ],
+
+  "c1-consequence-clauses": [
+    {
+      id: "de-ahi-que",
+      scenario: "de ahí que + subjunctive — the written, analytic connector",
+      kind: "fill",
+      base: { prompt: "Perdió el trabajo; ___ que regresara. (hence)", answer: "de ahí", hint: "The register ladder: así que (spoken) → por eso (neutral) → de ahí que + subj (written)." },
+      variations: [
+        { prompt: "No estudió; ___ que suspendió. (hence)", answer: "de ahí", en: "He didn't study, hence he failed." },
+      ],
+    },
+    {
+      id: "de-ahi-subj",
+      scenario: "de ahí que pulls the subjunctive (regresara)",
+      kind: "fill",
+      base: { prompt: "Perdió el trabajo; de ahí que ___ (regresar — imperfect subj)", answer: "regresara", hint: "de ahí que + the earlier-past flavor → imperfect subjunctive." },
+      variations: [
+        { prompt: "No tienen coche; de ahí que ___ en autobús. (ir — vayan)", answer: "vayan", en: "They have no car, hence they go by bus." },
+      ],
+    },
+    {
+      id: "tan-que",
+      scenario: "tan/tanto… que — the measured consequence",
+      kind: "fill",
+      base: { prompt: "Es ___ alto que toca el techo. (so tall that)", answer: "tan", hint: "tan + adjective / tanto + noun… que: so extreme the result follows automatically." },
+      variations: [
+        { prompt: "Es ___ difícil que nadie lo entiende. (so — tan)", answer: "tan", en: "It's so difficult that nobody understands it." },
+      ],
+    },
+    {
+      id: "translate-consequence-c1",
+      scenario: "C1 consequences in a full sentence",
+      kind: "translate",
+      base: { prompt: "He's so tall that he touches the ceiling.", answer: "Es tan alto que toca el techo." },
+      variations: [
+        { prompt: "He lost his job, hence he returned.", answer: "Perdió el trabajo; de ahí que regresara." },
+      ],
+    },
+  ],
+
+  "c1-purpose-clauses": [
+    {
+      id: "motion-a",
+      scenario: "purpose with motion verbs: vengo a + infinitive",
+      kind: "fill",
+      base: { prompt: "Vengo ___ un libro. (a comprar — purpose with motion)", answer: "a comprar", hint: "ir, venir, volver take a: vengo a comprarme un libro; otherwise para + infinitive." },
+      variations: [
+        { prompt: "Voy ___ estudiar. (a)", answer: "a", en: "I'm going to study." },
+      ],
+    },
+    {
+      id: "para-que-c1",
+      scenario: "different subjects → para que + subjunctive",
+      kind: "fill",
+      base: { prompt: "Trabajo ___ estudien mis hijos. (so that)", answer: "para que", hint: "They study, I don't → para que + subjunctive." },
+      variations: [
+        { prompt: "Te lo explico ___ lo entiendas. (so that you understand)", answer: "para que", en: "I explain it to you so that you understand it." },
+      ],
+    },
+    {
+      id: "formal-purpose",
+      scenario: "con el fin de / con la intención de — all infinitive, all same-subject",
+      kind: "fill",
+      base: { prompt: "Estudio ___ la intención de viajar. (with)", answer: "con", hint: "con el fin de, con la intención de, a fin de + infinitive — same meaning as para, more dress." },
+      variations: [
+        { prompt: "Hay que reducir gastos ___ el fin de salvar la empresa. (con)", answer: "con", en: "Expenses must be cut in order to save the company." },
+      ],
+    },
+    {
+      id: "translate-purpose-c1",
+      scenario: "purpose clauses in a full sentence",
+      kind: "translate",
+      base: { prompt: "We cut expenses in order to save the company.", answer: "Reducimos gastos con el fin de salvar la empresa." },
+      variations: [
+        { prompt: "I work so that my children study.", answer: "Trabajo para que estudien mis hijos." },
+      ],
+    },
+  ],
+
+  "c1-conditionals": [
+    {
+      id: "real-c1",
+      scenario: "si + present → future/present/imperative",
+      kind: "fill",
+      base: { prompt: "Si ___ (nieva), habrá mucha agua.", answer: "nieva", hint: "Real conditions stay indicative: si nieva, habrá." },
+      variations: [
+        { prompt: "Si trabajas, ___ dinero. (tendrás)", answer: "tendrás", en: "If you work, you'll have money." },
+      ],
+    },
+    {
+      id: "unreal-present-c1",
+      scenario: "si + imperfect subjunctive → conditional simple",
+      kind: "fill",
+      base: { prompt: "Si ___ dinero, te invitaría. (tuviera)", answer: "tuviera", hint: "Unlikely or imaginary: si tuviera → te invitaría." },
+      variations: [
+        { prompt: "Si ___ tiempo, iríamos. (tener — we had)", answer: "tuviéramos", en: "If we had time, we'd go." },
+      ],
+    },
+    {
+      id: "unreal-past-c1",
+      scenario: "si + pluperfect subjunctive → compound conditional",
+      kind: "fill",
+      base: { prompt: "Si ___ estudiado, habrías aprobado. (hubieras)", answer: "hubieras", hint: "Didn't happen at all: si hubieras estudiado → habrías aprobado." },
+      variations: [
+        { prompt: "Si hubieras trabajado antes, ahora no ___ problemas. (tendrías — mixed)", answer: "tendrías", en: "If you had worked earlier, you wouldn't have problems now." },
+      ],
+    },
+    {
+      id: "siempre-que",
+      scenario: "siempre que / a menos que + subjunctive",
+      kind: "fill",
+      base: { prompt: "Te lo presto, ___ que lo devuelvas. (provided that)", answer: "siempre", hint: "siempre que = provided that; a menos que = unless — both subjunctive." },
+      variations: [
+        { prompt: "___ menos que llueva, vamos. (unless)", answer: "A", en: "Unless it rains, we'll go." },
+      ],
+    },
+    {
+      id: "translate-conditionals-c1",
+      scenario: "the complete conditional map in a full sentence",
+      kind: "translate",
+      base: { prompt: "If I had studied, I would have passed.", answer: "Si hubiera estudiado, habría aprobado." },
+      variations: [
+        { prompt: "If I had money, I'd invite you.", answer: "Si tuviera dinero, te invitaría." },
+      ],
+    },
+  ],
+
+  "c1-concession-clauses": [
+    {
+      id: "aunque-two-moods",
+      scenario: "aunque: fact → indicative; hypothetical → subjunctive",
+      kind: "fill",
+      base: { prompt: "Aunque ___ mucho, ganan poco. (trabajar — a fact)", answer: "trabajan", hint: "It really is so → indicative. Maybe it will be → subjunctive: aunque llueva." },
+      variations: [
+        { prompt: "Aunque ___, iremos. (llover — hypothetical)", answer: "llueva", en: "We'll go even if it rains." },
+      ],
+    },
+    {
+      id: "a-pesar-de-noun",
+      scenario: "a pesar de + noun/infinitive — no mood to choose",
+      kind: "fill",
+      base: { prompt: "A pesar ___ calor, salimos. (del)", answer: "del", hint: "a pesar del calor (noun); a pesar de no estar de acuerdo (infinitive)." },
+      variations: [
+        { prompt: "A pesar ___ no estar de acuerdo, firmaron.", answer: "de", en: "Despite not agreeing, they signed." },
+      ],
+    },
+    {
+      id: "por-adjetivo-que",
+      scenario: "por + adjective + que + subjunctive — however…",
+      kind: "fill",
+      base: { prompt: "___ fuerte que parezca, no es imposible. (however strong)", answer: "Por", hint: "por + adjective + que = however…: por fuerte que parezca." },
+      variations: [
+        { prompt: "Por ___ que estudies, es difícil. (however much — mucho)", answer: "mucho", en: "However much you study, it's difficult." },
+      ],
+    },
+    {
+      id: "digas-lo-que-digas",
+      scenario: "digas lo que digas — the double-subjunctive flourish",
+      kind: "fill",
+      base: { prompt: "___ lo que digas, no cambio. (say what you will)", answer: "Digas", hint: "Repeat the verb in the subjunctive: digas lo que digas; vengas o no vengas." },
+      variations: [
+        { prompt: "___ o no vengas, empezamos. (vengas — whether you come)", answer: "Vengas", en: "Whether you come or not, we start." },
+      ],
+    },
+    {
+      id: "translate-concession-c1",
+      scenario: "C1 concessions in a full sentence",
+      kind: "translate",
+      base: { prompt: "However strong it may seem, it's not impossible.", answer: "Por fuerte que parezca, no es imposible." },
+      variations: [
+        { prompt: "We'll go even if it rains.", answer: "Iremos aunque llueva." },
+      ],
+    },
+  ],
+
+  "c1-comparative-clauses": [
+    {
+      id: "two-qualities",
+      scenario: "más guapo que inteligente — two qualities, one person",
+      kind: "fill",
+      base: { prompt: "Es ___ guapo que inteligente. (more handsome than smart)", answer: "más", hint: "The first adjective takes the comparative, the second stays bare: más guapo que inteligente." },
+      variations: [
+        { prompt: "Es ___ lista que trabajadora. (more clever than hardworking)", answer: "más", en: "She's more clever than hardworking." },
+      ],
+    },
+    {
+      id: "de-lo-que",
+      scenario: "a whole clause as the second term → de lo que",
+      kind: "fill",
+      base: { prompt: "Gano menos ___ lo que creía. (than — de)", answer: "de", hint: "Compared to an idea: menos de lo que creía, más difícil de lo que parece." },
+      variations: [
+        { prompt: "Es más difícil ___ lo que parece. (de)", answer: "de", en: "It's more difficult than it seems." },
+      ],
+    },
+    {
+      id: "tan-como-clauses",
+      scenario: "tan… como with clauses",
+      kind: "fill",
+      base: { prompt: "Es ___ testaruda como su madre. (as — tan)", answer: "tan", hint: "Equality holds with clauses: tan testaruda como su madre." },
+      variations: [
+        { prompt: "No es ___ que era. (la — she's not the woman she was)", answer: "la", en: "She's not the woman she used to be." },
+      ],
+    },
+    {
+      id: "translate-comparative-c1",
+      scenario: "C1 comparatives in a full sentence",
+      kind: "translate",
+      base: { prompt: "It's more difficult than it seems.", answer: "Es más difícil de lo que parece." },
+      variations: [
+        { prompt: "I earn less than I thought.", answer: "Gano menos de lo que creía." },
+      ],
+    },
+  ],
+
+  "c1-reported-speech": [
+    {
+      id: "same-time-reporting",
+      scenario: "same-time reporting keeps the tense",
+      kind: "fill",
+      base: { prompt: "Dice que ___ tarde. (llegará — same time)", answer: "llegará", hint: "Present reporting keeps the original tense: dice que llegará." },
+      variations: [
+        { prompt: "Dice que ___ cansado. (está — same time)", answer: "está", en: "He says he's tired." },
+      ],
+    },
+    {
+      id: "backshift-c1",
+      scenario: "past reporting pushes the tense back one",
+      kind: "fill",
+      base: { prompt: "Dijo que ___ tarde. (llegaría — stepped back)", answer: "llegaría", hint: "future → conditional; present → imperfect; preterite → imperfect subjunctive." },
+      variations: [
+        { prompt: "Dijo que ___ en casa. (estaba — present became imperfect)", answer: "estaba", en: "He said he was at home." },
+      ],
+    },
+    {
+      id: "reported-questions",
+      scenario: "questions keep the question word, no que, no inversion",
+      kind: "fill",
+      base: { prompt: "Me preguntó ___ vivía. (dónde — no que)", answer: "dónde", hint: "The question word stays, the verb backshifts: me preguntó dónde vivía." },
+      variations: [
+        { prompt: "Me preguntó dónde ___ (vivir → vivía — backshifted)", answer: "vivía", en: "She asked me where I lived." },
+      ],
+    },
+    {
+      id: "reported-orders",
+      scenario: "orders travel through decir/pedir + subjunctive",
+      kind: "fill",
+      base: { prompt: "Ha dicho que ___ (recoja — present subjunctive).", answer: "recoja", hint: "Present reporting → present subjunctive: ha dicho que recoja. Past → recogierais." },
+      variations: [
+        { prompt: "Os dije que ___ (recoger — imperfect subj).", answer: "recogierais", en: "I told you to pick it up.", accept: ["recogierais"] },
+      ],
+    },
+    {
+      id: "translate-reported-c1",
+      scenario: "the full reported-speech system in a sentence",
+      kind: "translate",
+      base: { prompt: "They told us to pick it up.", answer: "Os dije que recogierais.", accept: ["Nos dijeron que recogiéramos."] },
+      variations: [
+        { prompt: "He says he'll be late.", answer: "Dice que llegará tarde." },
+      ],
+    },
+  ],
 };
