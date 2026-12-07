@@ -9,18 +9,18 @@
 }
 
 .review h1 {
-  color: #ffd75e;
+  color: var(--accent-text);
   margin: 0 0 1rem;
 }
 
 .review .count {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.85rem;
 }
 
 .card {
-  background: #131826;
-  border: 1px solid #2c3547;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 14px;
   padding: 2rem 1.5rem;
   text-align: center;
@@ -33,11 +33,11 @@
 
 .card--revealed {
   cursor: default;
-  border-color: #4c9aff;
+  border-color: var(--info);
 }
 
 .card-prompt {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.85rem;
   margin: 0 0 0.75rem;
 }
@@ -51,19 +51,19 @@
 .card-answer {
   font-size: 1.7rem;
   font-weight: 700;
-  color: #ffd75e;
+  color: var(--accent-text);
   margin: 0.75rem 0 0;
 }
 
 .card-example {
-  color: #8b93a7;
+  color: var(--text-mid);
   font-size: 0.95rem;
   margin: 0.5rem 0 0;
 }
 
 .card hr {
   border: none;
-  border-top: 1px solid #232a38;
+  border-top: 1px solid var(--border-subtle);
   margin: 1rem 0 0;
 }
 
@@ -76,9 +76,9 @@
 
 .grade {
   appearance: none;
-  border: 1px solid #2c3547;
-  background: #131826;
-  color: #e6e6e6;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
   padding: 0.7rem 0;
   border-radius: 10px;
   font-size: 0.95rem;
@@ -89,17 +89,17 @@
   transform: scale(0.98);
 }
 
-.grade--again { color: #ff7b72; }
-.grade--hard { color: #ffa657; }
-.grade--good { color: #7ee787; }
-.grade--easy { color: #4c9aff; }
+.grade--again { color: var(--bad-text); }
+.grade--hard { color: var(--warn-text); }
+.grade--good { color: var(--ok-text); }
+.grade--easy { color: var(--info-text); }
 
 .done {
-  color: #7ee787;
+  color: var(--ok-text);
 }
 
 .review .back {
-  color: #6b7385;
+  color: var(--text-dim);
   text-decoration: none;
   font-size: 0.85rem;
 }

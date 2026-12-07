@@ -9,12 +9,12 @@
 }
 
 .builder h1 {
-  color: #ffd75e;
+  color: var(--accent-text);
   margin: 0 0 1rem;
 }
 
 .builder .count {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.85rem;
 }
 
@@ -27,7 +27,7 @@
 }
 
 .builder .back {
-  color: #6b7385;
+  color: var(--text-dim);
   text-decoration: none;
   font-size: 0.85rem;
 }

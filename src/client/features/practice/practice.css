@@ -9,12 +9,12 @@
 }
 
 .practice h1 {
-  color: #ffd75e;
+  color: var(--accent-text);
   margin: 0 0 1rem;
 }
 
 .practice .count {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.85rem;
 }
 
@@ -24,18 +24,18 @@
   border: none;
   padding: 0;
   margin-bottom: 0.5rem;
-  color: #4c9aff;
+  color: var(--info-text);
   font-size: 0.85rem;
-  text-decoration: underline dotted #4c9aff;
+  text-decoration: underline dotted var(--info);
   text-underline-offset: 4px;
   cursor: pointer;
 }
 
 .mnemonic {
-  background: #1a2334;
-  border: 1px solid #2c3547;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 10px;
-  color: #c9d1e0;
+  color: var(--text-bright);
   font-size: 0.9rem;
   line-height: 1.55;
   padding: 0.8rem 1rem;
@@ -43,14 +43,14 @@
 }
 
 .prompt-card {
-  background: #131826;
-  border: 1px solid #2c3547;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 14px;
   padding: 1.5rem;
 }
 
 .prompt-kind {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -74,10 +74,10 @@
   width: 100%;
   box-sizing: border-box;
   margin-top: 1rem;
-  background: #0d111b;
-  border: 1px solid #2c3547;
+  background: var(--bg-deep);
+  border: 1px solid var(--border);
   border-radius: 10px;
-  color: #e6e6e6;
+  color: var(--text);
   font: inherit;
   padding: 0.75rem;
   min-height: 5.5rem;
@@ -86,7 +86,7 @@
 
 .answer-input:focus {
   outline: none;
-  border-color: #4c9aff;
+  border-color: var(--info);
 }
 
 .practice-actions {
@@ -101,9 +101,9 @@
 
 .grade {
   appearance: none;
-  border: 1px solid #2c3547;
-  background: #131826;
-  color: #e6e6e6;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
   padding: 0.7rem 0;
   border-radius: 10px;
   font-size: 0.95rem;
@@ -114,8 +114,8 @@
   transform: scale(0.98);
 }
 
-.grade--good { color: #7ee787; }
-.grade--again { color: #ff7b72; }
+.grade--good { color: var(--ok-text); }
+.grade--again { color: var(--bad-text); }
 
 .grade:disabled {
   opacity: 0.5;
@@ -134,8 +134,8 @@
   align-items: center;
   gap: 0.6rem;
   padding: 0.8rem 0.85rem;
-  background: #131826;
-  border: 1px solid #232a38;
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
   border-radius: 10px;
   color: inherit;
   text-align: left;
@@ -151,13 +151,13 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #4c9aff;
+  background: var(--info);
   flex: none;
 }
 
 .drill-item .state {
   margin-left: auto;
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.8rem;
 }
 
@@ -167,15 +167,15 @@
   font-size: 0.88rem;
 }
 
-.result-ok { color: #7ee787; }
-.result-bad { color: #ff7b72; }
+.result-ok { color: var(--ok-text); }
+.result-bad { color: var(--bad-text); }
 
 .done {
-  color: #7ee787;
+  color: var(--ok-text);
 }
 
 .practice .back {
-  color: #6b7385;
+  color: var(--text-dim);
   text-decoration: none;
   font-size: 0.85rem;
 }

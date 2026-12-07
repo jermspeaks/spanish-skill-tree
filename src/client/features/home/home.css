@@ -12,7 +12,7 @@
 
 .home-section h2 {
   font-size: 1rem;
-  color: #8f97ab;
+  color: var(--text-mid);
   margin: 0 0 0.7rem;
 }
 
@@ -22,40 +22,40 @@
   align-items: center;
   gap: 0.7rem;
   padding: 0.75rem 1rem;
-  background: #1a1f2c;
-  border: 1px solid #2a3142;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
   border-radius: 12px;
   margin-bottom: 0.5rem;
-  color: #dfe3ec;
+  color: var(--text-bright);
   text-decoration: none;
 }
 
 .lesson-row:hover {
-  border-color: #4a5266;
+  border-color: var(--border-strong);
 }
 
 .lesson-row .dot {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #6b7385;
+  background: var(--text-dim);
   flex: none;
 }
 
 .lesson-row--available .dot {
-  background: #7fd1a8;
+  background: var(--ok);
 }
 
 .lesson-row--in_progress .dot {
-  background: #ffd75e;
+  background: var(--accent);
 }
 
 .lesson-row--mastered .dot {
-  background: #4a5266;
+  background: var(--border-strong);
 }
 
 .lesson-row--review .dot {
-  background: #e88;
+  background: var(--bad);
 }
 
 .lesson-row .title {
@@ -64,17 +64,17 @@
 
 .lesson-row .state {
   font-size: 0.78rem;
-  color: #8f97ab;
+  color: var(--text-mid);
 }
 
 .map-link {
   display: inline-block;
   margin-top: 1.8rem;
   font-size: 0.85rem;
-  color: #6b7385;
+  color: var(--text-dim);
   text-decoration: none;
 }
 
 .map-link:hover {
-  color: #dfe3ec;
+  color: var(--text-bright);
 }

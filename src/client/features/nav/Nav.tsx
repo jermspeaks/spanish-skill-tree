@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useRoute } from "../../useRoute";
 import type { Route } from "../../useRoute";
+import { currentTheme, toggleTheme, type Theme } from "../../theme";
 
 /**
  * One hash router instance drives App; this just renders nav links.
@@ -16,6 +17,7 @@ export function Nav({
   dueCount: number | null;
 }) {
   const [open, setOpen] = useState(false);
+  const [theme, setThemeState] = useState<Theme>(currentTheme());
   const links: { href: string; label: string; active: boolean }[] = [
     { href: "#/", label: "home", active: route.name === "home" },
     { href: "#/dictionary", label: "dictionary", active: route.name === "dictionary" },
@@ -29,6 +31,7 @@ export function Nav({
   ];
 
   const onNavigate = () => setOpen(false);
+  const onToggleTheme = () => setThemeState(toggleTheme());
 
   return (
     <nav className={`nav ${open ? "nav--open" : ""}`}>
@@ -60,6 +63,18 @@ export function Nav({
         >
           reviews{dueCount !== null && dueCount > 0 ? ` (${dueCount})` : ""}
         </a>
+        <button
+          type="button"
+          className="nav-theme"
+          title={theme === "light" ? "switch to dark" : "switch to light"}
+          aria-label={theme === "light" ? "switch to dark mode" : "switch to light mode"}
+          onClick={() => {
+            onToggleTheme();
+            setOpen(false);
+          }}
+        >
+          {theme === "light" ? "☾ dark" : "☀ light"}
+        </button>
       </div>
     </nav>
   );

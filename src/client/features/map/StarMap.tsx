@@ -20,10 +20,10 @@ const STATUS_META: Record<
   GraphNode["status"],
   { fill: string; stroke: string; label: string; textColor: string }
 > = {
-  mastered: { fill: "#2a2413", stroke: "#ffd75e", label: "★", textColor: "#ffd75e" },
-  in_progress: { fill: "#15253a", stroke: "#4c9aff", label: "◐", textColor: "#9ec9ff" },
-  available: { fill: "#132b1e", stroke: "#57d78b", label: "▶", textColor: "#a4ecc0" },
-  locked: { fill: "#1a1e27", stroke: "#3a4150", label: "·", textColor: "#6b7385" },
+  mastered: { fill: "var(--node-mastered-fill)", stroke: "var(--node-mastered-stroke)", label: "★", textColor: "var(--node-mastered-text)" },
+  in_progress: { fill: "var(--node-in-progress-fill)", stroke: "var(--node-in-progress-stroke)", label: "◐", textColor: "var(--node-in-progress-text)" },
+  available: { fill: "var(--node-available-fill)", stroke: "var(--node-available-stroke)", label: "▶", textColor: "var(--node-available-text)" },
+  locked: { fill: "var(--node-locked-fill)", stroke: "var(--node-locked-stroke)", label: "·", textColor: "var(--node-locked-text)" },
 };
 
 function wrapTitle(title: string): string[] {
@@ -214,8 +214,8 @@ export function StarMap({
     >
       <defs>
         <radialGradient id="starfield" cx="50%" cy="40%" r="80%">
-          <stop offset="0%" stopColor="#101623" />
-          <stop offset="100%" stopColor="#0b0e14" />
+          <stop offset="0%" className="sky-hi" />
+          <stop offset="100%" className="sky-lo" />
         </radialGradient>
       </defs>
       <rect
@@ -239,7 +239,7 @@ export function StarMap({
               y1={a.y + NODE_H / 2}
               x2={b.x}
               y2={b.y - NODE_H / 2}
-              stroke={lit ? "#ffd75e" : "#2c3547"}
+              style={{ stroke: lit ? "var(--accent)" : "var(--border)" }}
               strokeWidth={lit ? 2.5 : 1.5}
               opacity={lit ? 0.9 : 0.7}
             />
@@ -267,8 +267,7 @@ export function StarMap({
                 width={NODE_W}
                 height={NODE_H}
                 rx={10}
-                fill={meta.fill}
-                stroke={meta.stroke}
+                style={{ fill: meta.fill, stroke: meta.stroke }}
                 strokeWidth={n.status === "available" ? 2 : 1.4}
                 opacity={locked ? 0.6 : 1}
               />
@@ -279,14 +278,14 @@ export function StarMap({
                   width={(NODE_W - 12) * n.mastery}
                   height={4}
                   rx={2}
-                  fill={meta.stroke}
+                  style={{ fill: meta.stroke }}
                 />
               )}
               <text
                 x={-NODE_W / 2 + 8}
                 y={-NODE_H / 2 + 16}
                 fontSize={13}
-                fill={meta.stroke}
+                style={{ fill: meta.stroke }}
               >
                 {meta.label}
               </text>
@@ -298,7 +297,7 @@ export function StarMap({
                   textAnchor="middle"
                   fontSize={12.5}
                   fontWeight={600}
-                  fill={locked ? "#6b7385" : meta.textColor}
+                  style={{ fill: locked ? "var(--text-dim)" : meta.textColor }}
                 >
                   {line}
                 </text>

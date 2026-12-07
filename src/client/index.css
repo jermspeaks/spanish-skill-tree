@@ -1,12 +1,131 @@
+/* Design tokens — the only place raw colors live.
+   Two palettes: dark (default) and light (data-theme="light").
+   A tiny inline script in index.html resolves the stored preference
+   (or the system setting) and sets data-theme before first paint. */
 :root {
   color-scheme: dark;
   font-family: system-ui, sans-serif;
+
+  /* surfaces */
+  --bg: #0b0e14;
+  --bg-deep: #10141d;
+  --surface: #131826;
+  --surface-2: #1a1f2c;
+
+  /* lines */
+  --border: #2c3547;
+  --border-subtle: #232a38;
+  --border-strong: #4a5266;
+
+  /* text */
+  --text: #e6e6e6;
+  --text-bright: #e8ebf2;
+  --text-mid: #8b93a7;
+  --text-dim: #6b7385;
+
+  /* brand + states: bare = backgrounds/dots/borders, -text = readable text */
+  --accent: #ffd75e;
+  --accent-text: #ffd75e;
+  --on-accent: #0b0e14;
+  --info: #4c9aff;
+  --info-text: #4c9aff;
+  --ok: #7ee787;
+  --ok-text: #7ee787;
+  --warn: #ffa657;
+  --warn-text: #ffa657;
+  --bad: #ff7b72;
+  --bad-text: #ff7b72;
+
+  /* deep tinted borders on state chips */
+  --ok-deep: #2c4634;
+  --info-deep: #274a75;
+  --warn-deep: #533c22;
+  --bad-deep: #52262a;
+
+  /* star map */
+  --map-sky-hi: #101623;
+  --map-sky-lo: #0b0e14;
+  --node-mastered-fill: #2a2413;
+  --node-mastered-stroke: #ffd75e;
+  --node-mastered-text: #ffd75e;
+  --node-in-progress-fill: #15253a;
+  --node-in-progress-stroke: #4c9aff;
+  --node-in-progress-text: #9ec9ff;
+  --node-available-fill: #132b1e;
+  --node-available-stroke: #57d78b;
+  --node-available-text: #a4ecc0;
+  --node-locked-fill: #1a1e27;
+  --node-locked-stroke: #3a4150;
+  --node-locked-text: #6b7385;
+
+  /* washes + effects */
+  --glow-accent: rgba(255, 215, 94, 0.5);
+  --glow-ok: rgba(87, 215, 139, 0.45);
+  --shadow: rgba(0, 0, 0, 0.45);
+  --overlay: rgba(6, 9, 16, 0.6);
+  --hover-wash: rgba(42, 49, 66, 0.55);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #f4f1ea;
+  --bg-deep: #eceae0;
+  --surface: #fbfaf7;
+  --surface-2: #f1eee6;
+
+  --border: #d9d4c8;
+  --border-subtle: #e8e4da;
+  --border-strong: #b3ad9e;
+
+  --text: #3a3833;
+  --text-bright: #26251f;
+  --text-mid: #6e6b62;
+  --text-dim: #8f8c82;
+
+  --accent: #ecc44a;
+  --accent-text: #8a6a00;
+  --on-accent: #2b2100;
+  --info: #8ab9f2;
+  --info-text: #0969da;
+  --ok: #55bd6e;
+  --ok-text: #1a7f37;
+  --warn: #f2a83e;
+  --warn-text: #915e00;
+  --bad: #e5534b;
+  --bad-text: #c0342c;
+
+  --ok-deep: #cdebd7;
+  --info-deep: #cfe4fb;
+  --warn-deep: #f7e3c3;
+  --bad-deep: #f5d3cf;
+
+  --map-sky-hi: #f8f6f0;
+  --map-sky-lo: #eeebe2;
+  --node-mastered-fill: #fcf3d3;
+  --node-mastered-stroke: #d9b13b;
+  --node-mastered-text: #7c5e00;
+  --node-in-progress-fill: #dceafd;
+  --node-in-progress-stroke: #5b9df0;
+  --node-in-progress-text: #0969da;
+  --node-available-fill: #dcf3e4;
+  --node-available-stroke: #43b264;
+  --node-available-text: #1a7f37;
+  --node-locked-fill: #ecebe5;
+  --node-locked-stroke: #c8c4b8;
+  --node-locked-text: #8f8c82;
+
+  --glow-accent: rgba(217, 177, 59, 0.35);
+  --glow-ok: rgba(67, 178, 100, 0.3);
+  --shadow: rgba(38, 37, 31, 0.18);
+  --overlay: rgba(38, 37, 31, 0.45);
+  --hover-wash: rgba(179, 173, 158, 0.35);
 }
 
 body {
   margin: 0;
-  background: #0b0e14;
-  color: #e6e6e6;
+  background: var(--bg);
+  color: var(--text);
 }
 
 .app {
@@ -20,21 +139,21 @@ body {
 }
 
 h1 {
-  color: #ffd75e;
+  color: var(--accent-text);
 }
 
 .error {
-  color: #ff7b72;
+  color: var(--bad-text);
 }
 
 .loading {
-  color: #6b7385;
+  color: var(--text-dim);
 }
 
 code.ok {
-  color: #7ee787;
+  color: var(--ok-text);
 }
 
 code.err {
-  color: #ff7b72;
+  color: var(--bad-text);
 }

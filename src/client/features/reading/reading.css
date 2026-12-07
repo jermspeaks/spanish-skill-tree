@@ -9,18 +9,18 @@
 }
 
 .reading h1 {
-  color: #ffd75e;
+  color: var(--accent-text);
   margin: 0 0 1rem;
 }
 
 .reading .count {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.85rem;
 }
 
 .passage {
-  background: #131826;
-  border: 1px solid #2c3547;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 14px;
   padding: 2rem 1.5rem;
   min-height: 180px;
@@ -37,9 +37,9 @@
   background: none;
   border: none;
   padding: 0;
-  color: #4c9aff;
+  color: var(--info-text);
   font: inherit;
-  text-decoration: underline dotted #4c9aff;
+  text-decoration: underline dotted var(--info);
   text-underline-offset: 5px;
   cursor: pointer;
 }
@@ -54,27 +54,27 @@
   border: none;
   padding: 0;
   margin-top: 0.75rem;
-  color: #4c9aff;
+  color: var(--info-text);
   font-size: 0.85rem;
-  text-decoration: underline dotted #4c9aff;
+  text-decoration: underline dotted var(--info);
   text-underline-offset: 4px;
   cursor: pointer;
 }
 
 .gloss-card {
   margin-top: 1rem;
-  border-top: 1px solid #232a38;
+  border-top: 1px solid var(--border-subtle);
   padding-top: 1rem;
 }
 
 .gloss-term {
-  color: #ffd75e;
+  color: var(--accent-text);
   font-weight: 700;
   margin: 0;
 }
 
 .gloss-translation {
-  color: #e6e6e6;
+  color: var(--text);
   margin: 0.25rem 0 0;
 }
 
@@ -97,9 +97,9 @@
 
 .grade {
   appearance: none;
-  border: 1px solid #2c3547;
-  background: #131826;
-  color: #e6e6e6;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
   padding: 0.7rem 0;
   border-radius: 10px;
   font-size: 0.95rem;
@@ -110,21 +110,21 @@
   transform: scale(0.98);
 }
 
-.grade--again { color: #ff7b72; }
-.grade--good { color: #7ee787; }
+.grade--again { color: var(--bad-text); }
+.grade--good { color: var(--ok-text); }
 
 .passage-translation {
-  color: #8b93a7;
+  color: var(--text-mid);
   font-size: 0.95rem;
   margin: 0.75rem 0 0;
 }
 
 .done {
-  color: #7ee787;
+  color: var(--ok-text);
 }
 
 .reading .back {
-  color: #6b7385;
+  color: var(--text-dim);
   text-decoration: none;
   font-size: 0.85rem;
 }
@@ -150,8 +150,8 @@
 
 .hub-tab {
   background: transparent;
-  border: 1px solid #2a3142;
-  color: #8b93a7;
+  border: 1px solid var(--border);
+  color: var(--text-mid);
   padding: 0.45rem 0.9rem;
   border-radius: 999px;
   font-size: 0.85rem;
@@ -159,17 +159,17 @@
 }
 
 .hub-tab--active {
-  border-color: #ffd75e;
-  color: #ffd75e;
+  border-color: var(--accent);
+  color: var(--accent-text);
 }
 
 .hub-intro {
-  color: #8b93a7;
+  color: var(--text-mid);
   font-size: 0.9rem;
 }
 
 .reader-level h2 {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.85rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -181,23 +181,23 @@
   flex-direction: column;
   gap: 0.2rem;
   padding: 0.7rem 0.9rem;
-  border: 1px solid #232a3a;
+  border: 1px solid var(--border-subtle);
   border-radius: 10px;
   margin-bottom: 0.5rem;
   text-decoration: none;
 }
 
 .reader-row:hover {
-  border-color: #3a4356;
+  border-color: var(--border-strong);
 }
 
 .reader-title {
-  color: #e8ebf2;
+  color: var(--text-bright);
   font-weight: 600;
 }
 
 .reader-continue {
-  color: #ffd75e;
+  color: var(--accent-text);
   font-weight: 400;
 }
 
@@ -206,7 +206,7 @@
   gap: 0.8rem;
   align-items: baseline;
   font-size: 0.8rem;
-  color: #6b7385;
+  color: var(--text-dim);
   flex-wrap: wrap;
 }
 
@@ -216,25 +216,25 @@
   font-size: 0.75rem;
 }
 
-.fit-easy { color: #7ee787; border: 1px solid #2c4634; }
-.fit-stretch { color: #ffd75e; border: 1px solid #4d4426; }
-.fit-challenge { color: #ffa657; border: 1px solid #533c22; }
-.fit-hard { color: #ff7b72; border: 1px solid #52262a; }
+.fit-easy { color: var(--ok-text); border: 1px solid var(--ok-deep); }
+.fit-stretch { color: var(--accent-text); border: 1px solid var(--warn-deep); }
+.fit-challenge { color: var(--warn-text); border: 1px solid var(--warn-deep); }
+.fit-hard { color: var(--bad-text); border: 1px solid var(--bad-deep); }
 
 /* ---- chapter reader ---- */
 
 .reader-head h1 {
-  color: #ffd75e;
+  color: var(--accent-text);
   margin: 0.4rem 0 0.2rem;
 }
 
 .reader-summary {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.85rem;
 }
 
 .reader-chapter h2 {
-  color: #8b93a7;
+  color: var(--text-mid);
   font-size: 1rem;
   margin: 1.2rem 0 0.8rem;
 }
@@ -242,7 +242,7 @@
 .reader-paragraph {
   line-height: 1.85;
   font-size: 1.08rem;
-  color: #dfe3ec;
+  color: var(--text-bright);
   margin: 0 0 1rem;
 }
 
@@ -252,7 +252,7 @@
 }
 
 .reader-word:hover {
-  background: #2a3142;
+  background: var(--border);
 }
 
 /* Sentence: tap the open space for a translation, revealed only on ask */
@@ -262,7 +262,7 @@
 }
 
 .reader-sentence:hover {
-  background: rgba(42, 49, 66, 0.55);
+  background: var(--hover-wash);
 }
 
 .reader-sentence.translating {
@@ -273,7 +273,7 @@
   display: block;
   font-size: 0.95rem;
   font-style: italic;
-  color: #8f97ab;
+  color: var(--text-mid);
   margin-top: -0.4rem;
 }
 
@@ -282,8 +282,8 @@
   display: inline-block;
   font-size: 0.72rem;
   font-weight: 700;
-  color: #ffd75e;
-  border: 1px solid #4a5266;
+  color: var(--accent-text);
+  border: 1px solid var(--border-strong);
   border-radius: 6px;
   padding: 0 0.35rem;
   margin-right: 0.4rem;
@@ -296,9 +296,9 @@
 }
 
 .pos-select {
-  background: #1a1f2c;
-  color: #dfe3ec;
-  border: 1px solid #2a3142;
+  background: var(--surface-2);
+  color: var(--text-bright);
+  border: 1px solid var(--border);
   border-radius: 8px;
   padding: 0.4rem 0.5rem;
 }
@@ -309,17 +309,17 @@
 }
 
 .gender-btn {
-  background: #1a1f2c;
-  color: #8f97ab;
-  border: 1px solid #2a3142;
+  background: var(--surface-2);
+  color: var(--text-mid);
+  border: 1px solid var(--border);
   border-radius: 8px;
   padding: 0.35rem 0.7rem;
   cursor: pointer;
 }
 
 .gender-btn.on {
-  color: #ffd75e;
-  border-color: #ffd75e;
+  color: var(--accent-text);
+  border-color: var(--accent);
 }
 
 /* Wiktionary / dictionary suggestion chips */
@@ -330,9 +330,9 @@
 }
 
 .gloss-chip {
-  background: #1a1f2c;
-  color: #cfd6e4;
-  border: 1px solid #2a3142;
+  background: var(--surface-2);
+  color: var(--text-bright);
+  border: 1px solid var(--border);
   border-radius: 999px;
   padding: 0.25rem 0.7rem;
   font-size: 0.85rem;
@@ -340,7 +340,7 @@
 }
 
 .gloss-chip:hover {
-  border-color: #ffd75e;
+  border-color: var(--accent);
 }
 
 .reader-nav {
@@ -350,8 +350,8 @@
 }
 
 .grade--neutral {
-  background: #2a3142;
-  color: #dfe3ec;
+  background: var(--border);
+  color: var(--text-bright);
 }
 
 /* ---- gloss sheet ---- */
@@ -359,7 +359,7 @@
 .gloss-sheet {
   position: fixed;
   inset: 0;
-  background: rgba(6, 9, 16, 0.6);
+  background: var(--overlay);
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -367,8 +367,8 @@
 }
 
 .gloss-card {
-  background: #161b26;
-  border: 1px solid #2a3142;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 14px 14px 0 0;
   padding: 1.2rem 1.4rem 1.6rem;
   width: min(30rem, 100%);
@@ -378,7 +378,7 @@
 }
 
 .gloss-word {
-  color: #ffd75e;
+  color: var(--accent-text);
   font-size: 1.2rem;
   font-weight: 700;
   margin: 0;
@@ -390,7 +390,7 @@
 }
 
 .gloss-translation {
-  color: #e8ebf2;
+  color: var(--text-bright);
   margin: 0;
 }
 

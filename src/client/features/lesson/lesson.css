@@ -3,7 +3,7 @@
 }
 
 .back {
-  color: #6b7385;
+  color: var(--text-dim);
   text-decoration: none;
   font-size: 0.85rem;
   display: inline-block;
@@ -11,7 +11,7 @@
 }
 
 .back:hover {
-  color: #9ec9ff;
+  color: var(--info-text);
 }
 
 .lesson header {
@@ -25,18 +25,18 @@
   letter-spacing: 0.08em;
   padding: 0.2rem 0.55rem;
   border-radius: 999px;
-  border: 1px solid #2c3547;
-  color: #8b93a7;
+  border: 1px solid var(--border);
+  color: var(--text-mid);
   margin-bottom: 0.5rem;
 }
 
 .lesson h1 {
   margin: 0 0 0.4rem;
-  color: #ffd75e;
+  color: var(--accent-text);
 }
 
 .lesson .summary {
-  color: #9aa2b5;
+  color: var(--text-mid);
   margin: 0;
 }
 
@@ -46,12 +46,12 @@
 }
 
 .lesson-body h2 {
-  color: #e8ecf5;
+  color: var(--text-bright);
   margin-top: 1.8rem;
 }
 
 .lesson-body code {
-  background: #1a2030;
+  background: var(--bg-deep);
   padding: 0.1em 0.35em;
   border-radius: 5px;
   font-size: 0.88em;
@@ -65,23 +65,23 @@
 
 .lesson-body th,
 .lesson-body td {
-  border: 1px solid #232a38;
+  border: 1px solid var(--border-subtle);
   padding: 0.35rem 0.7rem;
   text-align: left;
 }
 
 .lesson-body th {
-  background: #131826;
+  background: var(--surface);
 }
 
 .examples .es {
   display: block;
-  color: #ffd75e;
+  color: var(--accent-text);
 }
 
 .examples .en {
   display: block;
-  color: #8b93a7;
+  color: var(--text-mid);
   font-size: 0.88rem;
 }
 
@@ -99,7 +99,7 @@
 
 .lesson section h2 {
   font-size: 1rem;
-  color: #8b93a7;
+  color: var(--text-mid);
 }
 
 .vocab table {
@@ -110,48 +110,48 @@
 
 .vocab th,
 .vocab td {
-  border: 1px solid #232a38;
+  border: 1px solid var(--border-subtle);
   padding: 0.4rem 0.6rem;
   text-align: left;
 }
 
 .vocab th {
-  background: #131826;
-  color: #8b93a7;
+  background: var(--surface);
+  color: var(--text-mid);
   font-weight: 500;
 }
 
 .vocab .term {
-  color: #ffd75e;
+  color: var(--accent-text);
 }
 
 .vocab .example {
-  color: #9aa2b5;
+  color: var(--text-mid);
 }
 
 /* ---- checkpoint ---- */
 .checkpoint {
   margin-top: 2rem;
-  border: 1px solid #2c3547;
+  border: 1px solid var(--border);
   border-radius: 12px;
   padding: 1.25rem;
-  background: #10141d;
+  background: var(--bg-deep);
 }
 
 .checkpoint h2 {
   margin-top: 0;
-  color: #ffd75e;
+  color: var(--accent-text);
   font-size: 1rem;
 }
 
 .checkpoint .hint {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.85rem;
 }
 
 .checkpoint-start {
-  background: #ffd75e;
-  color: #0b0e14;
+  background: var(--accent);
+  color: var(--on-accent);
   border: none;
   border-radius: 8px;
   padding: 0.6rem 1.1rem;
@@ -162,8 +162,8 @@
 
 .checkpoint-cancel {
   background: transparent;
-  color: #6b7385;
-  border: 1px solid #2c3547;
+  color: var(--text-dim);
+  border: 1px solid var(--border);
   border-radius: 8px;
   padding: 0.6rem 1.1rem;
   cursor: pointer;
@@ -185,22 +185,22 @@
 }
 
 .cp-prompt strong {
-  color: #ffd75e;
+  color: var(--accent-text);
 }
 
 .checkpoint input {
   width: 100%;
   box-sizing: border-box;
-  background: #0b0e14;
-  border: 1px solid #2c3547;
-  color: #e6e6e6;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
   border-radius: 8px;
   padding: 0.55rem 0.7rem;
   font-size: 1rem;
 }
 
 .cp-example {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.8rem;
   margin: 0.3rem 0 0;
 }
@@ -218,15 +218,15 @@
 }
 
 .checkpoint-score.pass {
-  color: #7ee787;
+  color: var(--ok-text);
 }
 
 .checkpoint-score.fail {
-  color: #ffa657;
+  color: var(--warn-text);
 }
 
 .unlocked {
-  color: #4c9aff;
+  color: var(--info-text);
 }
 
 .checkpoint-results {
@@ -240,25 +240,25 @@
 }
 
 .checkpoint-results .ok .expected {
-  color: #7ee787;
+  color: var(--ok-text);
 }
 
 .checkpoint-results .partial .expected {
-  color: #ffa657;
+  color: var(--warn-text);
 }
 
 .checkpoint-results .miss .expected {
-  color: #ff7b72;
+  color: var(--bad-text);
 }
 
 .checkpoint-results .got {
-  color: #6b7385;
+  color: var(--text-dim);
   margin-left: 0.75rem;
 }
 
 .mastered-note {
   margin-top: 2rem;
-  color: #ffd75e;
+  color: var(--accent-text);
   font-weight: 600;
 }
 
@@ -313,10 +313,10 @@
 
 /* Exercise card: one question at a time, typed answer */
 .exercise-card {
-  border: 1px solid #2c3547;
+  border: 1px solid var(--border);
   border-radius: 12px;
   padding: 1.1rem;
-  background: #161b26;
+  background: var(--surface);
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
@@ -324,14 +324,14 @@
 }
 
 .exercise-card--done {
-  border-color: #3a4358;
+  border-color: var(--border-strong);
 }
 
 .exercise-kind {
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #6b7385;
+  color: var(--text-dim);
   margin: 0;
 }
 
@@ -341,7 +341,7 @@
 }
 
 .exercise-en {
-  color: #8f97ab;
+  color: var(--text-mid);
   font-size: 0.9rem;
   margin: 0;
 }

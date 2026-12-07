@@ -10,20 +10,11 @@ pipelines.
 
 ## Next up (in order)
 
-1. **Light mode** (requested 2026-12) — *mechanical, ~1 evening.*
-   Token extraction pass first: CSS custom properties (`--bg`,
-   `--surface`, `--border`, `--text`, `--text-dim`, `--accent`, `--ok`,
-   `--bad`) on `:root`, swap every raw hex literal in the ~12 feature
-   CSS files, THEN add a light palette — no second stylesheet bolted on
-   top. `prefers-color-scheme` default + localStorage toggle; manifest
-   `theme_color` picks a neutral. QA first on the highest-traffic
-   surfaces: exercise cards, reader (tap-to-gloss + inline
-   translations), conjugation feedback. Status colors (locked /
-   available / in-progress / mastered, correct / wrong) must keep their
-   affordances on white — dim ≠ invisible, gold stays distinct.
-   Full constraints: `docs/discovery.md`. Why first: explicitly
-   requested, mostly mechanical, and the token layer unlocks every bit
-   of future visual polish.
+1. ~~**Light mode** (requested 2026-12)~~ **Shipped 2026-12:** token
+   layer in `src/client/index.css` (the only file with raw colors —
+   both palettes live there), `data-theme` switching resolved before
+   first paint, nav toggle, theme-aware star map. Design notes:
+   `docs/discovery.md`.
 
 2. **Production ladder → proficiency tiers** — the core product
    promise's next step: moving a word from *learned* to *owned* through

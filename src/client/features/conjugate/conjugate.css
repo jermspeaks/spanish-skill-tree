@@ -9,17 +9,17 @@
 }
 
 .conjugate h1 {
-  color: #ffd75e;
+  color: var(--accent-text);
   margin: 0 0 1rem;
 }
 
 .conjugate .count {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.85rem;
 }
 
 .prompt-kind {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -33,7 +33,7 @@
 }
 
 .prompt-hint {
-  color: #8b93a7;
+  color: var(--text-mid);
   font-size: 0.9rem;
   margin: 0.4rem 0 0;
 }
@@ -50,15 +50,15 @@
   width: 100%;
 }
 
-.result-ok { color: #7ee787; }
-.result-bad { color: #ff7b72; }
+.result-ok { color: var(--ok-text); }
+.result-bad { color: var(--bad-text); }
 
 .done {
-  color: #7ee787;
+  color: var(--ok-text);
 }
 
 .conjugate .back {
-  color: #6b7385;
+  color: var(--text-dim);
   text-decoration: none;
   font-size: 0.85rem;
 }
@@ -74,13 +74,13 @@
 
 .tense-picker-label {
   font-size: 0.8rem;
-  color: #6b7385;
+  color: var(--text-dim);
 }
 
 .tense-chip {
-  background: #1a1f2c;
-  color: #8f97ab;
-  border: 1px solid #2a3142;
+  background: var(--surface-2);
+  color: var(--text-mid);
+  border: 1px solid var(--border);
   border-radius: 999px;
   padding: 0.25rem 0.75rem;
   font-size: 0.8rem;
@@ -88,10 +88,10 @@
 }
 
 .tense-chip:hover {
-  border-color: #4a5266;
+  border-color: var(--border-strong);
 }
 
 .tense-chip.on {
-  color: #ffd75e;
-  border-color: #ffd75e;
+  color: var(--accent-text);
+  border-color: var(--accent);
 }

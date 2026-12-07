@@ -3,11 +3,11 @@
 }
 
 .dictionary h1 {
-  color: #ffd75e;
+  color: var(--accent-text);
 }
 
 .dictionary .back {
-  color: #6b7385;
+  color: var(--text-dim);
   text-decoration: none;
   font-size: 0.85rem;
   display: inline-block;
@@ -22,17 +22,17 @@
 
 .add-word input {
   flex: 1;
-  background: #131826;
-  border: 1px solid #2c3547;
-  color: #e6e6e6;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
   border-radius: 8px;
   padding: 0.55rem 0.7rem;
   font-size: 0.95rem;
 }
 
 .add-word button {
-  background: #ffd75e;
-  color: #0b0e14;
+  background: var(--accent);
+  color: var(--on-accent);
   border: none;
   border-radius: 8px;
   padding: 0.55rem 1rem;
@@ -53,19 +53,19 @@
 
 .dict-table th,
 .dict-table td {
-  border: 1px solid #232a38;
+  border: 1px solid var(--border-subtle);
   padding: 0.4rem 0.6rem;
   text-align: left;
 }
 
 .dict-table th {
-  background: #131826;
-  color: #8b93a7;
+  background: var(--surface);
+  color: var(--text-mid);
   font-weight: 500;
 }
 
 .dict-table .term {
-  color: #ffd75e;
+  color: var(--accent-text);
 }
 
 .state-chip {
@@ -73,19 +73,19 @@
   font-size: 0.72rem;
   padding: 0.15rem 0.5rem;
   border-radius: 999px;
-  border: 1px solid #2c3547;
-  color: #8b93a7;
+  border: 1px solid var(--border);
+  color: var(--text-mid);
 }
 
 .state-chip--learning,
 .state-chip--relearning {
-  color: #9ec9ff;
-  border-color: #274a75;
+  color: var(--info-text);
+  border-color: var(--info-deep);
 }
 
 .state-chip--review {
-  color: #a4ecc0;
-  border-color: #2b5b41;
+  color: var(--ok-text);
+  border-color: var(--ok-deep);
 }
 
 @media (max-width: 700px) {
@@ -109,5 +109,5 @@
 .dict-gender {
   margin-left: 0.35rem;
   font-size: 0.8rem;
-  color: #8f97ab;
+  color: var(--text-mid);
 }

@@ -9,24 +9,24 @@
 }
 
 .writing h1 {
-  color: #ffd75e;
+  color: var(--accent-text);
   margin: 0 0 1rem;
 }
 
 .writing .count {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.85rem;
 }
 
 .prompt-card {
-  background: #131826;
-  border: 1px solid #2c3547;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 14px;
   padding: 1.5rem;
 }
 
 .prompt-kind {
-  color: #6b7385;
+  color: var(--text-dim);
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -40,7 +40,7 @@
 }
 
 .prompt-hint {
-  color: #8b93a7;
+  color: var(--text-mid);
   font-size: 0.9rem;
   margin: 0.4rem 0 0;
 }
@@ -49,10 +49,10 @@
   width: 100%;
   box-sizing: border-box;
   margin-top: 1rem;
-  background: #0d111b;
-  border: 1px solid #2c3547;
+  background: var(--bg-deep);
+  border: 1px solid var(--border);
   border-radius: 10px;
-  color: #e6e6e6;
+  color: var(--text);
   font: inherit;
   padding: 0.75rem;
   min-height: 5.5rem;
@@ -61,7 +61,7 @@
 
 .answer-input:focus {
   outline: none;
-  border-color: #4c9aff;
+  border-color: var(--info);
 }
 
 .check-button {
@@ -71,12 +71,12 @@
 
 .diff-box {
   margin-top: 1rem;
-  border-top: 1px solid #232a38;
+  border-top: 1px solid var(--border-subtle);
   padding-top: 1rem;
 }
 
 .diff-score {
-  color: #ffd75e;
+  color: var(--accent-text);
   font-weight: 700;
   margin: 0 0 0.5rem;
 }
@@ -87,15 +87,15 @@
   margin: 0;
 }
 
-.diff-match { color: #7ee787; }
-.diff-missing { color: #ff7b72; }
+.diff-match { color: var(--ok-text); }
+.diff-missing { color: var(--bad-text); }
 .diff-extra {
-  color: #ffa657;
+  color: var(--warn-text);
   text-decoration: line-through;
 }
 
 .diff-expected {
-  color: #8b93a7;
+  color: var(--text-mid);
   font-size: 0.9rem;
   margin: 0.75rem 0 0;
 }
@@ -113,9 +113,9 @@
 
 .grade {
   appearance: none;
-  border: 1px solid #2c3547;
-  background: #131826;
-  color: #e6e6e6;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
   padding: 0.7rem 0;
   border-radius: 10px;
   font-size: 0.95rem;
@@ -126,7 +126,7 @@
   transform: scale(0.98);
 }
 
-.grade--good { color: #7ee787; }
+.grade--good { color: var(--ok-text); }
 
 .grade:disabled {
   opacity: 0.5;
@@ -142,9 +142,9 @@
   background: none;
   border: none;
   padding: 0;
-  color: #4c9aff;
+  color: var(--info-text);
   font-size: 0.85rem;
-  text-decoration: underline dotted #4c9aff;
+  text-decoration: underline dotted var(--info);
   text-underline-offset: 4px;
   cursor: pointer;
 }
@@ -153,24 +153,24 @@
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
-  background: #131826;
-  border: 1px solid #2c3547;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 10px;
   padding: 0.75rem;
 }
 
 .wanted-input {
-  background: #0d111b;
-  border: 1px solid #2c3547;
+  background: var(--bg-deep);
+  border: 1px solid var(--border);
   border-radius: 8px;
-  color: #e6e6e6;
+  color: var(--text);
   font: inherit;
   padding: 0.55rem 0.75rem;
 }
 
 .wanted-input:focus {
   outline: none;
-  border-color: #4c9aff;
+  border-color: var(--info);
 }
 
 .wanted-actions {
@@ -180,11 +180,11 @@
 }
 
 .done {
-  color: #7ee787;
+  color: var(--ok-text);
 }
 
 .writing .back {
-  color: #6b7385;
+  color: var(--text-dim);
   text-decoration: none;
   font-size: 0.85rem;
 }

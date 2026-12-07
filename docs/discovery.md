@@ -5,30 +5,33 @@ backlog itself is in `docs/follow-up-ideas.md`. When an item becomes the
 next thing to build, promote it to its own section in `build-plan.md`
 (or `content-plan.md` for content work).
 
-## Light mode (next up — backlog #1)
+## Light mode (shipped 2026-12)
 
-The app is currently dark-only. Light mode is planned — treat these as
-constraints discovered while building dark-only:
+The app supports both palettes. What shipped, and the standing rules:
 
-- **Every color is a raw hex literal.** There is no token layer: CSS in
-  each feature folder hardcodes `#1a1f2c`, `#0b0e14`, `#ffd75e`,
-  `#dfe3ec` and friends (builder, conjugate, dictionary, home, lesson,
-  map, nav, practice, reading, review, stats, writing). Light mode
-  therefore starts with a **token extraction pass**: define CSS custom
-  properties (`--bg`, `--surface`, `--border`, `--text`, `--text-dim`,
-  `--accent`, `--ok`, `--bad`) on `:root`, swap every literal for a var,
-  THEN add a `light` palette. Do not bolt a second stylesheet on top.
-- **The star map's glow/color coding carries meaning** (status colors:
-  locked/available/in-progress/mastered). Light-mode equivalents need
-  the same affordances — dim ≠ invisible; gold "mastered" must stay
-  distinct on white.
-- **The exercise/gloss cards use color to signal state** (correct/wrong,
-  revealed/unrevealed). Same rule as above.
-- **The service worker/manifest carry `theme_color` and
-  `background_color`** — these need to switch or pick a neutral that
-  works for both.
-- `prefers-color-scheme` media query is the natural default; a manual
-  toggle stored in localStorage can follow.
-- QA priority: exercise cards, reader (tap-to-gloss + inline
-  translations), and conjugation feedback — the highest-traffic
-  surfaces — first.
+- **The token layer exists now.** `src/client/index.css` holds both
+  palettes (`:root` dark, `:root[data-theme="light"]` light) and is the
+  *only* file allowed to contain raw colors — feature CSS uses
+  `var(--token)` exclusively. New colors must be tokens, not literals.
+- **Token vocabulary:** surfaces (`--bg`, `--bg-deep`, `--surface`,
+  `--surface-2`), lines (`--border`, `--border-subtle`,
+  `--border-strong`), text (`--text`, `--text-bright`, `--text-mid`,
+  `--text-dim`), brand/states in two roles each (`--accent` vs
+  `--accent-text`, same for `--ok/--warn/--bad/--info`) because a gold
+  that reads as a button fill is invisible as text on white; plus
+  `--on-accent`, chip borders (`--ok-deep` etc.), star-map node tokens,
+  and washes (`--overlay`, `--hover-wash`, `--shadow`, glows).
+- **Switching:** `data-theme="light"|"dark"` on `<html>`, resolved by a
+  tiny inline script in `index.html` before first paint (no flash) —
+  stored choice in `localStorage("ssp-theme")`, else the system
+  preference (followed live until the user picks a side). Toggle lives
+  in the nav (`src/client/theme.ts`); delete the stored key to return
+  to system-following.
+- **Status colors kept their affordances in light mode:** dim text
+  stayed a step darker than background; "mastered" gold became a dark
+  gold as text but kept a visible gold as fill/stroke; map node fills
+  are per-status tinted light panels.
+- `theme-color` metas are media-query split (light/dark); the manifest
+  `background_color` is the paper tone, `theme_color` stays dark.
+- QA surfaces were exercise cards, reader, conjugation feedback —
+  checked via token-role review; flag anything that looks off in use.
