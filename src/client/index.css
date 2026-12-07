@@ -64,6 +64,8 @@
   --shadow: rgba(0, 0, 0, 0.45);
   --overlay: rgba(6, 9, 16, 0.6);
   --hover-wash: rgba(42, 49, 66, 0.55);
+  --warn-wash: rgba(255, 166, 87, 0.12);
+  --bad-wash: rgba(255, 123, 114, 0.12);
 }
 
 :root[data-theme="light"] {
@@ -120,6 +122,8 @@
   --shadow: rgba(38, 37, 31, 0.18);
   --overlay: rgba(38, 37, 31, 0.45);
   --hover-wash: rgba(179, 173, 158, 0.35);
+  --warn-wash: #f8ecd8;
+  --bad-wash: #f7e1de;
 }
 
 body {

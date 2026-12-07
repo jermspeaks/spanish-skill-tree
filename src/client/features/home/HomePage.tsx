@@ -19,6 +19,7 @@ export function HomePage({
   dueCount: number | null;
 }) {
   const [missCount, setMissCount] = useState<number | null>(null);
+  const [showAllCompleted, setShowAllCompleted] = useState(false);
   useEffect(() => {
     api
       .mistakesQueue()
@@ -56,31 +57,43 @@ export function HomePage({
       </section>
 
       {dueCount !== null && dueCount > 0 && (
-        <a href="#/review" className="lesson-row lesson-row--review">
+        <a href="#/review" className="alert-row alert-row--warn">
           <span className="dot" />
           <span className="title">{dueCount} cards due</span>
-          <span className="state">reviews</span>
+          <span className="state">reviews →</span>
         </a>
       )}
 
       {missCount !== null && missCount > 0 && (
-        <a href="#/fix" className="lesson-row lesson-row--review">
+        <a href="#/fix" className="alert-row alert-row--bad">
           <span className="dot" />
           <span className="title">{missCount} exercises to fix</span>
-          <span className="state">mistakes</span>
+          <span className="state">mistakes →</span>
         </a>
       )}
 
       <section className="home-section">
         <h2>Previously completed</h2>
         {completed.length === 0 && <p className="hint">Your finished lessons will gather here.</p>}
-        {completed.map((n) => (
+        {(showAllCompleted ? completed : completed.slice(0, 3)).map((n) => (
           <a key={n.id} href={`#/lesson/${n.id}`} className="lesson-row lesson-row--mastered">
             <span className="dot" />
             <span className="title">{n.title}</span>
             <span className="state">{Math.round(n.mastery * 100)}%</span>
           </a>
         ))}
+        {completed.length > 3 && (
+          <button
+            type="button"
+            className="show-more"
+            aria-expanded={showAllCompleted}
+            onClick={() => setShowAllCompleted((s) => !s)}
+          >
+            {showAllCompleted
+              ? "show less"
+              : `show ${completed.length - 3} more`}
+          </button>
+        )}
       </section>
 
       <a href="#/map" className="map-link">→ full star path</a>

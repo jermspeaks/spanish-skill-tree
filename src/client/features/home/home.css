@@ -54,8 +54,77 @@
   background: var(--border-strong);
 }
 
-.lesson-row--review .dot {
+/* Alert rows: due reviews and mistakes-to-fix. Visually louder than
+   lesson rows — a tinted wash + accent border, bold count. */
+.alert-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  margin-bottom: 0.5rem;
+  text-decoration: none;
+  color: var(--text-bright);
+  border: 1px solid var(--warn);
+  background: var(--warn-wash);
+}
+
+.alert-row:hover {
+  border-color: var(--warn-text);
+}
+
+.alert-row--bad {
+  border-color: var(--bad);
+  background: var(--bad-wash);
+}
+
+.alert-row--bad:hover {
+  border-color: var(--bad-text);
+}
+
+.alert-row .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: none;
+  background: var(--warn);
+}
+
+.alert-row--bad .dot {
   background: var(--bad);
+}
+
+.alert-row .title {
+  flex: 1;
+  font-weight: 600;
+}
+
+.alert-row .state {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--warn-text);
+}
+
+.alert-row--bad .state {
+  color: var(--bad-text);
+}
+
+.show-more {
+  display: block;
+  margin: 0.4rem 0 0;
+  padding: 0.35rem 0.6rem;
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  background: none;
+  border: 1px dashed var(--border);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.show-more:hover {
+  color: var(--text-mid);
+  border-color: var(--border-strong);
 }
 
 .lesson-row .title {

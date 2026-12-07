@@ -78,6 +78,13 @@ pipelines.
 
 ## Cheap polish (grab whenever in the mood)
 
+- **Nav decluttering** (flagged 2026-12, user feedback) — the header has
+  10 links plus the theme pill and it's crowded. Decide what earns
+  header placement: candidates are grouping secondary pages (build,
+  conjugate, star path) under a "more" dropdown, moving the theme
+  toggle out of the link row, and making the reviews pill the only
+  always-loud item. Design pass before touching it.
+
 - **Timing on review buttons** — per-card answer time on the flip
   (Anki does this); optional speed signal in grading suggestions.
 - **Heat-map star map** — color nodes by time-since-last-use; the map
