@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { api } from "../../api";
 import type { VocabEntry } from "../../../shared/vocab";
 
@@ -14,6 +14,9 @@ export function ReviewScreen() {
   const [phase, setPhase] = useState<Phase>("loading");
   const [graded, setGraded] = useState({ good: 0, again: 0 });
   const [error, setError] = useState<string | null>(null);
+  // Recall timing: when the card was shown → when it was revealed.
+  const shownAtRef = useRef(0);
+  const [recallSecs, setRecallSecs] = useState<number | null>(null);
 
   useEffect(() => {
     api
@@ -25,7 +28,19 @@ export function ReviewScreen() {
       .catch((e) => setError((e as Error).message));
   }, []);
 
+  // New card on screen: restart the clock.
+  useEffect(() => {
+    shownAtRef.current = Date.now();
+    setRecallSecs(null);
+  }, [index]);
+
   const current = queue[index];
+
+  const reveal = () => {
+    if (phase !== "question" || !current) return;
+    setRecallSecs((Date.now() - shownAtRef.current) / 1000);
+    setPhase("answer");
+  };
 
   const submitGrade = async (grade: 1 | 2 | 3 | 4) => {
     if (!current) return;
@@ -86,11 +101,11 @@ export function ReviewScreen() {
 
       <div
         className={`card ${showAnswer ? "card--revealed" : ""}`}
-        onClick={() => showAnswer || setPhase("answer")}
+        onClick={reveal}
         role="button"
         tabIndex={0}
         onKeyDown={(e) => {
-          if (e.key === "Enter" || e.key === " ") setPhase("answer");
+          if (e.key === "Enter" || e.key === " ") reveal();
         }}
       >
         <p className="card-prompt">How do you say…</p>
@@ -99,6 +114,7 @@ export function ReviewScreen() {
           <>
             <hr />
             <p className="card-answer">{current.term}</p>
+            {recallSecs !== null && <p className="card-time">recalled in {recallSecs.toFixed(1)}s</p>}
             {current.exampleSentence && (
               <p className="card-example">{current.exampleSentence}</p>
             )}

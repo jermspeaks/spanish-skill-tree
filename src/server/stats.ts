@@ -38,8 +38,37 @@ export function computeStreak(activityTimestamps: number[], now: number): number
   return streak;
 }
 
-export type DueBucket = "overdue" | "today" | "next3days" | "next7days" | "later";
+/**
+ * Per-day activity counts for the trailing `days` days ending at `now`
+ * (oldest first). Days with no activity count 0. Powers the streak
+ * heat map; a day is "done" when count ≥ 1.
+ */
+export function activityCalendar(
+  activityTimestamps: number[],
+  now: number,
+  days = 91,
+): { day: string; count: number }[] {
+  const counts = new Map<string, number>();
+  for (const ts of activityTimestamps) {
+    const day = utcDay(ts);
+    counts.set(day, (counts.get(day) ?? 0) + 1);
+  }
+  const today = startOfUtcDay(now);
+  const out: { day: string; count: number }[] = [];
+  for (let i = days - 1; i >= 0; i--) {
+    const day = utcDay(today - i * 86_400_000);
+    out.push({ day, count: counts.get(day) ?? 0 });
+  }
+  return out;
+}
 
+/** Whether any activity happened on the UTC day containing `now`. */
+export function isDayActive(activityTimestamps: number[], now: number): boolean {
+  const day = utcDay(now);
+  return activityTimestamps.some((ts) => utcDay(ts) === day);
+}
+
+export type DueBucket = "overdue" | "today" | "next3days" | "next7days" | "later";
 /** Which forecast bucket a due timestamp falls into. */
 export function dueBucket(due: number, now: number): DueBucket {
   if (due <= now) return "overdue";

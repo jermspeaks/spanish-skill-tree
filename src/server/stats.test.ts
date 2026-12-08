@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { computeStreak, dueBucket, dueForecast, isKnownState, utcDay } from "./stats";
+import { computeStreak, dueBucket, dueForecast, activityCalendar, isKnownState, utcDay } from "./stats";
 
 const DAY = 86_400_000;
 const NOW = Date.UTC(2026, 11, 3, 15, 0, 0); // Dec 3 2026, 15:00 UTC
@@ -27,6 +27,25 @@ describe("computeStreak", () => {
   it("collapses multiple sessions on one day", () => {
     const ts = [NOW, NOW - 3_600_000, NOW - DAY, NOW - DAY - 1];
     expect(computeStreak(ts, NOW)).toBe(2);
+  });
+});
+
+describe("activityCalendar", () => {
+  it("counts attempts per day across the trailing window", () => {
+    const ts = [NOW, NOW, NOW - DAY, NOW - 40 * DAY];
+    const cal = activityCalendar(ts, NOW, 91);
+    expect(cal.length).toBe(91);
+    expect(cal[cal.length - 1]).toEqual({ day: utcDay(NOW), count: 2 });
+    expect(cal[cal.length - 2]).toEqual({ day: utcDay(NOW - DAY), count: 1 });
+    expect(cal[cal.length - 41]).toEqual({ day: utcDay(NOW - 40 * DAY), count: 1 });
+    expect(cal[0].day).toBe(utcDay(NOW - 90 * DAY));
+    expect(cal[5].count).toBe(0);
+  });
+
+  it("returns an all-zero window with no activity", () => {
+    const cal = activityCalendar([], NOW, 7);
+    expect(cal.length).toBe(7);
+    expect(cal.every((d) => d.count === 0)).toBe(true);
   });
 });
 

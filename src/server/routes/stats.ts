@@ -1,7 +1,7 @@
 import { Hono } from "hono";
 import { z } from "zod";
 import type { AppEnv } from "../middleware/access";
-import { computeStreak, dueForecast, isKnownState } from "../stats";
+import { activityCalendar, computeStreak, dueForecast, isDayActive, isKnownState } from "../stats";
 
 export const statsRoutes = new Hono<AppEnv>();
 
@@ -42,6 +42,8 @@ statsRoutes.get("/api/stats", async (c) => {
     ...reviewRes.results.filter((r) => r.last_review !== null).map((r) => r.last_review as number),
   ];
   const streak = computeStreak(activity, now);
+  const calendar = activityCalendar(activity, now, 91);
+  const todayActive = isDayActive(activity, now);
 
   const dues = reviewRes.results.map((r) => r.due);
   const forecast = dueForecast(dues, now);
@@ -97,6 +99,8 @@ statsRoutes.get("/api/stats", async (c) => {
 
   return c.json({
     streak,
+    calendar,
+    todayActive,
     forecast,
     dictionary: {
       total: vocabRes.results.length,

@@ -7,6 +7,12 @@ const STATUS_LABEL: Record<string, string> = {
   in_progress: "in progress",
 };
 
+function streakLine(streak: number, todayActive: boolean): string {
+  if (streak === 0) return "start a streak today — one lesson or review";
+  if (todayActive) return `🔥 ${streak}-day streak`;
+  return `🔥 ${streak}-day streak — do one today to keep it`;
+}
+
 /**
  * The app's major page: what to do next (max 5 lessons) and everything
  * completed so far. The full star path is the minor page (#/map).
@@ -20,11 +26,16 @@ export function HomePage({
 }) {
   const [missCount, setMissCount] = useState<number | null>(null);
   const [showAllCompleted, setShowAllCompleted] = useState(false);
+  const [rhythm, setRhythm] = useState<{ streak: number; todayActive: boolean } | null>(null);
   useEffect(() => {
     api
       .mistakesQueue()
       .then((r) => setMissCount(r.items.length))
       .catch(() => setMissCount(null));
+    api
+      .stats()
+      .then((s) => setRhythm({ streak: s.streak, todayActive: s.todayActive }))
+      .catch(() => setRhythm(null));
   }, []);
 
   const next = (graph ?? [])
@@ -39,7 +50,9 @@ export function HomePage({
     <div className="home">
       <header className="topbar">
         <h1>Spanish Star Path</h1>
-        <span className="subtitle">keep the streak alive</span>
+        <span className="subtitle">
+          {rhythm ? streakLine(rhythm.streak, rhythm.todayActive) : "keep the streak alive"}
+        </span>
       </header>
 
       <section className="home-section">

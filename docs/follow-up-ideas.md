@@ -78,26 +78,33 @@ pipelines.
 
 ## Cheap polish (grab whenever in the mood)
 
-- **Nav decluttering** (flagged 2026-12, user feedback) — the header has
-  10 links plus the theme pill and it's crowded. Decide what earns
-  header placement: candidates are grouping secondary pages (build,
-  conjugate, star path) under a "more" dropdown, moving the theme
-  toggle out of the link row, and making the reviews pill the only
-  always-loud item. Design pass before touching it.
-
-- **Timing on review buttons** — per-card answer time on the flip
-  (Anki does this); optional speed signal in grading suggestions.
-- **Heat-map star map** — color nodes by time-since-last-use; the map
-  doubles as the forgetting curve.
-- **Server-side Wiktionary cache** — each reader lookup re-fetches; a
-  small D1-backed cache (URL → gloss+gender, TTL) cuts latency and
-  third-party load.
-- **Per-group quotas for the builder** — cap the daily batch per theme
-  when one group dominates.
-- **Keyboard-first review flow** — vim-style grading keys; the review
-  screen is the most-used surface.
-- **Streaks-lite** — single counter + daily goal (reviews + one
-  exercise); no Duolingo-style manipulation.
+- ~~**Nav decluttering**~~ **Shipped 2026-12** (user feedback): the
+  daily drivers stay inline (home, dictionary, reading, writing,
+  reviews pill, theme) and stats/build/practice/conjugate/star path
+  live behind a desktop "more ▾" dropdown that dissolves into the
+  mobile hamburger via `display: contents`.
+- ~~**Timing on review buttons**~~ **Shipped 2026-12:** the review card
+  shows "recalled in N.Ns" on the flip (card shown → revealed). A
+  speed signal into grading/statistics is a later step once there's
+  history to use.
+- ~~**Heat-map star map / streaks-lite**~~ **Replaced & shipped
+  2026-12** — user redirected the heat idea: the heat that matters is
+  the *daily rhythm*, so stats has a GitHub-style 91-day activity
+  calendar (one session of any kind = a lit day, intensity by count)
+  and home's subtitle is streak-aware ("🔥 N-day streak" / "do one
+  today to keep it"). The time-since-last-use map coloring stays an
+  idea.
+- **Server-side Wiktionary cache** — *held (2026-12, user call)*; each
+  reader lookup re-fetches, a small D1-backed cache is the fix when
+  picked back up.
+- **Per-group quotas for the builder** — *later (2026-12, user call)*.
+- **Keyboard-first review flow** — plan (2026-12, not built yet):
+  the review screen is the most-typed surface. Phase 1: number keys
+  1–4 grade the revealed card, Space/Enter reveals (already works),
+  Esc → home. Phase 2: same on exercise cards (Enter submits, Esc
+  reveals the hint) and conjugation. Phase 3: a one-line key legend on
+  each surface; no global keymap UI. Guard: keys must never fire while
+  a text input is focused.
 - **Numbers, dates, weather micro-modules** — small vocab sets that
   unlock real-life sentences early.
 

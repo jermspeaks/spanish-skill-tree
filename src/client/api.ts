@@ -220,6 +220,8 @@ export async function fetchReaderStory(id: string): Promise<ReaderStoryText> {
 
 export type StatsPayload = {
   streak: number;
+  calendar: { day: string; count: number }[];
+  todayActive: boolean;
   forecast: Record<DueBucket, number>;
   dictionary: {
     total: number;

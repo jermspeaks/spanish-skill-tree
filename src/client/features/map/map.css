@@ -85,6 +85,69 @@
   border-color: var(--border);
 }
 
+/* --- "more" dropdown (desktop) --- */
+.nav-more {
+  position: relative;
+}
+
+.nav .nav-more-btn {
+  color: var(--text-dim);
+  font: inherit;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: none;
+  cursor: pointer;
+}
+
+.nav .nav-more-btn:hover {
+  color: var(--text-mid);
+  border-color: var(--border);
+}
+
+.nav .nav-more-btn.active {
+  color: var(--accent-text);
+  border-color: var(--border);
+  background: var(--surface);
+}
+
+.nav-more-links {
+  display: none;
+  position: absolute;
+  top: calc(100% + 0.45rem);
+  right: 0;
+  z-index: 10;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.15rem;
+  min-width: 9rem;
+  padding: 0.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 10px 24px var(--shadow);
+}
+
+.nav-more--open .nav-more-links {
+  display: flex;
+}
+
+.nav-more-links a {
+  padding: 0.45rem 0.7rem;
+  border-radius: 8px;
+  border-color: transparent;
+}
+
+.nav-more-links a:hover {
+  background: var(--hover-wash);
+}
+
+.nav-more-links a.active {
+  color: var(--accent-text);
+  background: var(--hover-wash);
+  border-color: transparent;
+}
+
 .nav-toggle {
   display: none;
   flex-direction: column;
@@ -233,6 +296,26 @@
     font-size: 1rem;
     border-radius: 8px;
     text-align: left;
+  }
+
+  /* Mobile: the hamburger shows everything flat — the "more" chrome
+     dissolves and its links join the dropdown flow. */
+  .nav-more {
+    display: contents;
+  }
+
+  .nav .nav-more-btn {
+    display: none;
+  }
+
+  .nav-more-links {
+    display: contents;
+  }
+
+  .nav-more-links a {
+    padding: 0.7rem 0.9rem;
+    font-size: 1rem;
+    border-radius: 8px;
   }
 
   .star-map {

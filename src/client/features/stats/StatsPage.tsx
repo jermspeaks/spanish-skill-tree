@@ -23,6 +23,36 @@ const ATTEMPT_LABEL: Record<string, string> = {
   writing: "writing sessions",
 };
 
+/** GitHub-style daily-activity grid: 13 full weeks, oldest first. */
+function HeatMap({ calendar }: { calendar: { day: string; count: number }[] }) {
+  const level = (count: number) =>
+    count === 0 ? 0 : count === 1 ? 1 : count <= 4 ? 2 : count <= 9 ? 3 : 4;
+  // Pad the leading partial week so every column is 7 cells tall.
+  const cells = [...calendar];
+  while (cells.length % 7 !== 0) cells.unshift({ day: "", count: -1 });
+  const weeks: { day: string; count: number }[][] = [];
+  for (let i = 0; i < cells.length; i += 7) weeks.push(cells.slice(i, i + 7));
+  return (
+    <div
+      className="heat"
+      role="img"
+      aria-label="Daily activity for the last 13 weeks; darker cells are busier days"
+    >
+      {weeks.map((week, i) => (
+        <div className="heat-col" key={i}>
+          {week.map((c, j) => (
+            <span
+              key={j}
+              className={`heat-cell ${c.count < 0 ? "heat-pad" : `heat-${level(c.count)}`}`}
+              title={c.day ? `${c.day}: ${c.count === 1 ? "1 session" : `${c.count} sessions`}` : undefined}
+            />
+          ))}
+        </div>
+      ))}
+    </div>
+  );
+}
+
 function WordList({ words, empty }: { words: { term: string; translation: string; uses_count: number }[]; empty: string }) {
   if (words.length === 0) return <p className="hint">{empty}</p>;
   return (
@@ -80,6 +110,15 @@ export function StatsPage() {
           <p className="stat-label">concepts mastered</p>
         </div>
       </div>
+
+      <section className="stat-section">
+        <h2>Daily rhythm</h2>
+        <HeatMap calendar={stats.calendar} />
+        <p className="hint">
+          one lesson, review, reading or writing session keeps the streak ·
+          {stats.todayActive ? " today's done ✓" : " today is still open"}
+        </p>
+      </section>
 
       <section className="stat-section">
         <h2>Due forecast</h2>

@@ -55,6 +55,12 @@
   margin: 0.75rem 0 0;
 }
 
+.card-time {
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  margin: 0.3rem 0 0;
+}
+
 .card-example {
   color: var(--text-mid);
   font-size: 0.95rem;

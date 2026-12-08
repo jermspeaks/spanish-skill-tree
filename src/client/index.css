@@ -66,6 +66,13 @@
   --hover-wash: rgba(42, 49, 66, 0.55);
   --warn-wash: rgba(255, 166, 87, 0.12);
   --bad-wash: rgba(255, 123, 114, 0.12);
+
+  /* streak heat map */
+  --heat-0: #1a2130;
+  --heat-1: #234636;
+  --heat-2: #2f7d4f;
+  --heat-3: #3fae68;
+  --heat-4: #57d78b;
 }
 
 :root[data-theme="light"] {
@@ -124,6 +131,12 @@
   --hover-wash: rgba(179, 173, 158, 0.35);
   --warn-wash: #f8ecd8;
   --bad-wash: #f7e1de;
+
+  --heat-0: #eceae0;
+  --heat-1: #d3ecd9;
+  --heat-2: #a9e0bb;
+  --heat-3: #6cc98d;
+  --heat-4: #3fa964;
 }
 
 body {
