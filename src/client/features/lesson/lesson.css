@@ -79,6 +79,16 @@
   color: var(--accent-text);
 }
 
+/* speaker button rides with the Spanish line */
+.examples .es .speak-btn {
+  display: inline-flex;
+  vertical-align: middle;
+  margin-left: 0.5rem;
+  width: 1.5rem;
+  height: 1.5rem;
+  font-size: 0.7rem;
+}
+
 .examples .en {
   display: block;
   color: var(--text-mid);
@@ -123,6 +133,15 @@
 
 .vocab .term {
   color: var(--accent-text);
+}
+
+.vocab .term .speak-btn {
+  display: inline-flex;
+  vertical-align: middle;
+  margin-left: 0.4rem;
+  width: 1.4rem;
+  height: 1.4rem;
+  font-size: 0.65rem;
 }
 
 .vocab .example {

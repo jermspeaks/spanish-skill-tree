@@ -55,6 +55,11 @@
   margin: 0.75rem 0 0;
 }
 
+.card-answer .speak-btn {
+  vertical-align: middle;
+  margin-left: 0.6rem;
+}
+
 .card-time {
   color: var(--text-dim);
   font-size: 0.78rem;

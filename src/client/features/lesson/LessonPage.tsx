@@ -1,6 +1,7 @@
 import { marked } from "marked";
 import type { LessonPayload } from "../../../shared/graph";
 import { Checkpoint } from "./Checkpoint";
+import { SpeakButton } from "../speak/SpeakButton";
 
 const KIND_LABEL: Record<string, string> = {
   grammar: "grammar",
@@ -34,6 +35,7 @@ export function LessonPage({ lesson }: { lesson: LessonPayload }) {
             {lesson.examples.map((ex) => (
               <li key={ex.es}>
                 <span className="es">{ex.es}</span>
+                <SpeakButton text={ex.es} />
                 <span className="en">{ex.en}</span>
               </li>
             ))}
@@ -55,7 +57,10 @@ export function LessonPage({ lesson }: { lesson: LessonPayload }) {
             <tbody>
               {lesson.vocab.map((v) => (
                 <tr key={v.term}>
-                  <td className="term">{v.term}</td>
+                  <td className="term">
+                    {v.term}
+                    <SpeakButton text={v.term} title="listen to the word" />
+                  </td>
                   <td>{v.translation}</td>
                   <td className="example">{v.exampleSentence}</td>
                 </tr>

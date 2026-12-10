@@ -12,10 +12,13 @@ import { practiceRoutes } from "./routes/practice";
 import { conjugateRoutes } from "./routes/conjugate";
 import { readersRoutes } from "./routes/readers";
 import { dictionaryRoutes } from "./routes/dictionary";
+import { modelRoutes } from "./routes/models";
 
 const app = new Hono<AppEnv>();
 
 app.use("/api/*", requireAccess);
+// Model files are user data too — behind Access like everything else.
+app.use("/models/*", requireAccess);
 
 app.route("/", graphRoutes);
 app.route("/", lessonRoutes);
@@ -29,6 +32,7 @@ app.route("/", practiceRoutes);
 app.route("/", conjugateRoutes);
 app.route("/", readersRoutes);
 app.route("/", dictionaryRoutes);
+app.route("/", modelRoutes);
 
 app.get("/api/health", (c) => {
   return c.json({ ok: true, service: "spanish-star-path", ts: Date.now() });

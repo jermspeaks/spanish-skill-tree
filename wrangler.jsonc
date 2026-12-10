@@ -38,6 +38,14 @@
   "ai": {
     "binding": "AI"
   },
+  // R2: Phonon TTS model files, served same-origin via /models/* (see
+  // src/server/routes/models.ts). Gated on HF, re-hosted under CC BY-NC.
+  "r2_buckets": [
+    {
+      "binding": "MODELS",
+      "bucket_name": "spanish-star-path-models"
+    }
+  ],
   "observability": {
     "enabled": true
   }

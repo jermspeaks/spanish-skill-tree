@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { api } from "../../api";
+import { SpeakButton } from "../speak/SpeakButton";
 import type { VocabEntry } from "../../../shared/vocab";
 
 type Phase = "loading" | "question" | "answer" | "done" | "empty";
@@ -113,7 +114,10 @@ export function ReviewScreen() {
         {showAnswer && (
           <>
             <hr />
-            <p className="card-answer">{current.term}</p>
+            <p className="card-answer">
+              {current.term}
+              <SpeakButton text={current.term} title="hear the word" />
+            </p>
             {recallSecs !== null && <p className="card-time">recalled in {recallSecs.toFixed(1)}s</p>}
             {current.exampleSentence && (
               <p className="card-example">{current.exampleSentence}</p>

@@ -44,11 +44,19 @@ pipelines.
    gets more effective, and the reading invariant's "known dictionary"
    gets a sharper definition of *known*.
 
-3. **TTS listening pass** — Workers AI (or a hosted voice) reading
-   passages and review prompts aloud. Recognition-first; production
-   stays text (no speaking builder). Cheap to add, opens the audio
-   channel the app currently has none of, and later feeds dictation
-   (#2.8). Verify Workers AI voice quality before committing.
+3. ~~**TTS listening pass**~~ **Shipped 2026-12, via Phonon on-device**
+   — instead of Workers AI, the app uses **Phonon 40m-es**
+   (gradium): 40M-param Spanish TTS running in the browser (WASM CPU
+   worker, no server calls). The ~75 MB model is re-hosted in R2
+   (`spanish-star-path-models`, gated on HF — re-hosting is the
+   documented path under its CC BY-NC licence) and streamed same-origin
+   via `/models/*` behind Access. Play buttons (🔊) on lesson examples,
+   vocab terms, the review card's Spanish side, reader sentences, and
+   gloss cards; first use downloads once into the browser Cache API,
+   then it works offline. Measured on the user's Mac: 4.3 s of audio in
+   ~1.2 s CPU incl. model load; blog's sustained figure ~35× real-time.
+   The same package bundles **GraphonSTT** (on-device speech-to-text) —
+   the dictation exercise type (production ladder #8) is now unlocked.
 
 ## Bigger bets (after the above)
 

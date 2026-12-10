@@ -18,6 +18,7 @@
 | Build/deploy | `@cloudflare/vite-plugin` + `wrangler` | One Worker serves both static assets and the API — no separate CORS/hosting story |
 | Database | Cloudflare D1 (SQLite) | Vocab, FSRS card states, lesson graph, exercise history |
 | Scheduling math | `ts-fsrs` | FSRS-4.5+ implementation in TS; runs in the Worker, no external service |
+| Text-to-speech | `phonon-tts` (WASM, on-device) + R2 (`MODELS` binding) | Phonon 40m-es speaks Spanish entirely in the browser; model files re-hosted in R2, streamed same-origin via `/models/*` |
 | Auth | Cloudflare Access JWT validation | Zero trust enforced at edge + verified in-app (defense in depth) |
 
 ## High-level shape

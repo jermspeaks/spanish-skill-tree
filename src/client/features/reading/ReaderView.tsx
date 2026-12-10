@@ -7,6 +7,7 @@ import {
   type ReaderStorySummary,
   type ReaderStoryText,
 } from "../../api";
+import { SpeakButton } from "../speak/SpeakButton";
 
 type Sheet =
   | { kind: "loading"; token: string }
@@ -224,6 +225,7 @@ export function ReaderView({ storyId }: { storyId: string }) {
                   </span>
                 ),
               )}
+              <SpeakButton text={s} title="hear the sentence" />
             </span>
             {translations[si] !== undefined && (
               <span className="reader-translation">{translations[si]}</span>
@@ -255,6 +257,7 @@ export function ReaderView({ storyId }: { storyId: string }) {
               <>
                 <p className="gloss-term">
                   {sheet.gloss.term}
+                  <SpeakButton text={sheet.gloss.term} title="hear the word" />
                   {sheet.gloss.approximate && <span className="hint"> (≈ probable form)</span>}
                 </p>
                 <p className="gloss-translation">

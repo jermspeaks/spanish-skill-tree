@@ -35,3 +35,23 @@ The app supports both palettes. What shipped, and the standing rules:
   `background_color` is the paper tone, `theme_color` stays dark.
 - QA surfaces were exercise cards, reader, conjugation feedback —
   checked via token-role review; flag anything that looks off in use.
+
+## TTS (Phonon) — integration notes (shipped 2026-12)
+
+- `src/client/tts.ts` is the only place that configures Phonon
+  (`phonon-tts` npm): `lang: "es"`, `quant: "q8"`, model files served
+  same-origin from `/models/phonon-es/*` (R2 `MODELS` binding → bucket
+  `spanish-star-path-models`, files under `phonon-es/`). The route is
+  allowlisted in `src/server/routes/models.ts`.
+- Voices: `Iker` (catalog voice, the one in Gradium's Spanish samples)
+  is the default; the repo's `default-voice.safetensors` is also
+  wired. More voices = upload one small `.safetensors` (250 KB each)
+  from `gradium/phonon-voices` to R2 + add it to the `voices` map.
+- Speed: multi-threaded WASM needs cross-origin isolation (COOP/COEP
+  headers). Not enabled yet — single-threaded is already fast for
+  sentences. If enabling, remember COEP constrains cross-origin
+  subresources (Wiktionary lookups would need CORS opt-in or
+  `credentialless`).
+- GraphonSTT ships in the same package for a future dictation exercise
+  (hear a word/sentence, type it). Its model files would be served the
+  same way.
